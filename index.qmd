@@ -4916,10 +4916,9 @@ La última tabla reúne **índices de rendimiento**, pérdidas por déficit/exce
 
 **Para pensar:** ¿Qué diferencia hay entre la probabilidad de bajo rendimiento y la de exceder un nivel de rendimiento?
 
+![](figuras_originales/lamina_49.jpg){.original-visual}
+
 # Síntesis final · cuatro mensajes
-
-
-## Anexo 2: ordenar índices y rendimientos <span class="slide-tag">Lámina 49</span> · Explicación 2
 
 - El balance hídrico conserva agua entre períodos mediante la reserva del suelo.
 - La comparación P/ETo y el balance con ETr responden preguntas distintas.
@@ -4928,4 +4927,3 @@ La última tabla reúne **índices de rendimiento**, pérdidas por déficit/exce
 
 **Sesión práctica: Régimen Hídrico parte II**
 
-![](figuras_originales/lamina_49.jpg){.original-visual}
