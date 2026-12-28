@@ -1,18 +1,22 @@
-/* Presentación docente legible a pantalla completa */
-.reveal {font-family: "Aptos", "Segoe UI", sans-serif; color:#16323c; font-size:25px;}
+
+.reveal {font-family: "Aptos", "Segoe UI", sans-serif; color:#16323c; font-size:28px;}
 .reveal .slides {text-align:left;}
-.reveal h2 {color:#12495b; font-size:1.43em; line-height:1.13; margin:0 0 .38em;}
-.reveal .slides section {box-sizing:border-box;}
-.reveal .slides section img.original-slide {display:block; width:100%; max-width:100%; height:auto; max-height:575px; object-fit:contain; margin:0 auto; border:1px solid #e2e8ed; box-shadow:0 3px 16px #122b3b24;}
-.reveal .slides section:has(.original-slide) {padding:2px 0;}
-.reveal .slides section:has(.original-slide) h2 {font-size:.73em; color:#647583; margin:0 0 4px;}
-.reveal p, .reveal li {line-height:1.28;}
-.reveal .pregunta {padding:.62em .85em; border-left:5px solid #298d92; background:#eef6f5; font-size:.87em; margin-top:1em;}
-.reveal .nota-docente {padding:.6em 1em; border-left:4px solid #c69a4f; background:#fbf6ec; font-size:.77em;}
-.reveal .orig-foot,.reveal .source-link {color:#687985;font-size:.63em;}
-.reveal .section-title {font-size:1.8em; margin-top:1.5em;}
-.reveal .slides section table {font-size:.77em; width:100%; line-height:1.15;}
-.reveal .slides section table th {background:#e5f1f2;}
-.reveal .slides section table td,.reveal .slides section table th {padding:.22em .38em;}
-.reveal .source-label {font-size:.76em; font-weight:normal;color:#63828e;}
+.reveal h2 {color:#12495b; font-size:1.35em; line-height:1.12; margin:0 0 .35em;}
+.reveal p, .reveal li {line-height:1.22;}
+.reveal .section-title {font-size:1.8em; margin-top:1.5em; color:#12495b;}
+.reveal .slide-tag {font-size:.55em; color:#6a7e88; font-weight:normal;}
+.reveal .contenido-base, .reveal .explicacion {background:#f8fbfc; border-left:4px solid #8fb6c6; padding:.45em .7em; margin-bottom:.55em; font-size:.87em;}
+.reveal .explicacion {border-left-color:#2a8f92; background:#eef6f5;}
+.reveal .pregunta {padding:.45em .7em; border-left:4px solid #c69a4f; background:#fbf6ec; font-size:.82em; margin-top:.6em;}
+.reveal .nota-docente {padding:.6em .85em; border-left:4px solid #c69a4f; background:#fbf6ec; font-size:.8em;}
+.reveal .visual-box {background:#fff; border:1px solid #d8e2e8; box-shadow:0 2px 10px rgba(0,0,0,.06); padding:.4em;}
+.reveal .visual-caption {font-size:.6em; color:#5f7480; margin-bottom:.4em;}
+.reveal .mini-visual {display:block; width:100%; max-width:100%; max-height:540px; object-fit:contain; margin:0 auto;}
+.reveal .table-box {margin-top:.45em; border:1px solid #dbe5ea; background:#fff; padding:.25em .35em; overflow:auto; max-height:280px;}
+.reveal .table-caption {font-size:.58em; color:#5f7480; margin-bottom:.2em;}
+.reveal table.tabla-reconstruida {font-size:.55em; width:100%; line-height:1.08; border-collapse:collapse;}
+.reveal table.tabla-reconstruida th {background:#e5f1f2; position:sticky; top:0;}
+.reveal table.tabla-reconstruida td, .reveal table.tabla-reconstruida th {padding:.18em .28em; border:1px solid #d8e0e5;}
+.reveal .columns {gap: 1rem;}
 .reveal .slide-number {color:#185168;}
+

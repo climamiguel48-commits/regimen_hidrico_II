@@ -10,7 +10,7 @@
   <meta name="generator" content="quarto-1.9.38">
 
   <meta name="author" content="Prof.&nbsp;Miguel Silva">
-  <title>Climatología · Régimen hídrico II – Régimen hídrico · Parte II</title>
+  <title>Régimen hídrico · Índices · Parte II</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
@@ -32,7 +32,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="site_libs/revealjs/dist/theme/quarto-dd02d059f87780c5c64e5a09a78b5cba.css">
+  <link rel="stylesheet" href="site_libs/revealjs/dist/theme/quarto-c4fc7970157f5365689ab8741dde1da8.css">
   <link rel="stylesheet" href="slides.css">
   <link href="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -131,8 +131,8 @@
     <div class="slides">
 
 <section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Régimen hídrico · Parte II</h1>
-  <p class="subtitle">Balance hídrico, refinamientos y aplicaciones agrícolas</p>
+  <h1 class="title">Régimen hídrico · Índices · Parte II</h1>
+  <p class="subtitle">Climatología Agroambiental</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
@@ -143,830 +143,10655 @@ Prof.&nbsp;Miguel Silva
 </div>
 
 </section>
-<section id="presentación-y-alcance" class="slide level2 explanation-title">
-<h2>Presentación y alcance</h2>
-<p>Esta segunda parte profundiza en el <strong>balance hídrico</strong> como herramienta para estimar disponibilidad de agua en el suelo, evapotranspiración real, déficits y excedentes. Después introduce refinamientos y aplicaciones en pronóstico agrícola. La institución y cátedra consignadas en la portada corresponden al material docente original.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Identificar qué gana el análisis al incorporar un almacén de agua del suelo.</p>
+<section id="section" class="slide level2">
+<h2></h2>
+<div class="contenido-base">
+<p><strong>Contenido de la clase:</strong></p>
+<ul>
+<li>RÉGIMEN HÍDRICO</li>
+<li>Enfoques para la evaluación del régimen de hídrico</li>
+<li>Balance hídrico Componentes</li>
+<li>Balance hídrico simplificado</li>
+<li>Refinamientos del balance:
+<ul>
+<li>Con relación a los aportes</li>
+<li>Con relación a la demanda</li>
+<li>Con relación al almacén</li>
+</ul></li>
+<li>Variables a analizar en el balance</li>
+</ul>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 01.</small></p>
-</section>
-<section id="lámina-original-02-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 02 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_02.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 2 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="mapa-de-la-unidad" class="slide level2 explanation-title">
-<h2>Mapa de la unidad</h2>
-<p>El recorrido comienza con las <strong>entradas, salidas y almacenamiento</strong> de agua. Se aprende un balance simplificado y después se relajan sus supuestos: mejorar los aportes, representar la demanda del cultivo y describir mejor el almacén. Finalmente, los resultados del balance se convierten en variables e índices de interés agronómico.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Relacionar cada bloque de la clase con un proceso físico medible.</p>
-</div>
-<p><small class="source-link">Corresponde a la lámina original 02.</small></p>
 </section>
 <section id="balance-hídrico-y-agua-del-suelo" class="slide level2 section-title">
 <h2>Balance hídrico y agua del suelo</h2>
-<p><strong>Bloque 2 de 8</strong></p>
 </section>
-<section id="lámina-original-03-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 03 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_03.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 3 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="tres-niveles-de-caracterización" class="slide level2 explanation-title">
-<h2>Tres niveles de caracterización</h2>
+<section id="tres-niveles-de-caracterización-lámina-03" class="slide level2">
+<h2>Tres niveles de caracterización <span class="slide-tag">Lámina 03</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>- Métodos para caracterizar el régimen de disponibilidad de agua</strong></p>
+<ul>
+<li><ol type="1">
+<li>Precipitación</li>
+</ol></li>
+<li><ol start="2" type="1">
+<li>Comparación precipitación y ETo</li>
+</ol></li>
+<li><ol start="3" type="1">
+<li>Balance hídrico</li>
+</ol></li>
+</ul>
+</div>
+<div class="explicacion">
 <p>Analizar solo la <strong>precipitación</strong> revela cuánto y cuándo llueve. Comparar <strong>P con ETo</strong> añade una referencia de demanda atmosférica. El <strong>balance hídrico</strong> incorpora memoria entre períodos: el agua almacenada puede compensar parcialmente la falta de lluvia. Por ello, dos meses con la misma lluvia pueden tener disponibilidades distintas según el almacenamiento previo.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> ¿Por qué P &lt; ETo no implica necesariamente déficit inmediato de ETr?</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 03.</small></p>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_03.jpg" class="mini-visual"></p>
+</div>
+</div></div>
 </section>
-<section id="lámina-original-04-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 04 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_04.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 4 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="ecuación-de-conservación-de-masa" class="slide level2 explanation-title">
-<h2>Ecuación de conservación de masa</h2>
+<section id="ecuación-de-conservación-de-masa-lámina-04" class="slide level2">
+<h2>Ecuación de conservación de masa <span class="slide-tag">Lámina 04</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<ul>
+<li>COMPORTAMIENTO DE LA DISPONIBILIDAD DE AGUA EN UN LUGAR</li>
+<li>ENTRADAS</li>
+<li>SALIDAS</li>
+<li>ALMACÉN</li>
+<li>Balance hídrico: Para un intervalo de tiempo dado Entradas = Salidas + Δ Almacén</li>
+</ul>
+</div>
+<div class="explicacion">
 <p>En un volumen de suelo y durante un intervalo de tiempo, el cambio de almacenamiento es la diferencia entre las <strong>entradas</strong> y las <strong>salidas</strong>. La expresión <code>Entradas = Salidas + ΔAlmacén</code> no es una fórmula empírica: representa conservación de masa. Es indispensable especificar el intervalo y el volumen de control; la misma lluvia puede dar resultados diferentes según las fronteras definidas.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Explicar por qué un almacén puede aumentar o disminuir sin que cambie la capacidad máxima.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 04.</small></p>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_04.jpg" class="mini-visual"></p>
+</div>
+</div></div>
 </section>
-<section id="lámina-original-05-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 05 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_05.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 5 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="interpretar-cada-componente" class="slide level2 explanation-title">
-<h2>Interpretar cada componente</h2>
+<section id="interpretar-cada-componente-lámina-05" class="slide level2">
+<h2>Interpretar cada componente <span class="slide-tag">Lámina 05</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<ul>
+<li>ALMACÉN</li>
+<li>Entradas = Salidas + Δ Almacén</li>
+<li>Δ Almacén = Entradas - Salidas</li>
+<li>Δ Almacén = P + Ese + AC – ( ET + Ess+ D)</li>
+<li>UNIDADES ???</li>
+</ul>
+</div>
+<div class="explicacion">
 <p>La expresión original es <strong>ΔAlmacén = P + Ese + AC − (ET + Ess + D)</strong>. P representa precipitación; Ese y Ess corresponden a flujos superficiales de entrada y salida según el esquema; AC representa aporte capilar; D, drenaje. Conviene expresar cada término como <strong>lámina de agua (mm por período)</strong> sobre una misma superficie. El signo es positivo para entradas y negativo para salidas.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Comprobar que todas las magnitudes tengan la misma unidad y período.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 05.</small></p>
-</section>
-<section id="lámina-original-06-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 06 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_06.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 6 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="el-esquema-físico-antes-del-cálculo" class="slide level2 explanation-title">
-<h2>El esquema físico antes del cálculo</h2>
-<p>Esta lámina principalmente gráfica sirve para localizar visualmente los flujos del balance y el suelo como reservorio. Antes de simplificar, deben distinguirse los movimientos de agua que cruzan los límites de la parcela, la evaporación/transpiración y el cambio del agua retenida en el perfil. No todos esos componentes son fáciles de medir directamente.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Señalar cuáles términos suelen omitirse en un balance mensual básico.</p>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
 </div>
-<p><small class="source-link">Corresponde a la lámina original 06.</small></p>
-</section>
-<section id="lámina-original-07-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 07 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_07.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 7 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="contenido-frente-a-capacidad-de-almacenamiento" class="slide level2 explanation-title">
-<h2>Contenido frente a capacidad de almacenamiento</h2>
-<p>El <strong>contenido actual</strong> de agua varía día a día; la <strong>capacidad de almacenamiento aprovechable</strong> es un límite definido por las propiedades del suelo y la profundidad radicular. El material utiliza <code>[(CC − PMP)/100] × profundidad de raíces</code>, con CC y PMP en porcentaje volumétrico y la profundidad expresada como lámina equivalente. Ejemplo: diferencia de 15 puntos porcentuales y 800 mm de raíces → <strong>120 mm</strong> de capacidad.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Diferenciar 40 mm almacenados de una capacidad total de 120 mm.</p>
+<p><img data-src="figuras_originales/lamina_05.jpg" class="mini-visual"></p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 07.</small></p>
+</div></div>
 </section>
-<section id="ejemplo-guiado-capacidad-de-almacenamiento" class="slide level2">
-<h2>Ejemplo guiado · capacidad de almacenamiento</h2>
-<p>Supongamos <strong>CC = 30 %</strong>, <strong>PMP = 15 %</strong> y raíces hasta <strong>80 cm</strong>.</p>
-<ol type="1">
-<li>Agua aprovechable por unidad de volumen: <code>(30 − 15)/100 = 0,15</code>.</li>
-<li>Profundidad radicular: <code>80 cm = 800 mm</code>.</li>
-<li>Capacidad: <code>0,15 × 800 = 120 mm</code>.</li>
-</ol>
-<p><strong>Interpretación:</strong> el suelo puede retener 120 mm de agua aprovechable dentro del perfil explorado por las raíces, bajo las hipótesis del modelo.</p>
-</section>
-<section id="lámina-original-08-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 08 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_08.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 8 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="cinco-supuestos-del-balance-simplificado" class="slide level2 explanation-title">
-<h2>Cinco supuestos del balance simplificado</h2>
-<p>La presentación supone: (1) precipitación como única entrada; (2) sin movimiento lateral o vertical; (3) toda la lluvia aprovechable; (4) demanda representada por ETo; (5) capacidad fija de <strong>100 mm</strong> y transferencia completa del almacén al siguiente mes. Son <strong>simplificaciones pedagógicas</strong>, no propiedades generales de cualquier suelo o cultivo. En particular, el 100 % de lluvia útil puede sobrestimar el aporte.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Explicar en qué situaciones se rompería el supuesto de lluvia útil del 100 %.</p>
+<section id="el-esquema-físico-antes-del-cálculo-lámina-06" class="slide level2">
+<h2>El esquema físico antes del cálculo <span class="slide-tag">Lámina 06</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
+<p>Antes de simplificar, deben distinguirse los movimientos de agua que cruzan los límites de la parcela, la evaporación/transpiración y el cambio del agua retenida en el perfil. No todos esos componentes son fáciles de medir directamente.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 08.</small></p>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_06.jpg" class="mini-visual"></p>
+</div>
+</div></div>
 </section>
-<section id="lámina-original-09-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 09 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_09.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 9 de 49 · Use → para ver la explicación</small></p>
+<section id="contenido-frente-a-capacidad-de-almacenamiento-lámina-07" class="slide level2">
+<h2>Contenido frente a capacidad de almacenamiento <span class="slide-tag">Lámina 07</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>CONTENIDO DE AGUA DEL SUELO Y CAPACIDAD DE ALMACENAMIENTO</strong></p>
+<ul>
+<li>ALMACENAMIENTO O CONTENIDO DE AGUA DEL SUELO: Cantidad de agua que hay en el suelo (mm)</li>
+<li>CAPACIDAD DE ALMACENAMIENTO: Lámina máxima de agua que puede almacenar el suelo = [(CC-PMP)/100] x Prof.&nbsp;RAÍCES Se considera que las plantas pueden extraer el agua entre un límite superior (capacidad de campo, CC) y un límite inferior (punto de marchitez permanente, PMP). CC y PMP expresados como % en base a volumen</li>
+</ul>
+</div>
+<div class="explicacion">
+<p>El <strong>contenido actual</strong> de agua varía día a día; la <strong>capacidad de almacenamiento aprovechable</strong> es un límite definido por las propiedades del suelo y la profundidad radicular. La fórmula <code>[(CC − PMP)/100] × profundidad de raíces</code>, con CC y PMP en porcentaje volumétrico y la profundidad expresada como lámina equivalente. Ejemplo: diferencia de 15 puntos porcentuales y 800 mm de raíces → <strong>120 mm</strong> de capacidad.</p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_07.jpg" class="mini-visual"></p>
+</div>
+</div></div>
 </section>
-<section id="balance-recursivo-de-un-período-a-otro" class="slide level2 explanation-title">
-<h2>Balance recursivo de un período a otro</h2>
+<section id="cinco-supuestos-del-balance-simplificado-lámina-08" class="slide level2">
+<h2>Cinco supuestos del balance simplificado <span class="slide-tag">Lámina 08</span></h2>
+<div class="contenido-base">
+<p><strong>BALANCE HIDRICO SIMPLIFICADO</strong></p>
+<ul>
+<li><p>Simplificaciones :</p>
+<ul>
+<li>La precipitación es la única entrada → no hay movimientos laterales ni verticales de agua</li>
+<li>Toda la precipitación es aprovechable (100% lluvia útil )</li>
+<li>La demanda de agua es la ETo</li>
+<li>La capacidad máxima de almacenamiento del suelo es 100 mm</li>
+<li>El almacén de agua en el suelo de un período (por ej. Un mes), está completamente disponible para el período siguiente, sin importar su monto.</li>
+</ul></li>
+</ul>
+</div>
+</section>
+<section id="balance-recursivo-de-un-período-a-otro-lámina-09" class="slide level2">
+<h2>Balance recursivo de un período a otro <span class="slide-tag">Lámina 09</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>ALMACÉN</strong></p>
+<ul>
+<li>Δ Almacén = P + Ese + AC – ( ET + Ess+ D)</li>
+<li>Almacén = P - ET – Exceso</li>
+<li>Almacént2- Almacént1 = P - ET – Exceso Almacént2 = P + Almacént1 - ET – Exceso</li>
+</ul>
+</div>
+<div class="explicacion">
 <p>Con las simplificaciones, el almacén final resulta de <strong>P + almacén inicial − ETr − exceso</strong>, sujeto a límites físicos entre 0 y la capacidad máxima. La lámina original usa ET de forma genérica; en el algoritmo se debe distinguir <strong>demanda ETo</strong> de <strong>evapotranspiración real ETr</strong>, que puede ser menor cuando el agua no alcanza. El exceso aparece cuando el suelo llega a su capacidad máxima.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Identificar el almacén inicial y final del mismo intervalo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 09.</small></p>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_09.jpg" class="mini-visual"></p>
+</div>
+</div></div>
 </section>
 <section id="cálculo-paso-a-paso" class="slide level2 section-title">
 <h2>Cálculo paso a paso</h2>
-<p><strong>Bloque 3 de 8</strong></p>
 </section>
-<section id="lámina-original-10-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 10 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_10.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 10 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="ejemplo-1-recarga-parcial" class="slide level2 explanation-title">
-<h2>Ejemplo 1: recarga parcial</h2>
-<p>Con <strong>P = 110 mm</strong>, <strong>almacén inicial = 0 mm</strong> y <strong>ETo = 50 mm</strong>, la disponibilidad es 110 mm. Como supera la demanda, <strong>ETr = 50 mm</strong>. Quedan <strong>60 mm</strong>, que entran al almacén. Si la capacidad es 100 mm, <strong>no hay exceso</strong> ni déficit. Este resultado será el estado inicial del período siguiente.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Verificar la igualdad: entrada 110 = consumo 50 + aumento de almacén 60.</p>
+<section id="section-1" class="slide level2">
+<h2></h2>
+<div style="text-align: center;">
+<video width="85%" autoplay="" muted="" loop="" playsinline="">
+<source src="figuras_originales/Video1.mp4" type="video/mp4">
+</video>
+<p>:::</p>
+<section id="interpretación-anual-y-meses-sin-déficit-lámina-14" class="slide level2">
+<h2>Interpretación anual y meses sin déficit <span class="slide-tag">Lámina 14</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - LOCALIDAD A - Lluvia útil= 100% - Capacidad de almacenamiento = 100 mm - Animado por Mendoza N. 2002 - Longitud del período húmedo Mes húmedo= mes sin déficit - 7 meses húmedos, de junio a diciembre inclusive - Meses en los que se recarga la reserva del suelo Junio: 55 mm Julio: 45 mm - Meses en los que se consume la reserva del suelo Octubre: 100-85=15 mm Noviembre: 85-70=15 mm Diciembre: 70-5=65 mm Enero: 5 mm</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 10.</small></p>
-</section>
-<section id="lámina-original-11-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 11 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_11.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 11 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="ejemplo-2-consumo-y-almacenamiento" class="slide level2 explanation-title">
-<h2>Ejemplo 2: consumo y almacenamiento</h2>
-<p>Ahora ingresan <strong>20 mm</strong> y el suelo empieza con <strong>60 mm</strong>. La disponibilidad es <strong>80 mm</strong>; con <strong>ETo = 50 mm</strong>, ETr se mantiene en 50 y el almacén disminuye a <strong>30 mm</strong>. No existe déficit porque la reserva compensa la menor lluvia. El balance enlaza las condiciones de meses consecutivos.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> ¿Qué pasaría si el almacén inicial fuera 10 mm?</p>
-</div>
-<p><small class="source-link">Corresponde a la lámina original 11.</small></p>
-</section>
-<section id="lámina-original-12-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 12 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_12.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 12 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="ejemplo-3-excedente-por-capacidad-limitada" class="slide level2 explanation-title">
-<h2>Ejemplo 3: excedente por capacidad limitada</h2>
-<p>Para <strong>P = 120 mm</strong>, <strong>almacén inicial = 60 mm</strong> y <strong>ETo = 50 mm</strong>, la disponibilidad es <strong>180 mm</strong>. Tras ETr quedan <strong>130 mm</strong>, pero solo caben <strong>100 mm</strong> en el suelo. Por tanto, el <strong>exceso es 30 mm</strong>. El límite de almacenamiento evita que el balance acumule agua ilimitadamente.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Comprobar: 120 = 50 + (100−60) + 30.</p>
-</div>
-<p><small class="source-link">Corresponde a la lámina original 12.</small></p>
-</section>
-<section id="ejemplos-encadenados-balance-simplificado" class="slide level2">
-<h2>Ejemplos encadenados · balance simplificado</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 11%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-<col style="width: 14%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Período</th>
-<th style="text-align: right;">P (mm)</th>
-<th style="text-align: right;">Almacén inicial (mm)</th>
-<th style="text-align: right;">ETo (mm)</th>
-<th style="text-align: right;">ETr (mm)</th>
-<th style="text-align: right;">Almacén final (mm)</th>
-<th style="text-align: right;">Exceso (mm)</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>1</td>
-<td style="text-align: right;">110</td>
-<td style="text-align: right;">0</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr class="even">
-<td>2</td>
-<td style="text-align: right;">20</td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">30</td>
-<td style="text-align: right;">0</td>
-</tr>
-<tr class="odd">
-<td>3 (caso aparte)</td>
-<td style="text-align: right;">120</td>
-<td style="text-align: right;">60</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">50</td>
-<td style="text-align: right;">100</td>
-<td style="text-align: right;">30</td>
-</tr>
-</tbody>
-</table>
-<p>El tercer caso usa <strong>60 mm iniciales</strong>, tal como indica su lámina; no representa necesariamente la continuación temporal del segundo caso.</p>
-</section>
-<section id="balance-mensual-y-comparación-de-localidades" class="slide level2 section-title">
-<h2>Balance mensual y comparación de localidades</h2>
-<p><strong>Bloque 4 de 8</strong></p>
-</section>
-<section id="lámina-original-13-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 13 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_13.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 13 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="resolver-una-tabla-mensual-completa" class="slide level2 explanation-title">
-<h2>Resolver una tabla mensual completa</h2>
-<p>La localidad A presenta <strong>P anual = 970 mm</strong>, <strong>ETo anual = 1295 mm</strong>, lluvia útil del 100 % y <strong>capacidad de 100 mm</strong>. El procedimiento es: definir un mes de inicio con almacén conocido, sumar P al almacén previo, calcular ETr según disponibilidad, actualizar almacén y obtener déficit/exceso. El material trabaja junio: <strong>140−85 = 55 mm</strong> almacenados; julio: <strong>160+55−80 = 135 mm</strong>, de los que 100 quedan almacenados y 35 son exceso.</p>
-<div class="pregunta">
-<p><strong>Para pensar:</strong> Rehacer junio y julio antes de completar el resto de los meses.</p>
-</div>
-<p><small class="source-link">Corresponde a la lámina original 13.</small></p>
-</section>
-<section id="lámina-original-14-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 14 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_14.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 14 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="interpretación-anual-y-meses-sin-déficit" class="slide level2 explanation-title">
-<h2>Interpretación anual y meses sin déficit</h2>
+<div class="explicacion">
 <p>La solución ilustrada reconoce <strong>siete meses sin déficit (junio–diciembre)</strong>, recarga en junio y julio y consumo de reserva en octubre, noviembre, diciembre y enero. Es crucial distinguir <strong>mes sin déficit</strong> de <strong>mes con P ≥ ETo</strong>: el primero puede sostenerse usando agua previamente almacenada. Las cifras escritas en esta lámina deben leerse como resultado del ejemplo de balance, no como observaciones directas.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Comparar meses de recarga frente a meses de agotamiento de reservas.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 14.</small></p>
+</div>
+<h3 id="tablas-reconstruidas">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_14_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Mes
+</th>
+<th>
+P
+</th>
+<th>
+ETo
+</th>
+<th>
+Alm
+</th>
+<th>
+ETr
+</th>
+<th>
+Def
+</th>
+<th>
+Exc
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Enero
+</td>
+<td>
+30
+</td>
+<td>
+100
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Febrero
+</td>
+<td>
+20
+</td>
+<td>
+120
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Marzo
+</td>
+<td>
+20
+</td>
+<td>
+165
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Abril
+</td>
+<td>
+25
+</td>
+<td>
+160
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Mayo
+</td>
+<td>
+100
+</td>
+<td>
+120
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Junio
+</td>
+<td>
+140
+</td>
+<td>
+85
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Julio
+</td>
+<td>
+160
+</td>
+<td>
+80
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Agosto
+</td>
+<td>
+180
+</td>
+<td>
+80
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Septiembre
+</td>
+<td>
+100
+</td>
+<td>
+95
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Octubre
+</td>
+<td>
+85
+</td>
+<td>
+100
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Noviembre
+</td>
+<td>
+75
+</td>
+<td>
+90
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Diciembre
+</td>
+<td>
+35
+</td>
+<td>
+100
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+
+</td>
+<td>
+970
+</td>
+<td>
+1295
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_14.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-15-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 15 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_15.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 15 de 49 · Use → para ver la explicación</small></p>
+<section id="balance-mensual-y-comparación-de-localidades" class="slide level2 section-title">
+<h2>Balance mensual y comparación de localidades</h2>
+<hr>
 </section>
-<section id="dos-definiciones-de-humedad" class="slide level2 explanation-title">
-<h2>Dos definiciones de humedad</h2>
+<section id="dos-definiciones-de-humedad-lámina-15" class="slide level2">
+<h2>Dos definiciones de humedad <span class="slide-tag">Lámina 15</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - DEFINICION DE MES HÚMEDO - BALANCE HÍDRICO - PERÍODOS DE CRECIMIENTO (FAO) - DÉFICIT=0 ETR=ETO - P≥ETo</p>
+</div>
+<div class="explicacion">
 <p>En el <strong>balance hídrico</strong>, un mes se considera sin déficit cuando <strong>ETr = ETo</strong>, es decir, se satisface la demanda, aunque P pueda ser menor que ETo. En el criterio de <strong>períodos de crecimiento (FAO)</strong> mostrado en la lámina se usa <strong>P ≥ ETo</strong>. Son clasificaciones diferentes porque solo la primera contempla la contribución de las reservas del suelo.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Explicar un mes con P &lt; ETo pero ETr = ETo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 15.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_15.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="diferencia-que-no-debe-confundirse" class="slide level2">
-<h2>Diferencia que no debe confundirse</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 33%">
-<col style="width: 33%">
-<col style="width: 33%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Pregunta</th>
-<th>Balance con almacén</th>
-<th>Comparación P/ETo</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>¿Hay déficit hídrico del período?</td>
-<td>Si <strong>ETr &lt; ETo</strong></td>
-<td>No calcula ETr</td>
-</tr>
-<tr class="even">
-<td>¿Mes “húmedo”?</td>
-<td><strong>Déficit = 0</strong></td>
-<td><strong>P ≥ ETo</strong></td>
-</tr>
-<tr class="odd">
-<td>¿Considera reservas anteriores?</td>
-<td><strong>Sí</strong></td>
-<td><strong>No</strong></td>
-</tr>
-</tbody>
-</table>
-<p>El mismo mes puede ser “intermedio” por P/ETo y “sin déficit” por balance si todavía existe reserva suficiente.</p>
-</section>
-<section id="lámina-original-16-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 16 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_16.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 16 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="ejemplo-estación-los-aguacates" class="slide level2 explanation-title">
-<h2>Ejemplo: estación Los Aguacates</h2>
+<section id="ejemplo-estación-los-aguacates-lámina-16" class="slide level2">
+<h2>Ejemplo: estación Los Aguacates <span class="slide-tag">Lámina 16</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - EJEMPLO DE CALCULO DEL B.H. SIMPLIFICADO - ESTACIÓN : LOS AGUACATES LAT.: 10º 00´51¨ LONG.: 68º 02´18¨ ALTITUD : 467 msnm CAP. ALMACENAMIENTO DEL SUELO : 100 mm PROFUNDIDAD : 90 cm</p>
+</div>
+<div class="explicacion">
 <p>La presentación incluye un caso para la estación <strong>Los Aguacates</strong>, con latitud <strong>10°00′51″</strong>, longitud <strong>68°02′18″</strong>, altitud <strong>467 m</strong>, profundidad de suelo considerada <strong>90 cm</strong> y capacidad del almacén de <strong>100 mm</strong>. Las dos figuras originales se preservan en la lámina anterior. Para analizar el ejemplo, identificar qué curvas o columnas corresponden a lluvia, demanda, almacén y déficit.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Reconocer el efecto de la capacidad de 100 mm en el caso ilustrado.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 16.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_16.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-17-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 17 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_17.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 17 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="cómo-leer-un-gráfico-de-balance" class="slide level2 explanation-title">
-<h2>Cómo leer un gráfico de balance</h2>
+<section id="cómo-leer-un-gráfico-de-balance-lámina-17" class="slide level2">
+<h2>Cómo leer un gráfico de balance <span class="slide-tag">Lámina 17</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Graficación del balance hídrico - Déficit</p>
+</div>
+<div class="explicacion">
 <p>El gráfico de balance permite observar simultáneamente el momento de las lluvias, la demanda, la recarga del almacén y los déficits. La etiqueta <strong>Déficit</strong> de la figura identifica los períodos donde <strong>ETr &lt; ETo</strong>; no basta con que la precipitación puntual sea baja. Un mismo gráfico puede comunicar la estacionalidad y la intensidad del déficit.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Localizar visualmente dónde comienza el agotamiento del agua del suelo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 17.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_17.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-18-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 18 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_18.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 18 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="caso-san-carlos-de-río-negro" class="slide level2 explanation-title">
-<h2>Caso San Carlos de Río Negro</h2>
+<section id="caso-san-carlos-de-río-negro-lámina-18" class="slide level2">
+<h2>Caso San Carlos de Río Negro <span class="slide-tag">Lámina 18</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - San Carlos de Río Negro</p>
+</div>
+<div class="explicacion">
 <p>La tabla presenta un ambiente muy húmedo: precipitación útil anual <strong>3521 mm</strong>, ETo anual <strong>520 mm</strong> y <strong>déficit 0</strong> en el resumen. El almacén permanece lleno en muchos meses y se generan excedentes continuos. Atención: los totales de almacén son <strong>sumas de estados mensuales</strong>, no una entrada anual de agua; no se deben interpretar como volumen de agua recibido.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> ¿Por qué la lluvia anual muy superior a ETo produce excedentes?</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 18.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-1">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_18_tabla_02.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Mes
+</th>
+<th>
+P útil
+</th>
+<th>
+ETo
+</th>
+<th>
+Almac
+</th>
+<th>
+ETr
+</th>
+<th>
+Def
+</th>
+<th>
+Exc
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+</tr>
+<tr>
+<td>
+Ene
+</td>
+<td>
+222
+</td>
+<td>
+46
+</td>
+<td>
+100
+</td>
+<td>
+46
+</td>
+<td>
+0
+</td>
+<td>
+113
+</td>
+</tr>
+<tr>
+<td>
+Feb
+</td>
+<td>
+229
+</td>
+<td>
+44
+</td>
+<td>
+100
+</td>
+<td>
+44
+</td>
+<td>
+0
+</td>
+<td>
+185
+</td>
+</tr>
+<tr>
+<td>
+Mar
+</td>
+<td>
+206
+</td>
+<td>
+51
+</td>
+<td>
+100
+</td>
+<td>
+51
+</td>
+<td>
+0
+</td>
+<td>
+155
+</td>
+</tr>
+<tr>
+<td>
+Abr
+</td>
+<td>
+395
+</td>
+<td>
+40
+</td>
+<td>
+100
+</td>
+<td>
+40
+</td>
+<td>
+0
+</td>
+<td>
+355
+</td>
+</tr>
+<tr>
+<td>
+May
+</td>
+<td>
+381
+</td>
+<td>
+35
+</td>
+<td>
+100
+</td>
+<td>
+35
+</td>
+<td>
+0
+</td>
+<td>
+346
+</td>
+</tr>
+<tr>
+<td>
+Jun
+</td>
+<td>
+390
+</td>
+<td>
+35
+</td>
+<td>
+100
+</td>
+<td>
+35
+</td>
+<td>
+0
+</td>
+<td>
+355
+</td>
+</tr>
+<tr>
+<td>
+Jul
+</td>
+<td>
+330
+</td>
+<td>
+37
+</td>
+<td>
+100
+</td>
+<td>
+37
+</td>
+<td>
+0
+</td>
+<td>
+293
+</td>
+</tr>
+<tr>
+<td>
+Ago
+</td>
+<td>
+328
+</td>
+<td>
+41
+</td>
+<td>
+100
+</td>
+<td>
+41
+</td>
+<td>
+0
+</td>
+<td>
+287
+</td>
+</tr>
+<tr>
+<td>
+Sep
+</td>
+<td>
+249
+</td>
+<td>
+51
+</td>
+<td>
+100
+</td>
+<td>
+51
+</td>
+<td>
+0
+</td>
+<td>
+198
+</td>
+</tr>
+<tr>
+<td>
+Oct
+</td>
+<td>
+257
+</td>
+<td>
+50
+</td>
+<td>
+100
+</td>
+<td>
+50
+</td>
+<td>
+0
+</td>
+<td>
+207
+</td>
+</tr>
+<tr>
+<td>
+Nov
+</td>
+<td>
+314
+</td>
+<td>
+45
+</td>
+<td>
+100
+</td>
+<td>
+45
+</td>
+<td>
+0
+</td>
+<td>
+269
+</td>
+</tr>
+<tr>
+<td>
+Dic
+</td>
+<td>
+220
+</td>
+<td>
+45
+</td>
+<td>
+100
+</td>
+<td>
+45
+</td>
+<td>
+0
+</td>
+<td>
+175
+</td>
+</tr>
+<tr>
+<td>
+Anual
+</td>
+<td>
+3521
+</td>
+<td>
+520
+</td>
+<td>
+1200
+</td>
+<td>
+520
+</td>
+<td>
+0
+</td>
+<td>
+2938
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_18.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-19-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 19 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_19.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 19 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="caso-la-grita" class="slide level2 explanation-title">
-<h2>Caso La Grita</h2>
+<section id="caso-la-grita-lámina-19" class="slide level2">
+<h2>Caso La Grita <span class="slide-tag">Lámina 19</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - La Grita</p>
+</div>
+<div class="explicacion">
 <p>La tabla original registra <strong>P útil anual 981 mm</strong> y <strong>ETo anual 438 mm</strong>; muestra reservas que disminuyen de enero a marzo y se recuperan desde abril. El ejemplo distingue un patrón con estacionalidad de la lluvia pero <strong>sin déficit según la tabla</strong>. La disponibilidad almacenada explica por qué una lluvia mensual inferior a la demanda no siempre se traduce en reducción de ETr.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Reconocer los meses donde el suelo pierde parte de su reserva.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 19.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-2">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_19_tabla_01.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Mes
+</th>
+<th>
+P útil
+</th>
+<th>
+ETo
+</th>
+<th>
+Almac
+</th>
+<th>
+ETr
+</th>
+<th>
+Def
+</th>
+<th>
+Exc
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+</tr>
+<tr>
+<td>
+Ene
+</td>
+<td>
+25
+</td>
+<td>
+39
+</td>
+<td>
+80
+</td>
+<td>
+39
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Feb
+</td>
+<td>
+26
+</td>
+<td>
+38
+</td>
+<td>
+68
+</td>
+<td>
+38
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Mar
+</td>
+<td>
+18
+</td>
+<td>
+49
+</td>
+<td>
+37
+</td>
+<td>
+49
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Abr
+</td>
+<td>
+150
+</td>
+<td>
+32
+</td>
+<td>
+100
+</td>
+<td>
+32
+</td>
+<td>
+0
+</td>
+<td>
+55
+</td>
+</tr>
+<tr>
+<td>
+May
+</td>
+<td>
+145
+</td>
+<td>
+37
+</td>
+<td>
+100
+</td>
+<td>
+37
+</td>
+<td>
+0
+</td>
+<td>
+108
+</td>
+</tr>
+<tr>
+<td>
+Jun
+</td>
+<td>
+108
+</td>
+<td>
+30
+</td>
+<td>
+100
+</td>
+<td>
+30
+</td>
+<td>
+0
+</td>
+<td>
+78
+</td>
+</tr>
+<tr>
+<td>
+Jul
+</td>
+<td>
+70
+</td>
+<td>
+34
+</td>
+<td>
+100
+</td>
+<td>
+34
+</td>
+<td>
+0
+</td>
+<td>
+36
+</td>
+</tr>
+<tr>
+<td>
+Ago
+</td>
+<td>
+70
+</td>
+<td>
+37
+</td>
+<td>
+100
+</td>
+<td>
+37
+</td>
+<td>
+0
+</td>
+<td>
+33
+</td>
+</tr>
+<tr>
+<td>
+Sep
+</td>
+<td>
+85
+</td>
+<td>
+41
+</td>
+<td>
+100
+</td>
+<td>
+41
+</td>
+<td>
+0
+</td>
+<td>
+44
+</td>
+</tr>
+<tr>
+<td>
+Oct
+</td>
+<td>
+131
+</td>
+<td>
+35
+</td>
+<td>
+100
+</td>
+<td>
+35
+</td>
+<td>
+0
+</td>
+<td>
+96
+</td>
+</tr>
+<tr>
+<td>
+Nov
+</td>
+<td>
+125
+</td>
+<td>
+32
+</td>
+<td>
+100
+</td>
+<td>
+32
+</td>
+<td>
+0
+</td>
+<td>
+93
+</td>
+</tr>
+<tr>
+<td>
+Dic
+</td>
+<td>
+28
+</td>
+<td>
+34
+</td>
+<td>
+94
+</td>
+<td>
+34
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Anual
+</td>
+<td>
+981
+</td>
+<td>
+438
+</td>
+<td>
+1079
+</td>
+<td>
+438
+</td>
+<td>
+0
+</td>
+<td>
+543
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_19.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-20-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 20 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_20.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 20 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="caso-san-fernando-de-apure" class="slide level2 explanation-title">
-<h2>Caso San Fernando de Apure</h2>
+<section id="caso-san-fernando-de-apure-lámina-20" class="slide level2">
+<h2>Caso San Fernando de Apure <span class="slide-tag">Lámina 20</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - San Fernando de Apure</p>
+</div>
+<div class="explicacion">
 <p>La tabla combina una <strong>estación seca intensa</strong> al principio de año y una fase lluviosa con llenado del suelo y excedentes. Los valores mostrados incluyen <strong>P anual 1447 mm</strong>, <strong>ETo 1604 mm</strong> y <strong>déficit anual 912 mm</strong>. Observar que el régimen hídrico no depende solo de las sumas anuales: la <strong>distribución mensual</strong> de P determina cuándo se agota o recarga el almacén.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Comparar los meses de déficit severo con los de excedente.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 20.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-3">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_20_tabla_04.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Mes
+</th>
+<th>
+P útil
+</th>
+<th>
+ETo
+</th>
+<th>
+Almac
+</th>
+<th>
+ETr
+</th>
+<th>
+Def
+</th>
+<th>
+Exc
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+</tr>
+<tr>
+<td>
+Ene
+</td>
+<td>
+1
+</td>
+<td>
+184
+</td>
+<td>
+0
+</td>
+<td>
+1
+</td>
+<td>
+183
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Feb
+</td>
+<td>
+3
+</td>
+<td>
+218
+</td>
+<td>
+0
+</td>
+<td>
+3
+</td>
+<td>
+215
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Mar
+</td>
+<td>
+6
+</td>
+<td>
+280
+</td>
+<td>
+0
+</td>
+<td>
+6
+</td>
+<td>
+274
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Abr
+</td>
+<td>
+67
+</td>
+<td>
+228
+</td>
+<td>
+0
+</td>
+<td>
+67
+</td>
+<td>
+161
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+May
+</td>
+<td>
+166
+</td>
+<td>
+130
+</td>
+<td>
+36
+</td>
+<td>
+130
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Jun
+</td>
+<td>
+260
+</td>
+<td>
+66
+</td>
+<td>
+100
+</td>
+<td>
+66
+</td>
+<td>
+0
+</td>
+<td>
+130
+</td>
+</tr>
+<tr>
+<td>
+Jul
+</td>
+<td>
+311
+</td>
+<td>
+56
+</td>
+<td>
+100
+</td>
+<td>
+56
+</td>
+<td>
+0
+</td>
+<td>
+255
+</td>
+</tr>
+<tr>
+<td>
+Ago
+</td>
+<td>
+286
+</td>
+<td>
+55
+</td>
+<td>
+100
+</td>
+<td>
+55
+</td>
+<td>
+0
+</td>
+<td>
+231
+</td>
+</tr>
+<tr>
+<td>
+Sep
+</td>
+<td>
+173
+</td>
+<td>
+63
+</td>
+<td>
+100
+</td>
+<td>
+63
+</td>
+<td>
+0
+</td>
+<td>
+110
+</td>
+</tr>
+<tr>
+<td>
+Oct
+</td>
+<td>
+112
+</td>
+<td>
+83
+</td>
+<td>
+100
+</td>
+<td>
+83
+</td>
+<td>
+0
+</td>
+<td>
+29
+</td>
+</tr>
+<tr>
+<td>
+Nov
+</td>
+<td>
+47
+</td>
+<td>
+100
+</td>
+<td>
+47
+</td>
+<td>
+100
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Dic
+</td>
+<td>
+15
+</td>
+<td>
+141
+</td>
+<td>
+0
+</td>
+<td>
+62
+</td>
+<td>
+79
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Anual
+</td>
+<td>
+1447
+</td>
+<td>
+1604
+</td>
+<td>
+583
+</td>
+<td>
+692
+</td>
+<td>
+912
+</td>
+<td>
+755
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_20.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-21-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 21 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_21.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 21 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="caso-maracay" class="slide level2 explanation-title">
-<h2>Caso Maracay</h2>
+<section id="caso-maracay-lámina-21" class="slide level2">
+<h2>Caso Maracay <span class="slide-tag">Lámina 21</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Maracay</p>
+</div>
+<div class="explicacion">
 <p>La tabla del material contiene <strong>P útil anual 920 mm</strong>, <strong>ETo 1125 mm</strong>, <strong>déficit 444 mm</strong> y <strong>exceso 262 mm</strong>. La reserva se recupera desde mayo, alcanza <strong>100 mm</strong> durante julio–octubre y se reduce al finalizar las lluvias. Enero–abril concentran condiciones de disponibilidad escasa. Conservar los valores originales permite contrastar este patrón con los de las prácticas previas.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> ¿En qué meses el balance identifica recarga y agotamiento?</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 21.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-4">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_21_tabla_04.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Mes
+</th>
+<th>
+P útil
+</th>
+<th>
+ETo
+</th>
+<th>
+Almac
+</th>
+<th>
+ETr
+</th>
+<th>
+Def
+</th>
+<th>
+Exc
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+</tr>
+<tr>
+<td>
+Ene
+</td>
+<td>
+8
+</td>
+<td>
+114
+</td>
+<td>
+0
+</td>
+<td>
+31
+</td>
+<td>
+83
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Feb
+</td>
+<td>
+6
+</td>
+<td>
+122
+</td>
+<td>
+0
+</td>
+<td>
+6
+</td>
+<td>
+116
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Mar
+</td>
+<td>
+5
+</td>
+<td>
+147
+</td>
+<td>
+0
+</td>
+<td>
+5
+</td>
+<td>
+142
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Abr
+</td>
+<td>
+28
+</td>
+<td>
+127
+</td>
+<td>
+0
+</td>
+<td>
+28
+</td>
+<td>
+99
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+May
+</td>
+<td>
+109
+</td>
+<td>
+99
+</td>
+<td>
+10
+</td>
+<td>
+99
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Jun
+</td>
+<td>
+154
+</td>
+<td>
+76
+</td>
+<td>
+88
+</td>
+<td>
+76
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Jul
+</td>
+<td>
+134
+</td>
+<td>
+71
+</td>
+<td>
+100
+</td>
+<td>
+71
+</td>
+<td>
+0
+</td>
+<td>
+51
+</td>
+</tr>
+<tr>
+<td>
+Ago
+</td>
+<td>
+194
+</td>
+<td>
+64
+</td>
+<td>
+100
+</td>
+<td>
+64
+</td>
+<td>
+0
+</td>
+<td>
+130
+</td>
+</tr>
+<tr>
+<td>
+Sep
+</td>
+<td>
+131
+</td>
+<td>
+64
+</td>
+<td>
+100
+</td>
+<td>
+64
+</td>
+<td>
+0
+</td>
+<td>
+67
+</td>
+</tr>
+<tr>
+<td>
+Oct
+</td>
+<td>
+85
+</td>
+<td>
+71
+</td>
+<td>
+100
+</td>
+<td>
+71
+</td>
+<td>
+0
+</td>
+<td>
+14
+</td>
+</tr>
+<tr>
+<td>
+Nov
+</td>
+<td>
+45
+</td>
+<td>
+76
+</td>
+<td>
+69
+</td>
+<td>
+76
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Dic
+</td>
+<td>
+21
+</td>
+<td>
+94
+</td>
+<td>
+0
+</td>
+<td>
+90
+</td>
+<td>
+4
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Anual
+</td>
+<td>
+920
+</td>
+<td>
+1125
+</td>
+<td>
+567
+</td>
+<td>
+681
+</td>
+<td>
+444
+</td>
+<td>
+262
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_21.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-22-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 22 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_22.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 22 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="caso-coro" class="slide level2 explanation-title">
-<h2>Caso Coro</h2>
+<section id="caso-coro-lámina-22" class="slide level2">
+<h2>Caso Coro <span class="slide-tag">Lámina 22</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Coro</p>
+</div>
+<div class="explicacion">
 <p>Coro presenta el patrón más seco de los ejemplos: <strong>P anual 427 mm</strong>, <strong>ETo 2225 mm</strong>, <strong>déficit 1798 mm</strong> y <strong>sin excedentes</strong> en la tabla. El almacén está en cero en todos los meses, por lo que la demanda no satisfecha es alta. Este caso contrasta con Río Negro y muestra la importancia tanto del clima como de la distribución temporal de entradas y salidas.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Comparar por qué dos localidades pueden tener déficits muy diferentes.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 22.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-5">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_22_tabla_01.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Mes
+</th>
+<th>
+P útil
+</th>
+<th>
+ETo
+</th>
+<th>
+Almac
+</th>
+<th>
+ETr
+</th>
+<th>
+Def
+</th>
+<th>
+Exc
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+<td>
+(mm)
+</td>
+</tr>
+<tr>
+<td>
+Ene
+</td>
+<td>
+35
+</td>
+<td>
+167
+</td>
+<td>
+0
+</td>
+<td>
+35
+</td>
+<td>
+132
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Feb
+</td>
+<td>
+17
+</td>
+<td>
+181
+</td>
+<td>
+0
+</td>
+<td>
+17
+</td>
+<td>
+164
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Mar
+</td>
+<td>
+8
+</td>
+<td>
+223
+</td>
+<td>
+0
+</td>
+<td>
+8
+</td>
+<td>
+215
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Abr
+</td>
+<td>
+21
+</td>
+<td>
+210
+</td>
+<td>
+0
+</td>
+<td>
+21
+</td>
+<td>
+189
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+May
+</td>
+<td>
+26
+</td>
+<td>
+209
+</td>
+<td>
+0
+</td>
+<td>
+26
+</td>
+<td>
+183
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Jun
+</td>
+<td>
+22
+</td>
+<td>
+205
+</td>
+<td>
+0
+</td>
+<td>
+22
+</td>
+<td>
+183
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Jul
+</td>
+<td>
+36
+</td>
+<td>
+209
+</td>
+<td>
+0
+</td>
+<td>
+36
+</td>
+<td>
+173
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Ago
+</td>
+<td>
+31
+</td>
+<td>
+211
+</td>
+<td>
+0
+</td>
+<td>
+31
+</td>
+<td>
+180
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Sep
+</td>
+<td>
+42
+</td>
+<td>
+201
+</td>
+<td>
+0
+</td>
+<td>
+42
+</td>
+<td>
+159
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Oct
+</td>
+<td>
+66
+</td>
+<td>
+117
+</td>
+<td>
+0
+</td>
+<td>
+66
+</td>
+<td>
+51
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Nov
+</td>
+<td>
+65
+</td>
+<td>
+147
+</td>
+<td>
+0
+</td>
+<td>
+65
+</td>
+<td>
+82
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Dic
+</td>
+<td>
+58
+</td>
+<td>
+145
+</td>
+<td>
+0
+</td>
+<td>
+58
+</td>
+<td>
+87
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+Anual
+</td>
+<td>
+427
+</td>
+<td>
+2225
+</td>
+<td>
+0
+</td>
+<td>
+427
+</td>
+<td>
+1798
+</td>
+<td>
+0
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_22.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
 <section id="refinamientos-del-balance" class="slide level2 section-title">
 <h2>Refinamientos del balance</h2>
-<p><strong>Bloque 5 de 8</strong></p>
+<hr>
 </section>
-<section id="lámina-original-23-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 23 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_23.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 23 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="cómo-refinar-un-balance" class="slide level2 explanation-title">
-<h2>¿Cómo refinar un balance?</h2>
+<section id="cómo-refinar-un-balance-lámina-23" class="slide level2">
+<h2>¿Cómo refinar un balance? <span class="slide-tag">Lámina 23</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Con relación a los aportes Lluvia efectiva Aportes por escurrimiento y capilaridad - Con relación a la demanda (EVAPOTRANSPIRACIÓN) Considerar la demanda de una superficie particular en lugar de la ETo Separar Evaporación desde el suelo de transpiración Considerar que ETR depende del agua disponible Estimar diferentes demandas en días lluviosos y secos - Refinamientos del balance - Con relación al almacén Considerar la capacidad de almacenamiento de acuerdo al tipo de suelo y la profundidad de enraizamiento Considerar varias capas de suelo. Considerar que el suelo puede llegar a valores superiores a capacidad de campo. Considerar que el suelo puede secarse hasta valores inferiores al límite de marchitez permanente</p>
+</div>
+<div class="explicacion">
 <p>La presentación agrupa las mejoras en tres frentes. <strong>Aportes:</strong> lluvia efectiva, escurrimiento y ascenso capilar. <strong>Demanda:</strong> ET propia del cultivo, evaporación del suelo, dependencia de la humedad y diferencias entre días secos y lluviosos. <strong>Almacén:</strong> capacidad dependiente de textura/raíces, capas múltiples y estados por encima o por debajo de referencias de retención. Cada refinamiento modifica supuestos del modelo básico.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Elegir el refinamiento que más importaría en una parcela de raíces superficiales.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 23.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_23.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-24-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 24 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_24.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 24 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="precipitación-efectiva-pérdidas-y-umbrales" class="slide level2 explanation-title">
-<h2>Precipitación efectiva: pérdidas y umbrales</h2>
+<section id="precipitación-efectiva-pérdidas-y-umbrales-lámina-24" class="slide level2">
+<h2>Precipitación efectiva: pérdidas y umbrales <span class="slide-tag">Lámina 24</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Con relación a los aportes. Ejemplos de cálculo de la precipitación efectiva - Coeficiente de perdidas (%) segun pendiente y textura Modificado de Rojas, (1983). “Hidrología de Tierras Agrícolas”. CIDIAT. - EJEMPLO : SUELO Fa, PENDIENTE 2 %, PRECIPITACION 125 mm COEFICIENTE DE PERDIDAS : 15 % PERDIDAS = 125 mm * 0.15 = 18.8 mm PRECIPITACION EFECTIVA = PRECIPITACION - PERDIDAS PRECIPITACION EFECTIVA = 125.0 - 18.8 = 106.2 mm - Otros métodos para calcular lluvia efectiva se basan en umbrales. En la India, por ej., La lluvia efectiva es aquella precipitación diaria mayor a 5 mm pero menor a 25 mm, y que sume mas de 75 mm en un decadiario (10 dias) - Refinamientos del balance hídrico</p>
+</div>
+<div class="explicacion">
 <p>El ejemplo del material utiliza <strong>125 mm</strong> de precipitación y un coeficiente de pérdidas del <strong>15 %</strong> para suelo Fa y pendiente de 2 %. La pérdida aproximada es <strong>18,8 mm</strong> y la precipitación efectiva <strong>106,2 mm</strong>. También menciona un <strong>criterio aplicado en India</strong> con umbrales diarios y acumulados decadiarios: debe entenderse como ejemplo contextual, no una regla universal.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Calcular P efectiva cuando las pérdidas porcentuales son conocidas.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 24.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_24.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-25-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 25 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_25.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 25 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="la-demanda-depende-del-método-de-estimación" class="slide level2 explanation-title">
-<h2>La demanda depende del método de estimación</h2>
+<section id="la-demanda-depende-del-método-de-estimación-lámina-25" class="slide level2">
+<h2>La demanda depende del método de estimación <span class="slide-tag">Lámina 25</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Con relación a la demanda - 1. Problemas relacionados con el cálculo de ETo - Comparación de fórmulas empíricas de ETo - Estación : Manuelote (Zulia, Serial 1000) - Refinamientos del balance hídrico</p>
+</div>
+<div class="explicacion">
 <p>La lámina contrasta fórmulas empíricas de <strong>ETo</strong> usando el caso de Manuelote, Zulia. Distintas ecuaciones pueden producir valores distintos incluso para la misma estación porque requieren variables y supuestos diferentes. Antes de comparar resultados, revisar periodos, unidades, disponibilidad de observaciones y método utilizado.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Explicar por qué un sesgo en ETo se transmite al déficit estimado.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 25.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_25.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-26-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 26 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_26.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 26 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="eto-etc-y-suelo-desnudo" class="slide level2 explanation-title">
-<h2>ETo, ETc y suelo desnudo</h2>
+<section id="eto-etc-y-suelo-desnudo-lámina-26" class="slide level2">
+<h2>ETo, ETc y suelo desnudo <span class="slide-tag">Lámina 26</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Con relación a la demanda - 2. Demanda de diferentes superficies evaporantes - a) Superficie de Referencia : se usa ETo b) Cultivo Específico : se usa ETc : ETc = ETo x Kc c) Suelo Desnudo : se usa ETmi : ETmi = ETo x Coef. Empírico (0.40) - Refinamientos del balance hídrico</p>
+</div>
+<div class="explicacion">
 <p>El material distingue la referencia (<strong>ETo</strong>), la demanda específica de cultivo (<strong>ETc = ETo × Kc</strong>) y la del suelo desnudo (<strong>ETmi = ETo × coeficiente empírico de 0,40</strong>). Este 0,40 es el valor ilustrativo consignado en la diapositiva; no equivale a una constante física universal. El coeficiente Kc varía con el cultivo y su fase fenológica.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Describir qué cambia si el Kc del cultivo sube durante el ciclo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 26.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_26.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-27-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 27 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_27.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 27 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="representaciones-más-realistas-de-evapotranspiración" class="slide level2 explanation-title">
-<h2>Representaciones más realistas de evapotranspiración</h2>
+<section id="representaciones-más-realistas-de-evapotranspiración-lámina-27" class="slide level2">
+<h2>Representaciones más realistas de evapotranspiración <span class="slide-tag">Lámina 27</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Refinamientos del balance hídrico</p>
+</div>
+<div class="explicacion">
 <p>La figura original amplía la discusión del refinamiento por demanda. Su lectura debe conectarse con la diferencia entre <strong>demanda potencial del cultivo</strong> y <strong>consumo real condicionado por el agua disponible</strong>. Para no perder información gráfica, se conserva la lámina íntegra, incluida la figura insertada en el PowerPoint.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Localizar en la figura qué proceso o variable modifica la demanda.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 27.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_27.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-28-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 28 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_28.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 28 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="reducción-de-etr-durante-el-agotamiento" class="slide level2 explanation-title">
-<h2>Reducción de ETr durante el agotamiento</h2>
+<section id="reducción-de-etr-durante-el-agotamiento-lámina-28" class="slide level2">
+<h2>Reducción de ETr durante el agotamiento <span class="slide-tag">Lámina 28</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - 1- f =0.6 - Considerar que ETR depende del agua disponible . Disminución de la tasa ETr/ETc según la fracción de agotamiento del agua del suelo (f) - Fracción de agua aprovechable - ETr/ETc - Refinamientos del balance hídrico</p>
+</div>
+<div class="explicacion">
 <p>La gráfica ilustra la caída de la razón <strong>ETr/ETc</strong> cuando disminuye la fracción de agua aprovechable en el suelo. El umbral de agotamiento <strong>f</strong> marca la transición a estrés: antes de ese límite el consumo real puede acompañar la demanda; después, la disponibilidad limita la transpiración. La posición exacta del umbral depende de cultivo y condiciones ambientales.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Interpretar por qué la curva no debe mantenerse en 1 bajo agotamiento severo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 28.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_28.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-29-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 29 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_29.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 29 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="dos-cultivos-distinta-tolerancia-al-agotamiento" class="slide level2 explanation-title">
-<h2>Dos cultivos, distinta tolerancia al agotamiento</h2>
+<section id="dos-cultivos-distinta-tolerancia-al-agotamiento-lámina-29" class="slide level2">
+<h2>Dos cultivos, distinta tolerancia al agotamiento <span class="slide-tag">Lámina 29</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - f DEPENDE DEL TIPO DE CULTIVO Y DEL VALOR DIARIO DE ETo. EJEMPLO : 1) GRUPO DE CEREALES TROPICALES : MAIZ, SORGO, ETC. RANGO DE ETo : 4-6 mm d-1 ENTONCES : “f” = 0.6 SI CAPACIDAD DE ALMACENAMIENTO = 80 mm =&gt; 80 mm * 0.4 = 32.0 mm El agua aprovechable en el suelo puede bajar hasta 32 mm antes de que ETr se haga menor que ETo 2) GRUPO DE HORTALIZAS : TOMATE, PIMENTON, ETC. RANGO DE ETo : 4-6 mm d-1 ENTONCES : “f” = 0.3 SI CAPACIDAD DE ALMACENAMIENTO = 80 mm =&gt; 80 mm * 0.7 = 56.0 mm ETr se hace menor que ETo cuando en el suelo todavía quedan 56 mm de agua - Refinamientos del balance hídrico</p>
+</div>
+<div class="explicacion">
 <p>Para un almacén de <strong>80 mm</strong> y ETo diaria <strong>4–6 mm</strong>, el ejemplo usa <strong>f = 0,6</strong> en cereales tropicales; puede agotarse el 60 % y quedan <strong>32 mm</strong> antes de reducir ETr. Para hortalizas usa <strong>f = 0,3</strong>, quedando <strong>56 mm</strong>. La diferencia muestra que las plantas no responden igual al mismo contenido de agua del suelo.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Justificar cuál de los dos grupos exige reposición de agua más temprana.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 29.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_29.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="interpretación-del-umbral-f" class="slide level2">
-<h2>Interpretación del umbral f</h2>
-<table class="caption-top">
-<colgroup>
-<col style="width: 20%">
-<col style="width: 26%">
-<col style="width: 26%">
-<col style="width: 26%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Grupo de cultivos</th>
-<th style="text-align: right;">Fracción de agotamiento f</th>
-<th style="text-align: right;">Almacén inicial</th>
-<th style="text-align: right;">Umbral de agua restante</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Cereales tropicales</td>
-<td style="text-align: right;">0,60</td>
-<td style="text-align: right;">80 mm</td>
-<td style="text-align: right;">32 mm</td>
-</tr>
-<tr class="even">
-<td>Hortalizas</td>
-<td style="text-align: right;">0,30</td>
-<td style="text-align: right;">80 mm</td>
-<td style="text-align: right;">56 mm</td>
-</tr>
-</tbody>
-</table>
-<p>El segundo grupo comienza a experimentar restricciones con <strong>más agua remanente</strong>: necesita una reposición más temprana. Los valores son los <strong>supuestos del ejemplo original</strong>.</p>
-</section>
-<section id="lámina-original-30-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 30 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_30.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 30 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="escorrentía-y-erosión" class="slide level2 explanation-title">
-<h2>Escorrentía y erosión</h2>
+<section id="escorrentía-y-erosión-lámina-30" class="slide level2">
+<h2>Escorrentía y erosión <span class="slide-tag">Lámina 30</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Erosión</p>
+</div>
+<div class="explicacion">
 <p>La diapositiva destaca <strong>erosión</strong> como consecuencia relevante del manejo del agua. Parte de la precipitación puede salir por escorrentía superficial; al hacerlo, puede arrastrar suelo y reducir el aporte realmente infiltrado. En un balance más completo, el agua escurrida no debería contarse como agua disponible en la zona radicular.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Conectar intensidad de lluvia, escorrentía, pérdidas de suelo y lluvia efectiva.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 30.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_30.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
 <section id="variabilidad-interanual-y-frecuencias" class="slide level2 section-title">
 <h2>Variabilidad interanual y frecuencias</h2>
-<p><strong>Bloque 6 de 8</strong></p>
+<hr>
 </section>
-<section id="lámina-original-31-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 31 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_31.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 31 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="componentes-comparados-entre-años" class="slide level2 explanation-title">
-<h2>Componentes comparados entre años</h2>
+<section id="componentes-comparados-entre-años-lámina-31" class="slide level2">
+<h2>Componentes comparados entre años <span class="slide-tag">Lámina 31</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Año 1 ETr (mm) Déficit (mm) Escorrentía (mm) Almacén del suelo (mm) ETr/ETm - Componentes del balance hidrico ETr (mm) Déficit (mm) Escorrentía (mm) Almacén del suelo (mm) ETr/ETc - Año 2 ETr (mm) Déficit (mm) Escorrentía (mm) Almacén del suelo (mm) ETr/ETm - Año 3 ETr (mm) Déficit (mm) Escorrentía (mm) Almacén del suelo (mm) ETr/ETc - Año n ETr (mm) Déficit (mm) Escorrentía (mm) Almacén del suelo (mm) ETr/ETc - :::::</p>
+</div>
+<div class="explicacion">
 <p>El esquema enumera por año <strong>ETr, déficit, escorrentía, almacén del suelo y ETr/ETm (o ETr/ETc)</strong>. La idea central es comparar las mismas variables para muchos años con idénticos procedimientos, no solo describir un año promedio. Las diferencias interanuales permiten valorar la frecuencia y severidad de situaciones desfavorables.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Determinar qué variable usarías para cuantificar estrés hídrico entre años.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 31.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_31.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-32-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 32 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_32.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 32 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="variabilidad-interanual-y-riesgo" class="slide level2 explanation-title">
-<h2>Variabilidad interanual y riesgo</h2>
+<section id="variabilidad-interanual-y-riesgo-lámina-32" class="slide level2">
+<h2>Variabilidad interanual y riesgo <span class="slide-tag">Lámina 32</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Análisis de la variabilidad interanual de los resultados</p>
+</div>
+<div class="explicacion">
 <p>Una secuencia de balances anuales puede resumirse con media, dispersión, percentiles y probabilidad de exceder umbrales de déficit o exceso. Para el análisis agrícola conviene separar la <strong>magnitud del evento</strong> de su <strong>frecuencia histórica</strong>. Una media anual puede ocultar años críticos para el rendimiento.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> ¿Por qué conviene ordenar resultados anuales antes de estimar probabilidades?</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 32.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_32.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-33-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 33 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_33.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 33 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="de-los-datos-originales-a-la-distribución" class="slide level2 explanation-title">
-<h2>De los datos originales a la distribución</h2>
+<section id="de-los-datos-originales-a-la-distribución-lámina-33" class="slide level2">
+<h2>De los datos originales a la distribución <span class="slide-tag">Lámina 33</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Cuadro 3.5.11. Resumen de Cálculos del Balance Hídrico (valores originales)</p>
+</div>
+<div class="explicacion">
 <p>El Cuadro 3.5.11 reúne resultados de balances originales. Cada fila representa una unidad temporal y cada columna una variable del balance. Primero deben verificarse el sentido de cada variable y las unidades; después pueden ordenarse los resultados de una variable específica para construir su distribución de frecuencia.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Seleccionar una columna de interés y explicar qué sería un resultado alto o bajo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 33.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-6">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_33_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Año
+</th>
+<th>
+Mes inicio Húmedo
+</th>
+<th>
+Mes Término Húmedo
+</th>
+<th>
+Longitud Húmedo
+</th>
+<th>
+Nº Meses Déficit
+</th>
+<th>
+Nº Meses Exceso
+</th>
+<th>
+Total Déficit
+</th>
+<th>
+Total Exceso
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+1981
+</td>
+<td>
+4
+</td>
+<td>
+12
+</td>
+<td>
+9
+</td>
+<td>
+3
+</td>
+<td>
+6
+</td>
+<td>
+331
+</td>
+<td>
+506
+</td>
+</tr>
+<tr>
+<td>
+1982
+</td>
+<td>
+4
+</td>
+<td>
+11
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+2
+</td>
+<td>
+440
+</td>
+<td>
+26
+</td>
+</tr>
+<tr>
+<td>
+1983
+</td>
+<td>
+5
+</td>
+<td>
+11
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+3
+</td>
+<td>
+483
+</td>
+<td>
+88
+</td>
+</tr>
+<tr>
+<td>
+1984
+</td>
+<td>
+6
+</td>
+<td>
+11
+</td>
+<td>
+6
+</td>
+<td>
+6
+</td>
+<td>
+1
+</td>
+<td>
+594
+</td>
+<td>
+21
+</td>
+</tr>
+<tr>
+<td>
+1985
+</td>
+<td>
+6
+</td>
+<td>
+12
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+3
+</td>
+<td>
+502
+</td>
+<td>
+67
+</td>
+</tr>
+<tr>
+<td>
+1986
+</td>
+<td>
+5
+</td>
+<td>
+11
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+5
+</td>
+<td>
+404
+</td>
+<td>
+86
+</td>
+</tr>
+<tr>
+<td>
+1987
+</td>
+<td>
+5
+</td>
+<td>
+11
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+4
+</td>
+<td>
+473
+</td>
+<td>
+134
+</td>
+</tr>
+<tr>
+<td>
+1988
+</td>
+<td>
+6
+</td>
+<td>
+12
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+6
+</td>
+<td>
+564
+</td>
+<td>
+397
+</td>
+</tr>
+<tr>
+<td>
+1989
+</td>
+<td>
+6
+</td>
+<td>
+11
+</td>
+<td>
+6
+</td>
+<td>
+6
+</td>
+<td>
+3
+</td>
+<td>
+499
+</td>
+<td>
+277
+</td>
+</tr>
+<tr>
+<td>
+1990
+</td>
+<td>
+6
+</td>
+<td>
+12
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+4
+</td>
+<td>
+524
+</td>
+<td>
+189
+</td>
+</tr>
+<tr>
+<td>
+1991
+</td>
+<td>
+6
+</td>
+<td>
+12
+</td>
+<td>
+7
+</td>
+<td>
+5
+</td>
+<td>
+4
+</td>
+<td>
+542
+</td>
+<td>
+147
+</td>
+</tr>
+<tr>
+<td>
+1992
+</td>
+<td>
+7
+</td>
+<td>
+11
+</td>
+<td>
+5
+</td>
+<td>
+7
+</td>
+<td>
+2
+</td>
+<td>
+493
+</td>
+<td>
+104
+</td>
+</tr>
+<tr>
+<td>
+1993
+</td>
+<td>
+7
+</td>
+<td>
+12
+</td>
+<td>
+6
+</td>
+<td>
+5
+</td>
+<td>
+3
+</td>
+<td>
+350
+</td>
+<td>
+145
+</td>
+</tr>
+<tr>
+<td>
+1994
+</td>
+<td>
+4
+</td>
+<td>
+11
+</td>
+<td>
+8
+</td>
+<td>
+4
+</td>
+<td>
+3
+</td>
+<td>
+529
+</td>
+<td>
+215
+</td>
+</tr>
+<tr>
+<td>
+1995
+</td>
+<td>
+7
+</td>
+<td>
+12
+</td>
+<td>
+6
+</td>
+<td>
+6
+</td>
+<td>
+3
+</td>
+<td>
+485
+</td>
+<td>
+257
+</td>
+</tr>
+<tr>
+<td>
+1996
+</td>
+<td>
+5
+</td>
+<td>
+12
+</td>
+<td>
+8
+</td>
+<td>
+4
+</td>
+<td>
+5
+</td>
+<td>
+484
+</td>
+<td>
+523
+</td>
+</tr>
+<tr>
+<td>
+1997
+</td>
+<td>
+7
+</td>
+<td>
+11
+</td>
+<td>
+5
+</td>
+<td>
+7
+</td>
+<td>
+3
+</td>
+<td>
+497
+</td>
+<td>
+101
+</td>
+</tr>
+<tr>
+<td>
+1998
+</td>
+<td>
+4
+</td>
+<td>
+11
+</td>
+<td>
+8
+</td>
+<td>
+4
+</td>
+<td>
+4
+</td>
+<td>
+410
+</td>
+<td>
+165
+</td>
+</tr>
+<tr>
+<td>
+1999
+</td>
+<td>
+4
+</td>
+<td>
+12
+</td>
+<td>
+8
+</td>
+<td>
+4
+</td>
+<td>
+5
+</td>
+<td>
+406
+</td>
+<td>
+794
+</td>
+</tr>
+<tr>
+<td>
+2000
+</td>
+<td>
+8
+</td>
+<td>
+11
+</td>
+<td>
+4
+</td>
+<td>
+8
+</td>
+<td>
+2
+</td>
+<td>
+575
+</td>
+<td>
+168
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_33.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-34-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 34 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_34.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 34 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="ordenar-observaciones-y-asignar-frecuencia" class="slide level2 explanation-title">
-<h2>Ordenar observaciones y asignar frecuencia</h2>
+<section id="ordenar-observaciones-y-asignar-frecuencia-lámina-34" class="slide level2">
+<h2>Ordenar observaciones y asignar frecuencia <span class="slide-tag">Lámina 34</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Cuadro 3.5.12. Resumen de Cálculos del Balance Hídrico (valores ordenados)</p>
+</div>
+<div class="explicacion">
 <p>El Cuadro 3.5.12 presenta datos ordenados, paso necesario para estimar probabilidades empíricas y comparar años secos/húmedos. Cuando se usa una posición de orden <code>m</code>, el porcentaje depende del <strong>denominador o fórmula de posición</strong> escogidos; esa convención debe declararse explícitamente. No debe confundirse el rango de un dato con su año de ocurrencia.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Identificar de qué lado del ordenamiento quedan los déficits más altos.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 34.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-7">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_34_tabla_02.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Mes inicio Húmedo
+</th>
+<th>
+Mes Término Húmedo
+</th>
+<th>
+Longitud Húmedo
+</th>
+<th>
+Nº Meses Déficit
+</th>
+<th>
+Nº Meses Exceso
+</th>
+<th>
+Total Déficit
+</th>
+<th>
+Total Exceso
+</th>
+<th>
+m
+</th>
+<th>
+F (%)
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+4
+</td>
+<td>
+11.0
+</td>
+<td>
+9.0
+</td>
+<td>
+8.0
+</td>
+<td>
+6.0
+</td>
+<td>
+594.0
+</td>
+<td>
+794.0
+</td>
+<td>
+1.0
+</td>
+<td>
+5.0
+</td>
+</tr>
+<tr>
+<td>
+4
+</td>
+<td>
+11.0
+</td>
+<td>
+8.0
+</td>
+<td>
+7.0
+</td>
+<td>
+6.0
+</td>
+<td>
+575.0
+</td>
+<td>
+523.0
+</td>
+<td>
+2.0
+</td>
+<td>
+10.0
+</td>
+</tr>
+<tr>
+<td>
+4
+</td>
+<td>
+11.0
+</td>
+<td>
+8.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+564.0
+</td>
+<td>
+506.0
+</td>
+<td>
+3.0
+</td>
+<td>
+15.0
+</td>
+</tr>
+<tr>
+<td>
+4
+</td>
+<td>
+11.0
+</td>
+<td>
+8.0
+</td>
+<td>
+6.0
+</td>
+<td>
+5.0
+</td>
+<td>
+542.0
+</td>
+<td>
+397.0
+</td>
+<td>
+4.0
+</td>
+<td>
+20.0
+</td>
+</tr>
+<tr>
+<td>
+4
+</td>
+<td>
+11.0
+</td>
+<td>
+8.0
+</td>
+<td>
+6.0
+</td>
+<td>
+5.0
+</td>
+<td>
+529.0
+</td>
+<td>
+277.0
+</td>
+<td>
+5.0
+</td>
+<td>
+25.0
+</td>
+</tr>
+<tr>
+<td>
+5
+</td>
+<td>
+11.0
+</td>
+<td>
+7.0
+</td>
+<td>
+6.0
+</td>
+<td>
+4.0
+</td>
+<td>
+524.0
+</td>
+<td>
+257.0
+</td>
+<td>
+6.0
+</td>
+<td>
+30.0
+</td>
+</tr>
+<tr>
+<td>
+5
+</td>
+<td>
+11.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+4.0
+</td>
+<td>
+502.0
+</td>
+<td>
+215.0
+</td>
+<td>
+7.0
+</td>
+<td>
+35.0
+</td>
+</tr>
+<tr>
+<td>
+5
+</td>
+<td>
+11.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+4.0
+</td>
+<td>
+499.0
+</td>
+<td>
+189.0
+</td>
+<td>
+8.0
+</td>
+<td>
+40.0
+</td>
+</tr>
+<tr>
+<td>
+5
+</td>
+<td>
+11.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+4.0
+</td>
+<td>
+497.0
+</td>
+<td>
+168.0
+</td>
+<td>
+9.0
+</td>
+<td>
+45.0
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+11.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+3.0
+</td>
+<td>
+493.0
+</td>
+<td>
+165.0
+</td>
+<td>
+10.0
+</td>
+<td>
+50.0
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+11.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+3.0
+</td>
+<td>
+485.0
+</td>
+<td>
+147.0
+</td>
+<td>
+11.0
+</td>
+<td>
+55.0
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+12.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+3.0
+</td>
+<td>
+484.0
+</td>
+<td>
+145.0
+</td>
+<td>
+12.0
+</td>
+<td>
+60.0
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+12.0
+</td>
+<td>
+7.0
+</td>
+<td>
+5.0
+</td>
+<td>
+3.0
+</td>
+<td>
+483.0
+</td>
+<td>
+134.0
+</td>
+<td>
+13.0
+</td>
+<td>
+65.0
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+12.0
+</td>
+<td>
+6.0
+</td>
+<td>
+5.0
+</td>
+<td>
+3.0
+</td>
+<td>
+473.0
+</td>
+<td>
+104.0
+</td>
+<td>
+14.0
+</td>
+<td>
+70.0
+</td>
+</tr>
+<tr>
+<td>
+6
+</td>
+<td>
+12.0
+</td>
+<td>
+6.0
+</td>
+<td>
+5.0
+</td>
+<td>
+3.0
+</td>
+<td>
+440.0
+</td>
+<td>
+101.0
+</td>
+<td>
+15.0
+</td>
+<td>
+75.0
+</td>
+</tr>
+<tr>
+<td>
+7
+</td>
+<td>
+12.0
+</td>
+<td>
+6.0
+</td>
+<td>
+4.0
+</td>
+<td>
+3.0
+</td>
+<td>
+410.0
+</td>
+<td>
+88.0
+</td>
+<td>
+16.0
+</td>
+<td>
+80.0
+</td>
+</tr>
+<tr>
+<td>
+7
+</td>
+<td>
+12.0
+</td>
+<td>
+6.0
+</td>
+<td>
+4.0
+</td>
+<td>
+2.0
+</td>
+<td>
+406.0
+</td>
+<td>
+86.0
+</td>
+<td>
+17.0
+</td>
+<td>
+85.0
+</td>
+</tr>
+<tr>
+<td>
+7
+</td>
+<td>
+12.0
+</td>
+<td>
+5.0
+</td>
+<td>
+4.0
+</td>
+<td>
+2.0
+</td>
+<td>
+404.0
+</td>
+<td>
+67.0
+</td>
+<td>
+18.0
+</td>
+<td>
+90.0
+</td>
+</tr>
+<tr>
+<td>
+7
+</td>
+<td>
+12.0
+</td>
+<td>
+5.0
+</td>
+<td>
+4.0
+</td>
+<td>
+2.0
+</td>
+<td>
+350.0
+</td>
+<td>
+26.0
+</td>
+<td>
+19.0
+</td>
+<td>
+95.0
+</td>
+</tr>
+<tr>
+<td>
+8
+</td>
+<td>
+12.0
+</td>
+<td>
+4.0
+</td>
+<td>
+3.0
+</td>
+<td>
+1.0
+</td>
+<td>
+331.0
+</td>
+<td>
+21.0
+</td>
+<td>
+20.0
+</td>
+<td>
+100.0
+</td>
+</tr>
+<tr>
+<td>
+Promedio
+</td>
+<td>
+11.5
+</td>
+<td>
+6.8
+</td>
+<td>
+5.2
+</td>
+<td>
+3.6
+</td>
+<td>
+479.3
+</td>
+<td>
+220.5
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Prob. 25%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Prob. 75%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-box">
+<div class="table-caption">
+lamina_34_tabla_04.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+12
+</th>
+<th>
+6
+</th>
+<th>
+5
+</th>
+<th>
+3
+</th>
+<th>
+440
+</th>
+<th>
+101
+</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div>
+<div class="table-box">
+<div class="table-caption">
+lamina_34_tabla_06.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+11
+</th>
+<th>
+8
+</th>
+<th>
+6
+</th>
+<th>
+5
+</th>
+<th>
+529
+</th>
+<th>
+277
+</th>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_34.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-35-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 35 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_35.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 35 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="interpretar-una-tabla-de-frecuencia" class="slide level2 explanation-title">
-<h2>Interpretar una tabla de frecuencia</h2>
+<section id="interpretar-una-tabla-de-frecuencia-lámina-35" class="slide level2">
+<h2>Interpretar una tabla de frecuencia <span class="slide-tag">Lámina 35</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
 <p>La tabla histórica del material permite convertir un valor del balance en una frecuencia acumulada. Si se ordena de menor a mayor, la frecuencia acumulada responde aproximadamente a qué proporción de observaciones son <strong>menores o iguales</strong> que un valor. Para la probabilidad de <strong>exceder</strong> un déficit se debe tomar el complemento, cuidando la convención adoptada.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Distinguir P(Déficit ≤ d) de P(Déficit &gt; d).</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 35.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-8">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_35_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Unnamed: 0
+</th>
+<th>
+DÉFICITS (valores ORIGINALES)
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Unnamed: 4
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Unnamed: 7
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+<th>
+Unnamed: 10
+</th>
+<th>
+Unnamed: 11
+</th>
+<th>
+Unnamed: 12
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Año
+</td>
+<td>
+Ene
+</td>
+<td>
+Feb
+</td>
+<td>
+Mar
+</td>
+<td>
+Abr
+</td>
+<td>
+May
+</td>
+<td>
+Jun
+</td>
+<td>
+Jul
+</td>
+<td>
+Ago
+</td>
+<td>
+Sept
+</td>
+<td>
+Oct
+</td>
+<td>
+Nov
+</td>
+<td>
+Dic
+</td>
+</tr>
+<tr>
+<td>
+1981
+</td>
+<td>
+100
+</td>
+<td>
+96
+</td>
+<td>
+135
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1982
+</td>
+<td>
+41
+</td>
+<td>
+119
+</td>
+<td>
+154
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+39
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+87
+</td>
+</tr>
+<tr>
+<td>
+1983
+</td>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+153
+</td>
+<td>
+50
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+52
+</td>
+</tr>
+<tr>
+<td>
+1984
+</td>
+<td>
+106
+</td>
+<td>
+119
+</td>
+<td>
+154
+</td>
+<td>
+104
+</td>
+<td>
+95
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+16
+</td>
+</tr>
+<tr>
+<td>
+1985
+</td>
+<td>
+108
+</td>
+<td>
+119
+</td>
+<td>
+154
+</td>
+<td>
+86
+</td>
+<td>
+35
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1986
+</td>
+<td>
+49
+</td>
+<td>
+113
+</td>
+<td>
+154
+</td>
+<td>
+29
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+59
+</td>
+</tr>
+<tr>
+<td>
+1987
+</td>
+<td>
+105
+</td>
+<td>
+120
+</td>
+<td>
+144
+</td>
+<td>
+86
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+18
+</td>
+</tr>
+<tr>
+<td>
+1988
+</td>
+<td>
+108
+</td>
+<td>
+108
+</td>
+<td>
+154
+</td>
+<td>
+119
+</td>
+<td>
+75
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1989
+</td>
+<td>
+82
+</td>
+<td>
+119
+</td>
+<td>
+154
+</td>
+<td>
+132
+</td>
+<td>
+3
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+9
+</td>
+</tr>
+<tr>
+<td>
+1990
+</td>
+<td>
+108
+</td>
+<td>
+119
+</td>
+<td>
+154
+</td>
+<td>
+132
+</td>
+<td>
+11
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1991
+</td>
+<td>
+102
+</td>
+<td>
+120
+</td>
+<td>
+141
+</td>
+<td>
+27
+</td>
+<td>
+64
+</td>
+<td>
+57
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+31
+</td>
+</tr>
+<tr>
+<td>
+1992
+</td>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+105
+</td>
+<td>
+0
+</td>
+<td>
+6
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1993
+</td>
+<td>
+60
+</td>
+<td>
+120
+</td>
+<td>
+139
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+31
+</td>
+</tr>
+<tr>
+<td>
+1994
+</td>
+<td>
+108
+</td>
+<td>
+109
+</td>
+<td>
+96
+</td>
+<td>
+92
+</td>
+<td>
+82
+</td>
+<td>
+42
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1995
+</td>
+<td>
+101
+</td>
+<td>
+120
+</td>
+<td>
+7
+</td>
+<td>
+116
+</td>
+<td>
+75
+</td>
+<td>
+38
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+28
+</td>
+</tr>
+<tr>
+<td>
+1996
+</td>
+<td>
+105
+</td>
+<td>
+120
+</td>
+<td>
+146
+</td>
+<td>
+113
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1997
+</td>
+<td>
+43
+</td>
+<td>
+104
+</td>
+<td>
+154
+</td>
+<td>
+80
+</td>
+<td>
+33
+</td>
+<td>
+21
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+62
+</td>
+</tr>
+<tr>
+<td>
+1998
+</td>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+115
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+67
+</td>
+</tr>
+<tr>
+<td>
+1999
+</td>
+<td>
+105
+</td>
+<td>
+120
+</td>
+<td>
+153
+</td>
+<td>
+0
+</td>
+<td>
+28
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+2000
+</td>
+<td>
+62
+</td>
+<td>
+120
+</td>
+<td>
+114
+</td>
+<td>
+127
+</td>
+<td>
+53
+</td>
+<td>
+27
+</td>
+<td>
+46
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+26
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_35.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-36-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 36 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_36.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 36 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="probabilidades-para-variables-del-balance" class="slide level2 explanation-title">
-<h2>Probabilidades para variables del balance</h2>
+<section id="probabilidades-para-variables-del-balance-lámina-36" class="slide level2">
+<h2>Probabilidades para variables del balance <span class="slide-tag">Lámina 36</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
 <p>La tabla continúa el ejercicio de frecuencia de los resultados. La lección es que el balance no produce únicamente un valor de déficit, sino una <strong>distribución de resultados entre años</strong>. Esta puede utilizarse para seleccionar años de referencia y cuantificar incertidumbre en disponibilidad de agua.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Indicar si la pregunta agroclimática exige probabilidad acumulada o de excedencia.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 36.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-9">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_36_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+DÉFICITS (valores ORDENADOS)
+</th>
+<th>
+Unnamed: 1
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Unnamed: 4
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Unnamed: 7
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+<th>
+Unnamed: 10
+</th>
+<th>
+Unnamed: 11
+</th>
+<th>
+Unnamed: 12
+</th>
+<th>
+Unnamed: 13
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Ene
+</td>
+<td>
+Feb
+</td>
+<td>
+Mar
+</td>
+<td>
+Abr
+</td>
+<td>
+May
+</td>
+<td>
+Jun
+</td>
+<td>
+Jul
+</td>
+<td>
+Ago
+</td>
+<td>
+Sept
+</td>
+<td>
+Oct
+</td>
+<td>
+Nov
+</td>
+<td>
+Dic
+</td>
+<td>
+m
+</td>
+<td>
+F(%)
+</td>
+</tr>
+<tr>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+132
+</td>
+<td>
+95
+</td>
+<td>
+57
+</td>
+<td>
+46
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+87
+</td>
+<td>
+1
+</td>
+<td>
+5
+</td>
+</tr>
+<tr>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+132
+</td>
+<td>
+82
+</td>
+<td>
+42
+</td>
+<td>
+39
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+67
+</td>
+<td>
+2
+</td>
+<td>
+10
+</td>
+</tr>
+<tr>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+127
+</td>
+<td>
+75
+</td>
+<td>
+38
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+62
+</td>
+<td>
+3
+</td>
+<td>
+15
+</td>
+</tr>
+<tr>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+119
+</td>
+<td>
+75
+</td>
+<td>
+27
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+59
+</td>
+<td>
+4
+</td>
+<td>
+20
+</td>
+</tr>
+<tr>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+116
+</td>
+<td>
+64
+</td>
+<td>
+21
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+52
+</td>
+<td>
+5
+</td>
+<td>
+25
+</td>
+</tr>
+<tr>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+113
+</td>
+<td>
+53
+</td>
+<td>
+6
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+31
+</td>
+<td>
+6
+</td>
+<td>
+30
+</td>
+</tr>
+<tr>
+<td>
+108
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+105
+</td>
+<td>
+35
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+31
+</td>
+<td>
+7
+</td>
+<td>
+35
+</td>
+</tr>
+<tr>
+<td>
+106
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+104
+</td>
+<td>
+33
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+28
+</td>
+<td>
+8
+</td>
+<td>
+40
+</td>
+</tr>
+<tr>
+<td>
+105
+</td>
+<td>
+120
+</td>
+<td>
+154
+</td>
+<td>
+92
+</td>
+<td>
+28
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+26
+</td>
+<td>
+9
+</td>
+<td>
+45
+</td>
+</tr>
+<tr>
+<td>
+105
+</td>
+<td>
+120
+</td>
+<td>
+153
+</td>
+<td>
+86
+</td>
+<td>
+11
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+18
+</td>
+<td>
+10
+</td>
+<td>
+50
+</td>
+</tr>
+<tr>
+<td>
+105
+</td>
+<td>
+119
+</td>
+<td>
+153
+</td>
+<td>
+86
+</td>
+<td>
+3
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+16
+</td>
+<td>
+11
+</td>
+<td>
+55
+</td>
+</tr>
+<tr>
+<td>
+102
+</td>
+<td>
+119
+</td>
+<td>
+146
+</td>
+<td>
+80
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+9
+</td>
+<td>
+12
+</td>
+<td>
+60
+</td>
+</tr>
+<tr>
+<td>
+101
+</td>
+<td>
+119
+</td>
+<td>
+144
+</td>
+<td>
+50
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+13
+</td>
+<td>
+65
+</td>
+</tr>
+<tr>
+<td>
+100
+</td>
+<td>
+119
+</td>
+<td>
+141
+</td>
+<td>
+29
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+14
+</td>
+<td>
+70
+</td>
+</tr>
+<tr>
+<td>
+82
+</td>
+<td>
+119
+</td>
+<td>
+139
+</td>
+<td>
+27
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+15
+</td>
+<td>
+75
+</td>
+</tr>
+<tr>
+<td>
+62
+</td>
+<td>
+113
+</td>
+<td>
+135
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+16
+</td>
+<td>
+80
+</td>
+</tr>
+<tr>
+<td>
+60
+</td>
+<td>
+109
+</td>
+<td>
+115
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+17
+</td>
+<td>
+85
+</td>
+</tr>
+<tr>
+<td>
+49
+</td>
+<td>
+108
+</td>
+<td>
+114
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+18
+</td>
+<td>
+90
+</td>
+</tr>
+<tr>
+<td>
+43
+</td>
+<td>
+104
+</td>
+<td>
+96
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+19
+</td>
+<td>
+95
+</td>
+</tr>
+<tr>
+<td>
+41
+</td>
+<td>
+96
+</td>
+<td>
+7
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+100
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_36.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-37-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 37 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_37.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 37 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="comparar-meses-y-amplitudes-de-déficit" class="slide level2 explanation-title">
-<h2>Comparar meses y amplitudes de déficit</h2>
+<section id="comparar-meses-y-amplitudes-de-déficit-lámina-37" class="slide level2">
+<h2>Comparar meses y amplitudes de déficit <span class="slide-tag">Lámina 37</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
 <p>La secuencia de cuadros permite observar cómo cambia la distribución de déficit entre meses. Una probabilidad alta de déficit pequeño no equivale a una probabilidad alta de déficit severo. Por eso, las tablas deben interpretarse a partir del valor del umbral y del sentido del ordenamiento.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Comparar dos meses por la probabilidad de superar un mismo déficit.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 37.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-10">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_37_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Unnamed: 0
+</th>
+<th>
+EXCESOS (valores ORIGINALES)
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Unnamed: 4
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Unnamed: 7
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+<th>
+Unnamed: 10
+</th>
+<th>
+Unnamed: 11
+</th>
+<th>
+Unnamed: 12
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Año
+</td>
+<td>
+Ene
+</td>
+<td>
+Feb
+</td>
+<td>
+Mar
+</td>
+<td>
+Abr
+</td>
+<td>
+May
+</td>
+<td>
+Jun
+</td>
+<td>
+Jul
+</td>
+<td>
+Ago
+</td>
+<td>
+Sept
+</td>
+<td>
+Oct
+</td>
+<td>
+Nov
+</td>
+<td>
+Dic
+</td>
+</tr>
+<tr>
+<td>
+1981
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+12
+</td>
+<td>
+86
+</td>
+<td>
+0
+</td>
+<td>
+227
+</td>
+<td>
+89
+</td>
+<td>
+67
+</td>
+<td>
+0
+</td>
+<td>
+25
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1982
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+2
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+24
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1983
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+69
+</td>
+<td>
+9
+</td>
+<td>
+10
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1984
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+21
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1985
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+49
+</td>
+<td>
+0
+</td>
+<td>
+1
+</td>
+<td>
+17
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1986
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+26
+</td>
+<td>
+1
+</td>
+<td>
+20
+</td>
+<td>
+22
+</td>
+<td>
+17
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1987
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+23
+</td>
+<td>
+0
+</td>
+<td>
+25
+</td>
+<td>
+74
+</td>
+<td>
+12
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1988
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+6
+</td>
+<td>
+45
+</td>
+<td>
+94
+</td>
+<td>
+144
+</td>
+<td>
+63
+</td>
+<td>
+45
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1989
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+103
+</td>
+<td>
+135
+</td>
+<td>
+39
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1990
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+10
+</td>
+<td>
+54
+</td>
+<td>
+55
+</td>
+<td>
+70
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1991
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+139
+</td>
+<td>
+8
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1992
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+47
+</td>
+<td>
+42
+</td>
+<td>
+15
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1993
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+35
+</td>
+<td>
+0
+</td>
+<td>
+15
+</td>
+<td>
+95
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1994
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+13
+</td>
+<td>
+158
+</td>
+<td>
+44
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1995
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+66
+</td>
+<td>
+35
+</td>
+<td>
+137
+</td>
+<td>
+19
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1996
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+16
+</td>
+<td>
+178
+</td>
+<td>
+111
+</td>
+<td>
+140
+</td>
+<td>
+78
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1997
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+80
+</td>
+<td>
+20
+</td>
+<td>
+1
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1998
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+2
+</td>
+<td>
+0
+</td>
+<td>
+92
+</td>
+<td>
+37
+</td>
+<td>
+34
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+1999
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+132
+</td>
+<td>
+330
+</td>
+<td>
+176
+</td>
+<td>
+125
+</td>
+<td>
+31
+</td>
+<td>
+0
+</td>
+</tr>
+<tr>
+<td>
+2000
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+146
+</td>
+<td>
+22
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_37.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-38-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 38 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_38.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 38 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="de-frecuencias-a-riesgo-agroclimático" class="slide level2 explanation-title">
-<h2>De frecuencias a riesgo agroclimático</h2>
+<section id="de-frecuencias-a-riesgo-agroclimático-lámina-38" class="slide level2">
+<h2>De frecuencias a riesgo agroclimático <span class="slide-tag">Lámina 38</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
 <p>Al completar el ordenamiento, las frecuencias resumen la ocurrencia de diferentes estados hídricos. Los valores de frecuencia que aparecen en el material son ejemplos de la tabla original: deben distinguirse de los resultados que se obtendrían al recalcular con otra serie temporal.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Relacionar la posición 15/20 con el porcentaje acumulado bajo la convención del material.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 38.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-11">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_38_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+EXCESOS (valores ORDENADOS)
+</th>
+<th>
+Unnamed: 1
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Unnamed: 4
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Unnamed: 7
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+<th>
+Unnamed: 10
+</th>
+<th>
+Unnamed: 11
+</th>
+<th>
+Unnamed: 12
+</th>
+<th>
+Unnamed: 13
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Ene
+</td>
+<td>
+Feb
+</td>
+<td>
+Mar
+</td>
+<td>
+Abr
+</td>
+<td>
+May
+</td>
+<td>
+Jun
+</td>
+<td>
+Jul
+</td>
+<td>
+Ago
+</td>
+<td>
+Sept
+</td>
+<td>
+Oct
+</td>
+<td>
+Nov
+</td>
+<td>
+Dic
+</td>
+<td>
+m
+</td>
+<td>
+F(%)
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+12
+</td>
+<td>
+86
+</td>
+<td>
+26
+</td>
+<td>
+227
+</td>
+<td>
+330
+</td>
+<td>
+176
+</td>
+<td>
+125
+</td>
+<td>
+45
+</td>
+<td>
+0
+</td>
+<td>
+1
+</td>
+<td>
+5
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+35
+</td>
+<td>
+23
+</td>
+<td>
+178
+</td>
+<td>
+139
+</td>
+<td>
+158
+</td>
+<td>
+78
+</td>
+<td>
+31
+</td>
+<td>
+0
+</td>
+<td>
+2
+</td>
+<td>
+10
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+2
+</td>
+<td>
+16
+</td>
+<td>
+132
+</td>
+<td>
+111
+</td>
+<td>
+146
+</td>
+<td>
+70
+</td>
+<td>
+25
+</td>
+<td>
+0
+</td>
+<td>
+3
+</td>
+<td>
+15
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+6
+</td>
+<td>
+80
+</td>
+<td>
+103
+</td>
+<td>
+144
+</td>
+<td>
+63
+</td>
+<td>
+17
+</td>
+<td>
+0
+</td>
+<td>
+4
+</td>
+<td>
+20
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+2
+</td>
+<td>
+66
+</td>
+<td>
+95
+</td>
+<td>
+140
+</td>
+<td>
+44
+</td>
+<td>
+15
+</td>
+<td>
+0
+</td>
+<td>
+5
+</td>
+<td>
+25
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+45
+</td>
+<td>
+94
+</td>
+<td>
+137
+</td>
+<td>
+42
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+6
+</td>
+<td>
+30
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+15
+</td>
+<td>
+92
+</td>
+<td>
+135
+</td>
+<td>
+39
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+7
+</td>
+<td>
+35
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+10
+</td>
+<td>
+89
+</td>
+<td>
+74
+</td>
+<td>
+34
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+8
+</td>
+<td>
+40
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+1
+</td>
+<td>
+69
+</td>
+<td>
+67
+</td>
+<td>
+24
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+9
+</td>
+<td>
+45
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+54
+</td>
+<td>
+55
+</td>
+<td>
+22
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+10
+</td>
+<td>
+50
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+49
+</td>
+<td>
+47
+</td>
+<td>
+19
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+11
+</td>
+<td>
+55
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+35
+</td>
+<td>
+37
+</td>
+<td>
+17
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+12
+</td>
+<td>
+60
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+25
+</td>
+<td>
+22
+</td>
+<td>
+12
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+13
+</td>
+<td>
+65
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+21
+</td>
+<td>
+9
+</td>
+<td>
+10
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+14
+</td>
+<td>
+70
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+8
+</td>
+<td>
+1
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+15
+</td>
+<td>
+75
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+1
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+16
+</td>
+<td>
+80
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+13
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+17
+</td>
+<td>
+85
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+18
+</td>
+<td>
+90
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+19
+</td>
+<td>
+95
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+100
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_38.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-39-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 39 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_39.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 39 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="balance-frente-al-criterio-de-períodos-de-crecimiento" class="slide level2 explanation-title">
-<h2>Balance frente al criterio de períodos de crecimiento</h2>
+<section id="balance-frente-al-criterio-de-períodos-de-crecimiento-lámina-39" class="slide level2">
+<h2>Balance frente al criterio de períodos de crecimiento <span class="slide-tag">Lámina 39</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - COMPARACIÓN DE LOS MÉTODOS DEL BALANCE HÍDRICO Y CONDICIONES DE DISPONIBILIDAD DE AGUA DEFINIDAS POR PERÍODOS DE CRECIMIENTO - ¿Cúal se aproxima mas a la realidad?</p>
+</div>
+<div class="explicacion">
 <p>La comparación presentada para <strong>julio</strong> muestra que el balance puede indicar ausencia de déficit en buena parte de los años, mientras que la clasificación P/ETo distingue condiciones secas, intermedias y húmedas. En la tabla de períodos de crecimiento se muestran <strong>5 % seco, 20 % intermedio y 75 % húmedo</strong>, con subcategorías de humedad. Son métodos con diferentes estados y supuestos; ninguno debe compararse sin explicar qué mide.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Contestar la pregunta original: «¿Cuál se aproxima más a la realidad?» y bajo qué supuestos.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 39.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-12">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_39_tabla_01.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+BALANCE HÍDRICO
+</th>
+<th>
+Unnamed: 1
+</th>
+<th>
+Unnamed: 2
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+DEFICIT DE JULIO
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+m
+</td>
+<td>
+F(%)
+</td>
+</tr>
+<tr>
+<td>
+46
+</td>
+<td>
+1
+</td>
+<td>
+5
+</td>
+</tr>
+<tr>
+<td>
+39
+</td>
+<td>
+2
+</td>
+<td>
+10
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+3
+</td>
+<td>
+15
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+4
+</td>
+<td>
+20
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+5
+</td>
+<td>
+25
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+6
+</td>
+<td>
+30
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+7
+</td>
+<td>
+35
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+8
+</td>
+<td>
+40
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+9
+</td>
+<td>
+45
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+10
+</td>
+<td>
+50
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+11
+</td>
+<td>
+55
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+12
+</td>
+<td>
+60
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+13
+</td>
+<td>
+65
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+14
+</td>
+<td>
+70
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+15
+</td>
+<td>
+75
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+16
+</td>
+<td>
+80
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+17
+</td>
+<td>
+85
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+18
+</td>
+<td>
+90
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+19
+</td>
+<td>
+95
+</td>
+</tr>
+<tr>
+<td>
+0
+</td>
+<td>
+20
+</td>
+<td>
+100
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-box">
+<div class="table-caption">
+lamina_39_tabla_02.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+PERÍODOS DE CRECIMIENTO
+</th>
+<th>
+Unnamed: 1
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+</td>
+<td>
+JUlIO
+</td>
+</tr>
+<tr>
+<td>
+Seco
+</td>
+<td>
+5%
+</td>
+</tr>
+<tr>
+<td>
+Intermedio
+</td>
+<td>
+20%
+</td>
+</tr>
+<tr>
+<td>
+Húmedo
+</td>
+<td>
+75%
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+15%
+</td>
+</tr>
+<tr>
+<td>
+H. Óptima
+</td>
+<td>
+60%
+</td>
+</tr>
+<tr>
+<td>
+Aguachinam.
+</td>
+<td>
+5%
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_39.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
 <section id="satisfacción-hídrica-y-rendimiento" class="slide level2 section-title">
 <h2>Satisfacción hídrica y rendimiento</h2>
-<p><strong>Bloque 7 de 8</strong></p>
+<hr>
 </section>
-<section id="lámina-original-40-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 40 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_40.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 40 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="índice-etreto-de-satisfacción-hídrica" class="slide level2 explanation-title">
-<h2>Índice ETr/ETo de satisfacción hídrica</h2>
+<section id="índice-etreto-de-satisfacción-hídrica-lámina-40" class="slide level2">
+<h2>Índice ETr/ETo de satisfacción hídrica <span class="slide-tag">Lámina 40</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Qué significa la relación ETr/ETo - Se satisface menos de la mitad de la demanda. Déficit severo - Se satisface al menos la mitad de la demanda. Déficit moderado - Se satisface la demanda. No hay déficit</p>
+</div>
+<div class="explicacion">
 <p>La relación <strong>ETr/ETo</strong> expresa qué fracción de la demanda se cubre realmente. Valores <strong>menores que 0,5</strong> indican que se satisface menos de la mitad; entre <strong>0,5 y menos de 1</strong>, déficit moderado; <strong>igual a 1</strong>, demanda cubierta y ausencia de déficit de ETr. En el material se usan categorías cualitativas; deben mantenerse explícitos sus umbrales al interpretar resultados.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Traducir una razón ETr/ETo = 0,7 a porcentaje de demanda satisfecha.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 40.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_40.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-41-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 41 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_41.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 41 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="satisfacción-hídrica-y-rendimiento-1" class="slide level2 explanation-title">
-<h2>Satisfacción hídrica y rendimiento</h2>
+<section id="satisfacción-hídrica-y-rendimiento-lámina-41" class="slide level2">
+<h2>Satisfacción hídrica y rendimiento <span class="slide-tag">Lámina 41</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - La relación entre el grado de satisfacción hídrica y el rendimiento - Rendimiento</p>
+</div>
+<div class="explicacion">
 <p>La figura relaciona el grado de satisfacción hídrica con el rendimiento. La falta de agua puede reducir la actividad fisiológica y la producción; sin embargo, la magnitud depende del cultivo, fase del desarrollo y duración del estrés. Por tanto, un índice de satisfacción no se convierte automáticamente en rendimiento observado sin un modelo o calibración.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Explicar por qué dos cultivos pueden perder rendimientos distintos con igual ETr/ETo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 41.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_41.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
 <section id="aplicación-a-pronóstico-agrícola" class="slide level2 section-title">
 <h2>Aplicación a pronóstico agrícola</h2>
-<p><strong>Bloque 8 de 8</strong></p>
+<hr>
 </section>
-<section id="lámina-original-42-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 42 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_42.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 42 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="modelo-fao-de-seguimiento-de-cosechas" class="slide level2 explanation-title">
-<h2>Modelo FAO de seguimiento de cosechas</h2>
+<section id="modelo-fao-de-seguimiento-de-cosechas-lámina-42" class="slide level2">
+<h2>Modelo FAO de seguimiento de cosechas <span class="slide-tag">Lámina 42</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - EJEMPLO DE MODELO - “Pronóstico de cosechas basado en datos agrometeorológicos”. FA0 (1986) - OBJETIVO: - Seguimiento de las condiciones de humedad de un cultivo a lo largo de su ciclo. - PRINCIPIOS: - Se basa en el balance hídrico por períodos de 10 días y considera que el rendimiento se reduce cuando hay excesos o déficit de agua. - DATOS: - Precipitación Demanda del cultivo=&gt; ETc - ETc = ETo *kc - Usos del modelo: monitoreo y pronóstico de cosechas zonificación de cultivos</p>
+</div>
+<div class="explicacion">
 <p>El material cita <strong>«Pronóstico de cosechas basado en datos agrometeorológicos» (FAO, 1986)</strong>. Su objetivo es monitorear condiciones de humedad a lo largo del ciclo; usa balances de <strong>10 días</strong> y considera reducciones por déficit o exceso. La demanda específica se calcula como <strong>ETc = ETo × Kc</strong>. Se propone para seguimiento y pronóstico de cosechas y para zonificación de cultivos.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Argumentar la utilidad de una escala decadiaria para monitorear estrés.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 42.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_42.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-43-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 43 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_43.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 43 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="cálculo-del-índice-i-déficit-y-exceso" class="slide level2 explanation-title">
-<h2>Cálculo del índice I: déficit y exceso</h2>
+<section id="cálculo-del-índice-i-déficit-y-exceso-lámina-43" class="slide level2">
+<h2>Cálculo del índice I: déficit y exceso <span class="slide-tag">Lámina 43</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Ejemplo de balance y cálculo del índice I - Reducción por déficit: Red= Déficit década <em>100 =&gt; Etc ciclo Red = (36/284)</em>100 =&gt; 13 I = 100 – 13 =&gt; I = 87 - Reducción por exceso: Por excesos &gt; 100 mm en una década el índice se reduce en 3 unidades. RedI = 87-3 =&gt; RedI = 84</p>
+</div>
+<div class="explicacion">
 <p>El ejemplo presenta <strong>ΣETc del ciclo = 284 mm</strong>, un déficit de una década de <strong>36 mm</strong> y una reducción de aproximadamente <strong>13 puntos</strong>: <code>36/284 × 100 ≈ 13</code>; el índice pasa de <strong>100 a 87</strong>. Un exceso mayor de <strong>100 mm en una década</strong> ocasiona una penalización adicional de <strong>3 unidades</strong>, quedando <strong>I = 84</strong>. Es la regla del modelo <strong>ilustrativo de la lámina</strong>, no una relación universal de productividad.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Verificar los pasos 100 → 87 → 84 sin confundir porcentaje con mm.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 43.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-13">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_43_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Unnamed: 0
+</th>
+<th>
+Junio
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Julio
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Agosto
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+<th>
+Septiembre
+</th>
+<th>
+Unnamed: 11
+</th>
+<th>
+Unnamed: 12
+</th>
+<th>
+Octubre
+</th>
+<th>
+Unnamed: 14
+</th>
+<th>
+Unnamed: 15
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+P
+</td>
+<td>
+0.0
+</td>
+<td>
+23.0
+</td>
+<td>
+11.0
+</td>
+<td>
+33.0
+</td>
+<td>
+46.0
+</td>
+<td>
+17.0
+</td>
+<td>
+41.0
+</td>
+<td>
+10
+</td>
+<td>
+6
+</td>
+<td>
+208
+</td>
+<td>
+21.0
+</td>
+<td>
+29.0
+</td>
+<td>
+0
+</td>
+<td>
+14.0
+</td>
+<td>
+-
+</td>
+</tr>
+<tr>
+<td>
+Eto
+</td>
+<td>
+65.0
+</td>
+<td>
+62.0
+</td>
+<td>
+59.0
+</td>
+<td>
+53.0
+</td>
+<td>
+51.0
+</td>
+<td>
+52.0
+</td>
+<td>
+46.0
+</td>
+<td>
+43
+</td>
+<td>
+47
+</td>
+<td>
+43
+</td>
+<td>
+45.0
+</td>
+<td>
+49.0
+</td>
+<td>
+49
+</td>
+<td>
+48.0
+</td>
+<td>
+-
+</td>
+</tr>
+<tr>
+<td>
+Kc
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+0.3
+</td>
+<td>
+0.4
+</td>
+<td>
+0.5
+</td>
+<td>
+0.8
+</td>
+<td>
+1
+</td>
+<td>
+1
+</td>
+<td>
+1
+</td>
+<td>
+0.6
+</td>
+<td>
+0.5
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Etc
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+16.0
+</td>
+<td>
+20.0
+</td>
+<td>
+26.0
+</td>
+<td>
+37.0
+</td>
+<td>
+43
+</td>
+<td>
+47
+</td>
+<td>
+43
+</td>
+<td>
+27.0
+</td>
+<td>
+25.0
+</td>
+<td>
+ Etc=284
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+P-Etc
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+17.0
+</td>
+<td>
+26.0
+</td>
+<td>
+-9.0
+</td>
+<td>
+4.0
+</td>
+<td>
+-33
+</td>
+<td>
+-41
+</td>
+<td>
+165
+</td>
+<td>
+-6.0
+</td>
+<td>
+4.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Alm
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+17.0
+</td>
+<td>
+43.0
+</td>
+<td>
+34.0
+</td>
+<td>
+38.0
+</td>
+<td>
+5
+</td>
+<td>
+0
+</td>
+<td>
+60
+</td>
+<td>
+54.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Exc
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0
+</td>
+<td>
+0
+</td>
+<td>
+105
+</td>
+<td>
+0.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Def
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0
+</td>
+<td>
+36
+</td>
+<td>
+0
+</td>
+<td>
+0.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+I
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+100.0
+</td>
+<td>
+100.0
+</td>
+<td>
+100.0
+</td>
+<td>
+100.0
+</td>
+<td>
+100
+</td>
+<td>
+87
+</td>
+<td>
+84
+</td>
+<td>
+84.0
+</td>
+<td>
+84.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_43.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="paso-a-paso-índice-de-cosecha-del-ejemplo" class="slide level2">
-<h2>Paso a paso · índice de cosecha del ejemplo</h2>
-<ol type="1">
-<li>Demanda de todo el ciclo: <strong>284 mm</strong>.</li>
-<li>Déficit decadiario: <strong>36 mm</strong>.</li>
-<li>Reducción relativa: <code>36 / 284 × 100 = 12,7 %</code>, redondeada en el material a <strong>13</strong>.</li>
-<li>Índice tras déficit: <code>100 − 13 = 87</code>.</li>
-<li>Penalización de <strong>3 puntos</strong> por exceso superior a 100 mm en una década (regla del modelo mostrado).</li>
-<li>Índice final: <strong>I = 84</strong>.</li>
-</ol>
-<p>Este cálculo pertenece al modelo didáctico citado, no constituye una calibración de rendimiento para cualquier cultivo.</p>
-</section>
-<section id="lámina-original-44-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 44 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_44.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 44 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="balance-decadiario-lectura-gráfica" class="slide level2 explanation-title">
-<h2>Balance decadiario: lectura gráfica</h2>
+<section id="balance-decadiario-lectura-gráfica-lámina-44" class="slide level2">
+<h2>Balance decadiario: lectura gráfica <span class="slide-tag">Lámina 44</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - BALANCE HÍDRICO DECADIARIO</p>
+</div>
+<div class="explicacion">
 <p>La figura del <strong>balance hídrico decadiario</strong> permite seguir entradas, demanda, cambios de almacén y episodios deficitarios o excedentarios dentro del ciclo agrícola. Cada década reúne aproximadamente diez días. La resolución temporal mayor puede identificar eventos cortos que se diluirían en un balance mensual.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Localizar visualmente la década crítica en la figura original.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 44.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_44.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-45-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 45 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_45.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 45 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="representación-del-ciclo-de-cultivo" class="slide level2 explanation-title">
-<h2>Representación del ciclo de cultivo</h2>
+<section id="representación-del-ciclo-de-cultivo-lámina-45" class="slide level2">
+<h2>Representación del ciclo de cultivo <span class="slide-tag">Lámina 45</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
 <p>La segunda figura enlaza el balance hídrico con las fases del cultivo y su respuesta. La interpretación debe seguir el eje temporal, los cambios de demanda y los períodos en que la disponibilidad de agua limita el consumo. Se conserva el gráfico original, incluidos sus rótulos y escalas, para no perder información.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Explicar el significado agronómico de un déficit que coincida con la fase sensible.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 45.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_45.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-46-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 46 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_46.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 46 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="anexo-1-resultados-entre-campañas" class="slide level2 explanation-title">
-<h2>Anexo 1: resultados entre campañas</h2>
+<section id="anexo-1-resultados-entre-campañas-lámina-46" class="slide level2">
+<h2>Anexo 1: resultados entre campañas <span class="slide-tag">Lámina 46</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
 <p>La tabla de <strong>Samán Mocho</strong> sintetiza, para distintos años, ET máxima y real, almacenamiento, excesos, déficit total, índice de rendimiento y pérdidas atribuidas a déficit/exceso. Los renglones vacíos y estadísticas al pie forman parte del formato original. Es un ejemplo de cómo pasar del balance decadiario al <strong>resumen interanual de riesgo y rendimiento</strong>.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Identificar qué columnas pertenecen al balance y cuáles a la respuesta del cultivo.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 46.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-14">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_46_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Anexo 1. Resumen de balances hídricos
+</th>
+<th>
+Unnamed: 1
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Unnamed: 4
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Unnamed: 7
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+<th>
+Unnamed: 10
+</th>
+<th>
+Unnamed: 11
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Saman Mocho
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+Fecha Siembra:
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+Cultivo :
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Año
+</td>
+<td>
+Etm (mm)
+</td>
+<td>
+E Ta (mm)
+</td>
+<td>
+</td>
+<td>
+Almacen D.12 (mm)
+</td>
+<td>
+Exceso D.1 (mm)
+</td>
+<td>
+P no efectiva D.1 (mm)
+</td>
+<td>
+Exceso Total (mm)
+</td>
+<td>
+Deficit Total (mm)
+</td>
+<td>
+Indice de Rendim
+</td>
+<td>
+Dismin por Deficit
+</td>
+<td>
+Dismin por exceso
+</td>
+</tr>
+<tr>
+<td>
+1968
+</td>
+<td>
+289.4
+</td>
+<td>
+317.0
+</td>
+<td>
+</td>
+<td>
+80.0
+</td>
+<td>
+0.0
+</td>
+<td>
+1.2
+</td>
+<td>
+118.8
+</td>
+<td>
+16.9
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+</tr>
+<tr>
+<td>
+1969
+</td>
+<td>
+289.4
+</td>
+<td>
+315.1
+</td>
+<td>
+</td>
+<td>
+80.0
+</td>
+<td>
+10.9
+</td>
+<td>
+10.4
+</td>
+<td>
+191.1
+</td>
+<td>
+15.0
+</td>
+<td>
+100.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+</tr>
+<tr>
+<td>
+1970
+</td>
+<td>
+289.4
+</td>
+<td>
+307.6
+</td>
+<td>
+</td>
+<td>
+80.0
+</td>
+<td>
+0.0
+</td>
+<td>
+8.9
+</td>
+<td>
+171.1
+</td>
+<td>
+24.4
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+</tr>
+<tr>
+<td>
+1971
+</td>
+<td>
+289.4
+</td>
+<td>
+311.6
+</td>
+<td>
+</td>
+<td>
+64.9
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+<td>
+33.8
+</td>
+<td>
+20.4
+</td>
+<td>
+100.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+</tr>
+<tr>
+<td>
+1973
+</td>
+<td>
+289.4
+</td>
+<td>
+282.8
+</td>
+<td>
+</td>
+<td>
+79.7
+</td>
+<td>
+0.0
+</td>
+<td>
+9.7
+</td>
+<td>
+0.0
+</td>
+<td>
+49.3
+</td>
+<td>
+93.1
+</td>
+<td>
+6.9
+</td>
+<td>
+0.0
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1995
+</td>
+<td>
+289.4
+</td>
+<td>
+294.4
+</td>
+<td>
+</td>
+<td>
+80.0
+</td>
+<td>
+0.0
+</td>
+<td>
+2.0
+</td>
+<td>
+121.2
+</td>
+<td>
+37.6
+</td>
+<td>
+96.8
+</td>
+<td>
+3.2
+</td>
+<td>
+0.0
+</td>
+</tr>
+<tr>
+<td>
+1996
+</td>
+<td>
+289.4
+</td>
+<td>
+302.8
+</td>
+<td>
+</td>
+<td>
+73.0
+</td>
+<td>
+0.0
+</td>
+<td>
+21.9
+</td>
+<td>
+168.5
+</td>
+<td>
+29.2
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+</tr>
+<tr>
+<td>
+1997
+</td>
+<td>
+289.4
+</td>
+<td>
+273.5
+</td>
+<td>
+</td>
+<td>
+53.2
+</td>
+<td>
+0.0
+</td>
+<td>
+0.5
+</td>
+<td>
+0.0
+</td>
+<td>
+58.5
+</td>
+<td>
+87.4
+</td>
+<td>
+12.6
+</td>
+<td>
+0.0
+</td>
+</tr>
+<tr>
+<td>
+Media
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+D.S.
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+C.V.(%)
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+P25%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+P50%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+P75%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_46.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-47-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 47 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_47.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 47 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="consumo-de-agua-y-reducción-de-cosecha" class="slide level2 explanation-title">
-<h2>Consumo de agua y reducción de cosecha</h2>
+<section id="consumo-de-agua-y-reducción-de-cosecha-lámina-47" class="slide level2">
+<h2>Consumo de agua y reducción de cosecha <span class="slide-tag">Lámina 47</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Relación entre el rendimiento y el índice de satisfacción hídrica (I) - Reducción en rendimientos - Reducción en consumo de agua</p>
+</div>
+<div class="explicacion">
 <p>La gráfica de la fuente vincula <strong>reducción del consumo de agua</strong> con <strong>reducción del rendimiento</strong>. La relación no debe asumirse universalmente lineal: pueden intervenir la sensibilidad fenológica, estrés acumulado y excesos. La figura debe interpretarse dentro de las hipótesis del modelo de la clase.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Diferenciar pérdida relativa de agua consumida de pérdida relativa de cosecha.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 47.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-15">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_47_tabla_03.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Unnamed: 0
+</th>
+<th>
+Unnamed: 1
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Unnamed: 4
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Unnamed: 7
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_47.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="lámina-original-48-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 48 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_48.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 48 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="del-índice-al-rendimiento-previsto" class="slide level2 explanation-title">
-<h2>Del índice al rendimiento previsto</h2>
+<section id="del-índice-al-rendimiento-previsto-lámina-48" class="slide level2">
+<h2>Del índice al rendimiento previsto <span class="slide-tag">Lámina 48</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="contenido-base">
+<p><strong>Contenido base de la lámina:</strong> - Relación entre el rendimiento y el índice de satisfacción hídrica (I) - Rendimiento real= Rendimiento potencial* I</p>
+</div>
+<div class="explicacion">
 <p>El material expresa <code>Rendimiento real = Rendimiento potencial × I</code>. Para que la ecuación sea dimensionalmente coherente, <strong>I debe utilizarse como fracción</strong> (por ejemplo, 0,84 cuando el índice de la lámina anterior es 84/100). Si se mantiene la escala de 0 a 100, debe escribirse <code>Rreal = Rpotencial × I/100</code>. Así, con Rpotencial de 4.000 kg/ha e I = 84, el valor ilustrativo es <strong>3.360 kg/ha</strong>.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> Evitar multiplicar directamente 4.000 por 84 cuando I está expresado en %.</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 48.</small></p>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_48.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="unidad-del-índice-i-ejemplo" class="slide level2">
-<h2>Unidad del índice I · ejemplo</h2>
-<p><strong>Atención:</strong> si el índice I se reporta en puntos porcentuales, se divide entre 100 para calcular un rendimiento.</p>
-<p><span class="math display">\[R_{real}=R_{potencial}\times\frac{I}{100}\]</span></p>
-<p><strong>Ejemplo:</strong> para <strong>4.000 kg/ha</strong> e <strong>I = 84</strong>, <code>4.000 × 0,84 = 3.360 kg/ha</code>.</p>
-<p>Esto aclara la notación resumida de la diapositiva original sin alterar su gráfico.</p>
-</section>
-<section id="lámina-original-49-fuente-íntegra" class="slide level2 source-title">
-<h2>Lámina original 49 <span class="source-label">Fuente íntegra</span></h2>
-
-<img data-src="figuras_originales/lamina_49.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 49 de 49 · Use → para ver la explicación</small></p>
-</section>
-<section id="anexo-2-ordenar-índices-y-rendimientos" class="slide level2 explanation-title">
-<h2>Anexo 2: ordenar índices y rendimientos</h2>
+<section id="anexo-2-ordenar-índices-y-rendimientos-lámina-49" class="slide level2">
+<h2>Anexo 2: ordenar índices y rendimientos <span class="slide-tag">Lámina 49</span></h2>
+<div class="columns">
+<div class="column" style="width:62%;">
+<div class="explicacion">
 <p>La última tabla reúne <strong>índices de rendimiento</strong>, pérdidas por déficit/exceso, rendimientos y estadísticos: media, desviación estándar, CV y posiciones P25/P50/P75. El material incluye una fórmula de posición <code>F(%) = n/(N+1) × 100</code> para el ordenamiento. Los encabezados y los espacios vacíos se conservan, porque muestran la estructura de salida destinada a análisis probabilístico de cosechas.</p>
 <div class="pregunta">
 <p><strong>Para pensar:</strong> ¿Qué diferencia hay entre la probabilidad de bajo rendimiento y la de exceder un nivel de rendimiento?</p>
 </div>
-<p><small class="source-link">Corresponde a la lámina original 49.</small></p>
+</div>
+<h3 id="tablas-reconstruidas-16">Tabla(s) reconstruida(s)</h3>
+<div class="table-box">
+<div class="table-caption">
+lamina_49_tabla_00.csv
+</div>
+<table class="dataframe tabla-reconstruida">
+<thead>
+<tr style="text-align: right;">
+<th>
+Anexo 2. Resumen de las reducciones del rendimiento potencial, por déficit y/o excesos. Samán Mocho. Datos ordenados
+</th>
+<th>
+Unnamed: 1
+</th>
+<th>
+Unnamed: 2
+</th>
+<th>
+Unnamed: 3
+</th>
+<th>
+Unnamed: 4
+</th>
+<th>
+Unnamed: 5
+</th>
+<th>
+Unnamed: 6
+</th>
+<th>
+Unnamed: 7
+</th>
+<th>
+Unnamed: 8
+</th>
+<th>
+Unnamed: 9
+</th>
+<th>
+Unnamed: 10
+</th>
+<th>
+Unnamed: 11
+</th>
+<th>
+Unnamed: 12
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+Fecha de Siembra: Cultivo : Rendimiento Potencial (kg/ha):
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+Rend ordenados
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Año
+</td>
+<td>
+Índice de Rend
+</td>
+<td>
+Disminucion déficit
+</td>
+<td>
+Disminución Exceso
+</td>
+<td>
+Índice de Rend
+</td>
+<td>
+Disminución Déficit
+</td>
+<td>
+Disminución Exceso (D2)
+</td>
+<td>
+Rend.
+</td>
+<td>
+Rend.
+</td>
+<td>
+n
+</td>
+<td>
+</td>
+<td>
+F(%) = n/(N+1)*100
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+D.7
+</td>
+<td>
+D7
+</td>
+<td>
+D7
+</td>
+<td>
+D.12
+</td>
+<td>
+D12
+</td>
+<td>
+</td>
+<td>
+(kg/ha)
+</td>
+<td>
+(kg/ha)
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+D.12
+</td>
+<td>
+D.12
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1968
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+1
+</td>
+<td>
+</td>
+<td>
+3.3
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1969
+</td>
+<td>
+100.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+100.0
+</td>
+<td>
+0.0
+</td>
+<td>
+0.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+2
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1970
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+3
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1994
+</td>
+<td>
+93.0
+</td>
+<td>
+7.0
+</td>
+<td>
+0.0
+</td>
+<td>
+93.0
+</td>
+<td>
+7.0
+</td>
+<td>
+0.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+27
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1995
+</td>
+<td>
+96.8
+</td>
+<td>
+3.2
+</td>
+<td>
+0.0
+</td>
+<td>
+96.8
+</td>
+<td>
+3.2
+</td>
+<td>
+0.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+28
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1996
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+<td>
+97.0
+</td>
+<td>
+0.0
+</td>
+<td>
+3.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+29
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+1997
+</td>
+<td>
+87.4
+</td>
+<td>
+12.6
+</td>
+<td>
+0.0
+</td>
+<td>
+87.4
+</td>
+<td>
+12.6
+</td>
+<td>
+0.0
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+N
+</td>
+<td>
+27
+</td>
+<td>
+27
+</td>
+<td>
+28
+</td>
+<td>
+27
+</td>
+<td>
+27
+</td>
+<td>
+28
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+Media
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+D.S.
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+C.V(%)
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+P25%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+P50%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+<tr>
+<td>
+P75%
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+<td>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div><div class="column" style="width:38%;">
+<div class="visual-box">
+<div class="visual-caption">
+Apoyo visual original de la lámina
+</div>
+<p><img data-src="figuras_originales/lamina_49.jpg" class="mini-visual"></p>
+</div>
+</div></div>
+<hr>
 </section>
-<section id="síntesis-final-cuatro-mensajes" class="slide level2">
-<h2>Síntesis final · cuatro mensajes</h2>
+<section id="cierre-de-la-unidad" class="slide level2 section-title">
+<h2>Cierre de la unidad</h2>
+<p>En esta segunda parte del régimen hídrico se recorren cuatro ideas centrales:</p>
 <ol type="1">
-<li>El <strong>balance hídrico</strong> conserva agua entre períodos mediante la reserva del suelo.</li>
-<li>La comparación <strong>P/ETo</strong> y el balance con <strong>ETr</strong> responden preguntas distintas.</li>
-<li>La calidad del resultado depende de representar bien <strong>aportes, demanda y almacenamiento</strong>.</li>
-<li>Las series de balances permiten calcular <strong>frecuencias, riesgo hídrico e índices de rendimiento</strong>.</li>
+<li><strong>El balance hídrico</strong> como ecuación de conservación de masa.</li>
+<li><strong>El cálculo del almacén, la ETr, el déficit y el exceso</strong> a lo largo del tiempo.</li>
+<li><strong>Los refinamientos del balance</strong> cuando se mejora la representación de aportes, demanda y suelo.</li>
+<li><strong>La aplicación de los resultados</strong> al análisis de la satisfacción hídrica y al pronóstico del rendimiento.</li>
 </ol>
-<p><strong>Material de consulta:</strong> <a href="transcripcion_original.html">transcripción de las 49 láminas</a> · Carpeta <code>tablas_originales</code> con todas las tablas editables.</p>
+<div class="pregunta">
+<p><strong>Sugerencia de cierre docente:</strong> compare el balance simplificado, los períodos de crecimiento y el enfoque de índice de satisfacción hídrica; luego discuta en qué situaciones conviene cada uno.</p>
+</div>
 
 
+</section>
+</div>
 </section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
@@ -1154,7 +10979,7 @@ Prof.&nbsp;Miguel Silva
         height: 720,
 
         // Factor of the display size that should remain empty around the content
-        margin: 3.5e-2,
+        margin: 4.0e-2,
 
         math: {
           mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
@@ -1267,11 +11092,6 @@ Prof.&nbsp;Miguel Silva
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
-                // target, if specified
-                link.setAttribute("target", "_blank");
-                if (link.getAttribute("rel") === null) {
-                  link.setAttribute("rel", "noopener");
-                }
             }
           }
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {

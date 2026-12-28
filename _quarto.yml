@@ -1,26 +1,8 @@
-project:
-  type: website
-  output-dir: docs
-  render:
-    - index.qmd
-    - transcripcion_original.qmd
-
 website:
-  title: "Climatología Agroambiental · Régimen hídrico Parte II"
-  navbar: false
-  sidebar: false
-
+  title: "Régimen hídrico · Parte II"
 format:
-  html:
-    toc: true
-    theme: cosmo
   revealjs:
-    theme: simple
-    css: slides.css
-    slide-number: true
-    progress: true
     controls: true
-
-resources:
-  - figuras_originales/**
-  - tablas_originales/**
+    progress: true
+    navigation-mode: linear
+    hash: true
