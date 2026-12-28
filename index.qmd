@@ -1,0 +1,1120 @@
+---
+title: "Régimen hídrico · Parte II"
+subtitle: "Balance hídrico, refinamientos y aplicaciones agrícolas"
+author: "Prof. Miguel Silva"
+lang: es
+format:
+  revealjs:
+    theme: simple
+    css: slides.css
+    slide-number: c/t
+    progress: true
+    controls: true
+    navigation-mode: linear
+    transition: fade
+    width: 1280
+    height: 720
+    margin: 0.035
+    fontsize: 25px
+    center: false
+    hash: true
+    overview: true
+    link-external-newwindow: true
+execute:
+  echo: false
+---
+
+## Presentación y alcance {.explanation-title}
+
+Esta segunda parte profundiza en el **balance hídrico** como herramienta para estimar disponibilidad de agua en el suelo, evapotranspiración real, déficits y excedentes. Después introduce refinamientos y aplicaciones en pronóstico agrícola. La institución y cátedra consignadas en la portada corresponden al material docente original.
+
+::: {.pregunta}
+**Para pensar:** Identificar qué gana el análisis al incorporar un almacén de agua del suelo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 01.</small>
+
+---
+
+## Lámina original 02 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_02.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 2 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Mapa de la unidad {.explanation-title}
+
+El recorrido comienza con las **entradas, salidas y almacenamiento** de agua. Se aprende un balance simplificado y después se relajan sus supuestos: mejorar los aportes, representar la demanda del cultivo y describir mejor el almacén. Finalmente, los resultados del balance se convierten en variables e índices de interés agronómico.
+
+::: {.pregunta}
+**Para pensar:** Relacionar cada bloque de la clase con un proceso físico medible.
+:::
+
+<small class="source-link">Corresponde a la lámina original 02.</small>
+
+---
+
+## Balance hídrico y agua del suelo {.section-title}
+
+**Bloque 2 de 8**
+
+---
+
+## Lámina original 03 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_03.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 3 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Tres niveles de caracterización {.explanation-title}
+
+Analizar solo la **precipitación** revela cuánto y cuándo llueve. Comparar **P con ETo** añade una referencia de demanda atmosférica. El **balance hídrico** incorpora memoria entre períodos: el agua almacenada puede compensar parcialmente la falta de lluvia. Por ello, dos meses con la misma lluvia pueden tener disponibilidades distintas según el almacenamiento previo.
+
+::: {.pregunta}
+**Para pensar:** ¿Por qué P < ETo no implica necesariamente déficit inmediato de ETr?
+:::
+
+<small class="source-link">Corresponde a la lámina original 03.</small>
+
+---
+
+## Lámina original 04 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_04.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 4 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Ecuación de conservación de masa {.explanation-title}
+
+En un volumen de suelo y durante un intervalo de tiempo, el cambio de almacenamiento es la diferencia entre las **entradas** y las **salidas**. La expresión `Entradas = Salidas + ΔAlmacén` no es una fórmula empírica: representa conservación de masa. Es indispensable especificar el intervalo y el volumen de control; la misma lluvia puede dar resultados diferentes según las fronteras definidas.
+
+::: {.pregunta}
+**Para pensar:** Explicar por qué un almacén puede aumentar o disminuir sin que cambie la capacidad máxima.
+:::
+
+<small class="source-link">Corresponde a la lámina original 04.</small>
+
+---
+
+## Lámina original 05 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_05.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 5 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Interpretar cada componente {.explanation-title}
+
+La expresión original es **ΔAlmacén = P + Ese + AC − (ET + Ess + D)**. P representa precipitación; Ese y Ess corresponden a flujos superficiales de entrada y salida según el esquema; AC representa aporte capilar; D, drenaje. Conviene expresar cada término como **lámina de agua (mm por período)** sobre una misma superficie. El signo es positivo para entradas y negativo para salidas.
+
+::: {.pregunta}
+**Para pensar:** Comprobar que todas las magnitudes tengan la misma unidad y período.
+:::
+
+<small class="source-link">Corresponde a la lámina original 05.</small>
+
+---
+
+## Lámina original 06 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_06.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 6 de 49 · Use → para ver la explicación</small>
+
+---
+
+## El esquema físico antes del cálculo {.explanation-title}
+
+Esta lámina principalmente gráfica sirve para localizar visualmente los flujos del balance y el suelo como reservorio. Antes de simplificar, deben distinguirse los movimientos de agua que cruzan los límites de la parcela, la evaporación/transpiración y el cambio del agua retenida en el perfil. No todos esos componentes son fáciles de medir directamente.
+
+::: {.pregunta}
+**Para pensar:** Señalar cuáles términos suelen omitirse en un balance mensual básico.
+:::
+
+<small class="source-link">Corresponde a la lámina original 06.</small>
+
+---
+
+## Lámina original 07 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_07.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 7 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Contenido frente a capacidad de almacenamiento {.explanation-title}
+
+El **contenido actual** de agua varía día a día; la **capacidad de almacenamiento aprovechable** es un límite definido por las propiedades del suelo y la profundidad radicular. El material utiliza `[(CC − PMP)/100] × profundidad de raíces`, con CC y PMP en porcentaje volumétrico y la profundidad expresada como lámina equivalente. Ejemplo: diferencia de 15 puntos porcentuales y 800 mm de raíces → **120 mm** de capacidad.
+
+::: {.pregunta}
+**Para pensar:** Diferenciar 40 mm almacenados de una capacidad total de 120 mm.
+:::
+
+<small class="source-link">Corresponde a la lámina original 07.</small>
+
+---
+
+## Ejemplo guiado · capacidad de almacenamiento
+
+Supongamos **CC = 30 %**, **PMP = 15 %** y raíces hasta **80 cm**.
+
+1. Agua aprovechable por unidad de volumen: `(30 − 15)/100 = 0,15`.
+2. Profundidad radicular: `80 cm = 800 mm`.
+3. Capacidad: `0,15 × 800 = 120 mm`.
+
+**Interpretación:** el suelo puede retener 120 mm de agua aprovechable dentro del perfil explorado por las raíces, bajo las hipótesis del modelo.
+
+---
+
+## Lámina original 08 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_08.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 8 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Cinco supuestos del balance simplificado {.explanation-title}
+
+La presentación supone: (1) precipitación como única entrada; (2) sin movimiento lateral o vertical; (3) toda la lluvia aprovechable; (4) demanda representada por ETo; (5) capacidad fija de **100 mm** y transferencia completa del almacén al siguiente mes. Son **simplificaciones pedagógicas**, no propiedades generales de cualquier suelo o cultivo. En particular, el 100 % de lluvia útil puede sobrestimar el aporte.
+
+::: {.pregunta}
+**Para pensar:** Explicar en qué situaciones se rompería el supuesto de lluvia útil del 100 %.
+:::
+
+<small class="source-link">Corresponde a la lámina original 08.</small>
+
+---
+
+## Lámina original 09 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_09.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 9 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Balance recursivo de un período a otro {.explanation-title}
+
+Con las simplificaciones, el almacén final resulta de **P + almacén inicial − ETr − exceso**, sujeto a límites físicos entre 0 y la capacidad máxima. La lámina original usa ET de forma genérica; en el algoritmo se debe distinguir **demanda ETo** de **evapotranspiración real ETr**, que puede ser menor cuando el agua no alcanza. El exceso aparece cuando el suelo llega a su capacidad máxima.
+
+::: {.pregunta}
+**Para pensar:** Identificar el almacén inicial y final del mismo intervalo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 09.</small>
+
+---
+
+## Cálculo paso a paso {.section-title}
+
+**Bloque 3 de 8**
+
+---
+
+## Lámina original 10 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_10.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 10 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Ejemplo 1: recarga parcial {.explanation-title}
+
+Con **P = 110 mm**, **almacén inicial = 0 mm** y **ETo = 50 mm**, la disponibilidad es 110 mm. Como supera la demanda, **ETr = 50 mm**. Quedan **60 mm**, que entran al almacén. Si la capacidad es 100 mm, **no hay exceso** ni déficit. Este resultado será el estado inicial del período siguiente.
+
+::: {.pregunta}
+**Para pensar:** Verificar la igualdad: entrada 110 = consumo 50 + aumento de almacén 60.
+:::
+
+<small class="source-link">Corresponde a la lámina original 10.</small>
+
+---
+
+## Lámina original 11 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_11.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 11 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Ejemplo 2: consumo y almacenamiento {.explanation-title}
+
+Ahora ingresan **20 mm** y el suelo empieza con **60 mm**. La disponibilidad es **80 mm**; con **ETo = 50 mm**, ETr se mantiene en 50 y el almacén disminuye a **30 mm**. No existe déficit porque la reserva compensa la menor lluvia. El balance enlaza las condiciones de meses consecutivos.
+
+::: {.pregunta}
+**Para pensar:** ¿Qué pasaría si el almacén inicial fuera 10 mm?
+:::
+
+<small class="source-link">Corresponde a la lámina original 11.</small>
+
+---
+
+## Lámina original 12 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_12.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 12 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Ejemplo 3: excedente por capacidad limitada {.explanation-title}
+
+Para **P = 120 mm**, **almacén inicial = 60 mm** y **ETo = 50 mm**, la disponibilidad es **180 mm**. Tras ETr quedan **130 mm**, pero solo caben **100 mm** en el suelo. Por tanto, el **exceso es 30 mm**. El límite de almacenamiento evita que el balance acumule agua ilimitadamente.
+
+::: {.pregunta}
+**Para pensar:** Comprobar: 120 = 50 + (100−60) + 30.
+:::
+
+<small class="source-link">Corresponde a la lámina original 12.</small>
+
+---
+
+## Ejemplos encadenados · balance simplificado
+
+| Período | P (mm) | Almacén inicial (mm) | ETo (mm) | ETr (mm) | Almacén final (mm) | Exceso (mm) |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 110 | 0 | 50 | 50 | 60 | 0 |
+| 2 | 20 | 60 | 50 | 50 | 30 | 0 |
+| 3 (caso aparte) | 120 | 60 | 50 | 50 | 100 | 30 |
+
+El tercer caso usa **60 mm iniciales**, tal como indica su lámina; no representa necesariamente la continuación temporal del segundo caso.
+
+---
+
+## Balance mensual y comparación de localidades {.section-title}
+
+**Bloque 4 de 8**
+
+---
+
+## Lámina original 13 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_13.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 13 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Resolver una tabla mensual completa {.explanation-title}
+
+La localidad A presenta **P anual = 970 mm**, **ETo anual = 1295 mm**, lluvia útil del 100 % y **capacidad de 100 mm**. El procedimiento es: definir un mes de inicio con almacén conocido, sumar P al almacén previo, calcular ETr según disponibilidad, actualizar almacén y obtener déficit/exceso. El material trabaja junio: **140−85 = 55 mm** almacenados; julio: **160+55−80 = 135 mm**, de los que 100 quedan almacenados y 35 son exceso.
+
+::: {.pregunta}
+**Para pensar:** Rehacer junio y julio antes de completar el resto de los meses.
+:::
+
+<small class="source-link">Corresponde a la lámina original 13.</small>
+
+---
+
+## Lámina original 14 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_14.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 14 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Interpretación anual y meses sin déficit {.explanation-title}
+
+La solución ilustrada reconoce **siete meses sin déficit (junio–diciembre)**, recarga en junio y julio y consumo de reserva en octubre, noviembre, diciembre y enero. Es crucial distinguir **mes sin déficit** de **mes con P ≥ ETo**: el primero puede sostenerse usando agua previamente almacenada. Las cifras escritas en esta lámina deben leerse como resultado del ejemplo de balance, no como observaciones directas.
+
+::: {.pregunta}
+**Para pensar:** Comparar meses de recarga frente a meses de agotamiento de reservas.
+:::
+
+<small class="source-link">Corresponde a la lámina original 14.</small>
+
+---
+
+## Lámina original 15 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_15.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 15 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Dos definiciones de humedad {.explanation-title}
+
+En el **balance hídrico**, un mes se considera sin déficit cuando **ETr = ETo**, es decir, se satisface la demanda, aunque P pueda ser menor que ETo. En el criterio de **períodos de crecimiento (FAO)** mostrado en la lámina se usa **P ≥ ETo**. Son clasificaciones diferentes porque solo la primera contempla la contribución de las reservas del suelo.
+
+::: {.pregunta}
+**Para pensar:** Explicar un mes con P < ETo pero ETr = ETo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 15.</small>
+
+---
+
+## Diferencia que no debe confundirse
+
+| Pregunta | Balance con almacén | Comparación P/ETo |
+|---|---|---|
+| ¿Hay déficit hídrico del período? | Si **ETr < ETo** | No calcula ETr |
+| ¿Mes “húmedo”? | **Déficit = 0** | **P ≥ ETo** |
+| ¿Considera reservas anteriores? | **Sí** | **No** |
+
+El mismo mes puede ser “intermedio” por P/ETo y “sin déficit” por balance si todavía existe reserva suficiente.
+
+---
+
+## Lámina original 16 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_16.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 16 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Ejemplo: estación Los Aguacates {.explanation-title}
+
+La presentación incluye un caso para la estación **Los Aguacates**, con latitud **10°00′51″**, longitud **68°02′18″**, altitud **467 m**, profundidad de suelo considerada **90 cm** y capacidad del almacén de **100 mm**. Las dos figuras originales se preservan en la lámina anterior. Para analizar el ejemplo, identificar qué curvas o columnas corresponden a lluvia, demanda, almacén y déficit.
+
+::: {.pregunta}
+**Para pensar:** Reconocer el efecto de la capacidad de 100 mm en el caso ilustrado.
+:::
+
+<small class="source-link">Corresponde a la lámina original 16.</small>
+
+---
+
+## Lámina original 17 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_17.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 17 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Cómo leer un gráfico de balance {.explanation-title}
+
+El gráfico de balance permite observar simultáneamente el momento de las lluvias, la demanda, la recarga del almacén y los déficits. La etiqueta **Déficit** de la figura identifica los períodos donde **ETr < ETo**; no basta con que la precipitación puntual sea baja. Un mismo gráfico puede comunicar la estacionalidad y la intensidad del déficit.
+
+::: {.pregunta}
+**Para pensar:** Localizar visualmente dónde comienza el agotamiento del agua del suelo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 17.</small>
+
+---
+
+## Lámina original 18 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_18.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 18 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Caso San Carlos de Río Negro {.explanation-title}
+
+La tabla presenta un ambiente muy húmedo: precipitación útil anual **3521 mm**, ETo anual **520 mm** y **déficit 0** en el resumen. El almacén permanece lleno en muchos meses y se generan excedentes continuos. Atención: los totales de almacén son **sumas de estados mensuales**, no una entrada anual de agua; no se deben interpretar como volumen de agua recibido.
+
+::: {.pregunta}
+**Para pensar:** ¿Por qué la lluvia anual muy superior a ETo produce excedentes?
+:::
+
+<small class="source-link">Corresponde a la lámina original 18.</small>
+
+---
+
+## Lámina original 19 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_19.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 19 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Caso La Grita {.explanation-title}
+
+La tabla original registra **P útil anual 981 mm** y **ETo anual 438 mm**; muestra reservas que disminuyen de enero a marzo y se recuperan desde abril. El ejemplo distingue un patrón con estacionalidad de la lluvia pero **sin déficit según la tabla**. La disponibilidad almacenada explica por qué una lluvia mensual inferior a la demanda no siempre se traduce en reducción de ETr.
+
+::: {.pregunta}
+**Para pensar:** Reconocer los meses donde el suelo pierde parte de su reserva.
+:::
+
+<small class="source-link">Corresponde a la lámina original 19.</small>
+
+---
+
+## Lámina original 20 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_20.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 20 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Caso San Fernando de Apure {.explanation-title}
+
+La tabla combina una **estación seca intensa** al principio de año y una fase lluviosa con llenado del suelo y excedentes. Los valores mostrados incluyen **P anual 1447 mm**, **ETo 1604 mm** y **déficit anual 912 mm**. Observar que el régimen hídrico no depende solo de las sumas anuales: la **distribución mensual** de P determina cuándo se agota o recarga el almacén.
+
+::: {.pregunta}
+**Para pensar:** Comparar los meses de déficit severo con los de excedente.
+:::
+
+<small class="source-link">Corresponde a la lámina original 20.</small>
+
+---
+
+## Lámina original 21 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_21.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 21 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Caso Maracay {.explanation-title}
+
+La tabla del material contiene **P útil anual 920 mm**, **ETo 1125 mm**, **déficit 444 mm** y **exceso 262 mm**. La reserva se recupera desde mayo, alcanza **100 mm** durante julio–octubre y se reduce al finalizar las lluvias. Enero–abril concentran condiciones de disponibilidad escasa. Conservar los valores originales permite contrastar este patrón con los de las prácticas previas.
+
+::: {.pregunta}
+**Para pensar:** ¿En qué meses el balance identifica recarga y agotamiento?
+:::
+
+<small class="source-link">Corresponde a la lámina original 21.</small>
+
+---
+
+## Lámina original 22 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_22.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 22 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Caso Coro {.explanation-title}
+
+Coro presenta el patrón más seco de los ejemplos: **P anual 427 mm**, **ETo 2225 mm**, **déficit 1798 mm** y **sin excedentes** en la tabla. El almacén está en cero en todos los meses, por lo que la demanda no satisfecha es alta. Este caso contrasta con Río Negro y muestra la importancia tanto del clima como de la distribución temporal de entradas y salidas.
+
+::: {.pregunta}
+**Para pensar:** Comparar por qué dos localidades pueden tener déficits muy diferentes.
+:::
+
+<small class="source-link">Corresponde a la lámina original 22.</small>
+
+---
+
+## Refinamientos del balance {.section-title}
+
+**Bloque 5 de 8**
+
+---
+
+## Lámina original 23 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_23.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 23 de 49 · Use → para ver la explicación</small>
+
+---
+
+## ¿Cómo refinar un balance? {.explanation-title}
+
+La presentación agrupa las mejoras en tres frentes. **Aportes:** lluvia efectiva, escurrimiento y ascenso capilar. **Demanda:** ET propia del cultivo, evaporación del suelo, dependencia de la humedad y diferencias entre días secos y lluviosos. **Almacén:** capacidad dependiente de textura/raíces, capas múltiples y estados por encima o por debajo de referencias de retención. Cada refinamiento modifica supuestos del modelo básico.
+
+::: {.pregunta}
+**Para pensar:** Elegir el refinamiento que más importaría en una parcela de raíces superficiales.
+:::
+
+<small class="source-link">Corresponde a la lámina original 23.</small>
+
+---
+
+## Lámina original 24 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_24.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 24 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Precipitación efectiva: pérdidas y umbrales {.explanation-title}
+
+El ejemplo del material utiliza **125 mm** de precipitación y un coeficiente de pérdidas del **15 %** para suelo Fa y pendiente de 2 %. La pérdida aproximada es **18,8 mm** y la precipitación efectiva **106,2 mm**. También menciona un **criterio aplicado en India** con umbrales diarios y acumulados decadiarios: debe entenderse como ejemplo contextual, no una regla universal.
+
+::: {.pregunta}
+**Para pensar:** Calcular P efectiva cuando las pérdidas porcentuales son conocidas.
+:::
+
+<small class="source-link">Corresponde a la lámina original 24.</small>
+
+---
+
+## Lámina original 25 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_25.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 25 de 49 · Use → para ver la explicación</small>
+
+---
+
+## La demanda depende del método de estimación {.explanation-title}
+
+La lámina contrasta fórmulas empíricas de **ETo** usando el caso de Manuelote, Zulia. Distintas ecuaciones pueden producir valores distintos incluso para la misma estación porque requieren variables y supuestos diferentes. Antes de comparar resultados, revisar periodos, unidades, disponibilidad de observaciones y método utilizado.
+
+::: {.pregunta}
+**Para pensar:** Explicar por qué un sesgo en ETo se transmite al déficit estimado.
+:::
+
+<small class="source-link">Corresponde a la lámina original 25.</small>
+
+---
+
+## Lámina original 26 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_26.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 26 de 49 · Use → para ver la explicación</small>
+
+---
+
+## ETo, ETc y suelo desnudo {.explanation-title}
+
+El material distingue la referencia (**ETo**), la demanda específica de cultivo (**ETc = ETo × Kc**) y la del suelo desnudo (**ETmi = ETo × coeficiente empírico de 0,40**). Este 0,40 es el valor ilustrativo consignado en la diapositiva; no equivale a una constante física universal. El coeficiente Kc varía con el cultivo y su fase fenológica.
+
+::: {.pregunta}
+**Para pensar:** Describir qué cambia si el Kc del cultivo sube durante el ciclo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 26.</small>
+
+---
+
+## Lámina original 27 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_27.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 27 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Representaciones más realistas de evapotranspiración {.explanation-title}
+
+La figura original amplía la discusión del refinamiento por demanda. Su lectura debe conectarse con la diferencia entre **demanda potencial del cultivo** y **consumo real condicionado por el agua disponible**. Para no perder información gráfica, se conserva la lámina íntegra, incluida la figura insertada en el PowerPoint.
+
+::: {.pregunta}
+**Para pensar:** Localizar en la figura qué proceso o variable modifica la demanda.
+:::
+
+<small class="source-link">Corresponde a la lámina original 27.</small>
+
+---
+
+## Lámina original 28 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_28.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 28 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Reducción de ETr durante el agotamiento {.explanation-title}
+
+La gráfica ilustra la caída de la razón **ETr/ETc** cuando disminuye la fracción de agua aprovechable en el suelo. El umbral de agotamiento **f** marca la transición a estrés: antes de ese límite el consumo real puede acompañar la demanda; después, la disponibilidad limita la transpiración. La posición exacta del umbral depende de cultivo y condiciones ambientales.
+
+::: {.pregunta}
+**Para pensar:** Interpretar por qué la curva no debe mantenerse en 1 bajo agotamiento severo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 28.</small>
+
+---
+
+## Lámina original 29 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_29.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 29 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Dos cultivos, distinta tolerancia al agotamiento {.explanation-title}
+
+Para un almacén de **80 mm** y ETo diaria **4–6 mm**, el ejemplo usa **f = 0,6** en cereales tropicales; puede agotarse el 60 % y quedan **32 mm** antes de reducir ETr. Para hortalizas usa **f = 0,3**, quedando **56 mm**. La diferencia muestra que las plantas no responden igual al mismo contenido de agua del suelo.
+
+::: {.pregunta}
+**Para pensar:** Justificar cuál de los dos grupos exige reposición de agua más temprana.
+:::
+
+<small class="source-link">Corresponde a la lámina original 29.</small>
+
+---
+
+## Interpretación del umbral f
+
+| Grupo de cultivos | Fracción de agotamiento f | Almacén inicial | Umbral de agua restante |
+|---|---:|---:|---:|
+| Cereales tropicales | 0,60 | 80 mm | 32 mm |
+| Hortalizas | 0,30 | 80 mm | 56 mm |
+
+El segundo grupo comienza a experimentar restricciones con **más agua remanente**: necesita una reposición más temprana. Los valores son los **supuestos del ejemplo original**.
+
+---
+
+## Lámina original 30 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_30.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 30 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Escorrentía y erosión {.explanation-title}
+
+La diapositiva destaca **erosión** como consecuencia relevante del manejo del agua. Parte de la precipitación puede salir por escorrentía superficial; al hacerlo, puede arrastrar suelo y reducir el aporte realmente infiltrado. En un balance más completo, el agua escurrida no debería contarse como agua disponible en la zona radicular.
+
+::: {.pregunta}
+**Para pensar:** Conectar intensidad de lluvia, escorrentía, pérdidas de suelo y lluvia efectiva.
+:::
+
+<small class="source-link">Corresponde a la lámina original 30.</small>
+
+---
+
+## Variabilidad interanual y frecuencias {.section-title}
+
+**Bloque 6 de 8**
+
+---
+
+## Lámina original 31 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_31.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 31 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Componentes comparados entre años {.explanation-title}
+
+El esquema enumera por año **ETr, déficit, escorrentía, almacén del suelo y ETr/ETm (o ETr/ETc)**. La idea central es comparar las mismas variables para muchos años con idénticos procedimientos, no solo describir un año promedio. Las diferencias interanuales permiten valorar la frecuencia y severidad de situaciones desfavorables.
+
+::: {.pregunta}
+**Para pensar:** Determinar qué variable usarías para cuantificar estrés hídrico entre años.
+:::
+
+<small class="source-link">Corresponde a la lámina original 31.</small>
+
+---
+
+## Lámina original 32 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_32.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 32 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Variabilidad interanual y riesgo {.explanation-title}
+
+Una secuencia de balances anuales puede resumirse con media, dispersión, percentiles y probabilidad de exceder umbrales de déficit o exceso. Para el análisis agrícola conviene separar la **magnitud del evento** de su **frecuencia histórica**. Una media anual puede ocultar años críticos para el rendimiento.
+
+::: {.pregunta}
+**Para pensar:** ¿Por qué conviene ordenar resultados anuales antes de estimar probabilidades?
+:::
+
+<small class="source-link">Corresponde a la lámina original 32.</small>
+
+---
+
+## Lámina original 33 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_33.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 33 de 49 · Use → para ver la explicación</small>
+
+---
+
+## De los datos originales a la distribución {.explanation-title}
+
+El Cuadro 3.5.11 reúne resultados de balances originales. Cada fila representa una unidad temporal y cada columna una variable del balance. Primero deben verificarse el sentido de cada variable y las unidades; después pueden ordenarse los resultados de una variable específica para construir su distribución de frecuencia.
+
+::: {.pregunta}
+**Para pensar:** Seleccionar una columna de interés y explicar qué sería un resultado alto o bajo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 33.</small>
+
+---
+
+## Lámina original 34 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_34.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 34 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Ordenar observaciones y asignar frecuencia {.explanation-title}
+
+El Cuadro 3.5.12 presenta datos ordenados, paso necesario para estimar probabilidades empíricas y comparar años secos/húmedos. Cuando se usa una posición de orden `m`, el porcentaje depende del **denominador o fórmula de posición** escogidos; esa convención debe declararse explícitamente. No debe confundirse el rango de un dato con su año de ocurrencia.
+
+::: {.pregunta}
+**Para pensar:** Identificar de qué lado del ordenamiento quedan los déficits más altos.
+:::
+
+<small class="source-link">Corresponde a la lámina original 34.</small>
+
+---
+
+## Lámina original 35 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_35.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 35 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Interpretar una tabla de frecuencia {.explanation-title}
+
+La tabla histórica del material permite convertir un valor del balance en una frecuencia acumulada. Si se ordena de menor a mayor, la frecuencia acumulada responde aproximadamente a qué proporción de observaciones son **menores o iguales** que un valor. Para la probabilidad de **exceder** un déficit se debe tomar el complemento, cuidando la convención adoptada.
+
+::: {.pregunta}
+**Para pensar:** Distinguir P(Déficit ≤ d) de P(Déficit > d).
+:::
+
+<small class="source-link">Corresponde a la lámina original 35.</small>
+
+---
+
+## Lámina original 36 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_36.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 36 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Probabilidades para variables del balance {.explanation-title}
+
+La tabla continúa el ejercicio de frecuencia de los resultados. La lección es que el balance no produce únicamente un valor de déficit, sino una **distribución de resultados entre años**. Esta puede utilizarse para seleccionar años de referencia y cuantificar incertidumbre en disponibilidad de agua.
+
+::: {.pregunta}
+**Para pensar:** Indicar si la pregunta agroclimática exige probabilidad acumulada o de excedencia.
+:::
+
+<small class="source-link">Corresponde a la lámina original 36.</small>
+
+---
+
+## Lámina original 37 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_37.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 37 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Comparar meses y amplitudes de déficit {.explanation-title}
+
+La secuencia de cuadros permite observar cómo cambia la distribución de déficit entre meses. Una probabilidad alta de déficit pequeño no equivale a una probabilidad alta de déficit severo. Por eso, las tablas deben interpretarse a partir del valor del umbral y del sentido del ordenamiento.
+
+::: {.pregunta}
+**Para pensar:** Comparar dos meses por la probabilidad de superar un mismo déficit.
+:::
+
+<small class="source-link">Corresponde a la lámina original 37.</small>
+
+---
+
+## Lámina original 38 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_38.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 38 de 49 · Use → para ver la explicación</small>
+
+---
+
+## De frecuencias a riesgo agroclimático {.explanation-title}
+
+Al completar el ordenamiento, las frecuencias resumen la ocurrencia de diferentes estados hídricos. Los valores de frecuencia que aparecen en el material son ejemplos de la tabla original: deben distinguirse de los resultados que se obtendrían al recalcular con otra serie temporal.
+
+::: {.pregunta}
+**Para pensar:** Relacionar la posición 15/20 con el porcentaje acumulado bajo la convención del material.
+:::
+
+<small class="source-link">Corresponde a la lámina original 38.</small>
+
+---
+
+## Lámina original 39 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_39.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 39 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Balance frente al criterio de períodos de crecimiento {.explanation-title}
+
+La comparación presentada para **julio** muestra que el balance puede indicar ausencia de déficit en buena parte de los años, mientras que la clasificación P/ETo distingue condiciones secas, intermedias y húmedas. En la tabla de períodos de crecimiento se muestran **5 % seco, 20 % intermedio y 75 % húmedo**, con subcategorías de humedad. Son métodos con diferentes estados y supuestos; ninguno debe compararse sin explicar qué mide.
+
+::: {.pregunta}
+**Para pensar:** Contestar la pregunta original: «¿Cuál se aproxima más a la realidad?» y bajo qué supuestos.
+:::
+
+<small class="source-link">Corresponde a la lámina original 39.</small>
+
+---
+
+## Satisfacción hídrica y rendimiento {.section-title}
+
+**Bloque 7 de 8**
+
+---
+
+## Lámina original 40 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_40.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 40 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Índice ETr/ETo de satisfacción hídrica {.explanation-title}
+
+La relación **ETr/ETo** expresa qué fracción de la demanda se cubre realmente. Valores **menores que 0,5** indican que se satisface menos de la mitad; entre **0,5 y menos de 1**, déficit moderado; **igual a 1**, demanda cubierta y ausencia de déficit de ETr. En el material se usan categorías cualitativas; deben mantenerse explícitos sus umbrales al interpretar resultados.
+
+::: {.pregunta}
+**Para pensar:** Traducir una razón ETr/ETo = 0,7 a porcentaje de demanda satisfecha.
+:::
+
+<small class="source-link">Corresponde a la lámina original 40.</small>
+
+---
+
+## Lámina original 41 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_41.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 41 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Satisfacción hídrica y rendimiento {.explanation-title}
+
+La figura relaciona el grado de satisfacción hídrica con el rendimiento. La falta de agua puede reducir la actividad fisiológica y la producción; sin embargo, la magnitud depende del cultivo, fase del desarrollo y duración del estrés. Por tanto, un índice de satisfacción no se convierte automáticamente en rendimiento observado sin un modelo o calibración.
+
+::: {.pregunta}
+**Para pensar:** Explicar por qué dos cultivos pueden perder rendimientos distintos con igual ETr/ETo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 41.</small>
+
+---
+
+## Aplicación a pronóstico agrícola {.section-title}
+
+**Bloque 8 de 8**
+
+---
+
+## Lámina original 42 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_42.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 42 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Modelo FAO de seguimiento de cosechas {.explanation-title}
+
+El material cita **«Pronóstico de cosechas basado en datos agrometeorológicos» (FAO, 1986)**. Su objetivo es monitorear condiciones de humedad a lo largo del ciclo; usa balances de **10 días** y considera reducciones por déficit o exceso. La demanda específica se calcula como **ETc = ETo × Kc**. Se propone para seguimiento y pronóstico de cosechas y para zonificación de cultivos.
+
+::: {.pregunta}
+**Para pensar:** Argumentar la utilidad de una escala decadiaria para monitorear estrés.
+:::
+
+<small class="source-link">Corresponde a la lámina original 42.</small>
+
+---
+
+## Lámina original 43 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_43.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 43 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Cálculo del índice I: déficit y exceso {.explanation-title}
+
+El ejemplo presenta **ΣETc del ciclo = 284 mm**, un déficit de una década de **36 mm** y una reducción de aproximadamente **13 puntos**: `36/284 × 100 ≈ 13`; el índice pasa de **100 a 87**. Un exceso mayor de **100 mm en una década** ocasiona una penalización adicional de **3 unidades**, quedando **I = 84**. Es la regla del modelo **ilustrativo de la lámina**, no una relación universal de productividad.
+
+::: {.pregunta}
+**Para pensar:** Verificar los pasos 100 → 87 → 84 sin confundir porcentaje con mm.
+:::
+
+<small class="source-link">Corresponde a la lámina original 43.</small>
+
+---
+
+## Paso a paso · índice de cosecha del ejemplo
+
+1. Demanda de todo el ciclo: **284 mm**.
+2. Déficit decadiario: **36 mm**.
+3. Reducción relativa: `36 / 284 × 100 = 12,7 %`, redondeada en el material a **13**.
+4. Índice tras déficit: `100 − 13 = 87`.
+5. Penalización de **3 puntos** por exceso superior a 100 mm en una década (regla del modelo mostrado).
+6. Índice final: **I = 84**.
+
+Este cálculo pertenece al modelo didáctico citado, no constituye una calibración de rendimiento para cualquier cultivo.
+
+---
+
+## Lámina original 44 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_44.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 44 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Balance decadiario: lectura gráfica {.explanation-title}
+
+La figura del **balance hídrico decadiario** permite seguir entradas, demanda, cambios de almacén y episodios deficitarios o excedentarios dentro del ciclo agrícola. Cada década reúne aproximadamente diez días. La resolución temporal mayor puede identificar eventos cortos que se diluirían en un balance mensual.
+
+::: {.pregunta}
+**Para pensar:** Localizar visualmente la década crítica en la figura original.
+:::
+
+<small class="source-link">Corresponde a la lámina original 44.</small>
+
+---
+
+## Lámina original 45 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_45.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 45 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Representación del ciclo de cultivo {.explanation-title}
+
+La segunda figura enlaza el balance hídrico con las fases del cultivo y su respuesta. La interpretación debe seguir el eje temporal, los cambios de demanda y los períodos en que la disponibilidad de agua limita el consumo. Se conserva el gráfico original, incluidos sus rótulos y escalas, para no perder información.
+
+::: {.pregunta}
+**Para pensar:** Explicar el significado agronómico de un déficit que coincida con la fase sensible.
+:::
+
+<small class="source-link">Corresponde a la lámina original 45.</small>
+
+---
+
+## Lámina original 46 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_46.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 46 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Anexo 1: resultados entre campañas {.explanation-title}
+
+La tabla de **Samán Mocho** sintetiza, para distintos años, ET máxima y real, almacenamiento, excesos, déficit total, índice de rendimiento y pérdidas atribuidas a déficit/exceso. Los renglones vacíos y estadísticas al pie forman parte del formato original. Es un ejemplo de cómo pasar del balance decadiario al **resumen interanual de riesgo y rendimiento**.
+
+::: {.pregunta}
+**Para pensar:** Identificar qué columnas pertenecen al balance y cuáles a la respuesta del cultivo.
+:::
+
+<small class="source-link">Corresponde a la lámina original 46.</small>
+
+---
+
+## Lámina original 47 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_47.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 47 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Consumo de agua y reducción de cosecha {.explanation-title}
+
+La gráfica de la fuente vincula **reducción del consumo de agua** con **reducción del rendimiento**. La relación no debe asumirse universalmente lineal: pueden intervenir la sensibilidad fenológica, estrés acumulado y excesos. La figura debe interpretarse dentro de las hipótesis del modelo de la clase.
+
+::: {.pregunta}
+**Para pensar:** Diferenciar pérdida relativa de agua consumida de pérdida relativa de cosecha.
+:::
+
+<small class="source-link">Corresponde a la lámina original 47.</small>
+
+---
+
+## Lámina original 48 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_48.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 48 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Del índice al rendimiento previsto {.explanation-title}
+
+El material expresa `Rendimiento real = Rendimiento potencial × I`. Para que la ecuación sea dimensionalmente coherente, **I debe utilizarse como fracción** (por ejemplo, 0,84 cuando el índice de la lámina anterior es 84/100). Si se mantiene la escala de 0 a 100, debe escribirse `Rreal = Rpotencial × I/100`. Así, con Rpotencial de 4.000 kg/ha e I = 84, el valor ilustrativo es **3.360 kg/ha**.
+
+::: {.pregunta}
+**Para pensar:** Evitar multiplicar directamente 4.000 por 84 cuando I está expresado en %.
+:::
+
+<small class="source-link">Corresponde a la lámina original 48.</small>
+
+---
+
+## Unidad del índice I · ejemplo
+
+**Atención:** si el índice I se reporta en puntos porcentuales, se divide entre 100 para calcular un rendimiento.
+
+$$R_{real}=R_{potencial}\times\frac{I}{100}$$
+
+**Ejemplo:** para **4.000 kg/ha** e **I = 84**, `4.000 × 0,84 = 3.360 kg/ha`.
+
+Esto aclara la notación resumida de la diapositiva original sin alterar su gráfico.
+
+---
+
+## Lámina original 49 <span class="source-label">Fuente íntegra</span> {.source-title}
+
+![](figuras_originales/lamina_49.jpg){.original-slide}
+
+<small class="orig-foot">Diapositiva 49 de 49 · Use → para ver la explicación</small>
+
+---
+
+## Anexo 2: ordenar índices y rendimientos {.explanation-title}
+
+La última tabla reúne **índices de rendimiento**, pérdidas por déficit/exceso, rendimientos y estadísticos: media, desviación estándar, CV y posiciones P25/P50/P75. El material incluye una fórmula de posición `F(%) = n/(N+1) × 100` para el ordenamiento. Los encabezados y los espacios vacíos se conservan, porque muestran la estructura de salida destinada a análisis probabilístico de cosechas.
+
+::: {.pregunta}
+**Para pensar:** ¿Qué diferencia hay entre la probabilidad de bajo rendimiento y la de exceder un nivel de rendimiento?
+:::
+
+<small class="source-link">Corresponde a la lámina original 49.</small>
+
+---
+
+## Síntesis final · cuatro mensajes
+
+1. El **balance hídrico** conserva agua entre períodos mediante la reserva del suelo.
+2. La comparación **P/ETo** y el balance con **ETr** responden preguntas distintas.
+3. La calidad del resultado depende de representar bien **aportes, demanda y almacenamiento**.
+4. Las series de balances permiten calcular **frecuencias, riesgo hídrico e índices de rendimiento**.
+
+**Material de consulta:** [transcripción de las 49 láminas](transcripcion_original.html) · Carpeta `tablas_originales` con todas las tablas editables.

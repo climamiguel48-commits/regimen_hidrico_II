@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-html/tabby.min.js"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/light-border.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.38">
+
+  <meta name="author" content="Prof.&nbsp;Miguel Silva">
+  <title>Climatología · Régimen hídrico II – Régimen hídrico · Parte II</title>
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <link rel="stylesheet" href="site_libs/revealjs/dist/reset.css">
+  <link rel="stylesheet" href="site_libs/revealjs/dist/reveal.css">
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    code{white-space: pre-wrap;}
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    ul.task-list{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="site_libs/revealjs/dist/theme/quarto-dd02d059f87780c5c64e5a09a78b5cba.css">
+  <link rel="stylesheet" href="slides.css">
+  <link href="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
+  <link href="site_libs/revealjs/plugin/quarto-support/footer.css" rel="stylesheet">
+  <style type="text/css">
+    .reveal div.sourceCode {
+      margin: 0;
+      overflow: auto;
+    }
+    .reveal div.hanging-indent {
+      margin-left: 1em;
+      text-indent: -1em;
+    }
+    .reveal .slide:not(.center) {
+      height: 100%;
+    }
+    .reveal .slide.scrollable {
+      overflow-y: auto;
+    }
+    .reveal .footnotes {
+      height: 100%;
+      overflow-y: auto;
+    }
+    .reveal .slide .absolute {
+      position: absolute;
+      display: block;
+    }
+    .reveal .footnotes ol {
+      counter-reset: ol;
+      list-style-type: none; 
+      margin-left: 0;
+    }
+    .reveal .footnotes ol li:before {
+      counter-increment: ol;
+      content: counter(ol) ". "; 
+    }
+    .reveal .footnotes ol li > p:first-child {
+      display: inline-block;
+    }
+    .reveal .slide ul,
+    .reveal .slide ol {
+      margin-bottom: 0.5em;
+    }
+    .reveal .slide ul li,
+    .reveal .slide ol li {
+      margin-top: 0.4em;
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide ul[role="tablist"] li {
+      margin-bottom: 0;
+    }
+    .reveal .slide ul li > *:first-child,
+    .reveal .slide ol li > *:first-child {
+      margin-block-start: 0;
+    }
+    .reveal .slide ul li > *:last-child,
+    .reveal .slide ol li > *:last-child {
+      margin-block-end: 0;
+    }
+    .reveal .slide .columns:nth-child(3) {
+      margin-block-start: 0.8em;
+    }
+    .reveal blockquote {
+      box-shadow: none;
+    }
+    .reveal .tippy-content>* {
+      margin-top: 0.2em;
+      margin-bottom: 0.7em;
+    }
+    .reveal .tippy-content>*:last-child {
+      margin-bottom: 0.2em;
+    }
+    .reveal .slide > img.stretch.quarto-figure-center,
+    .reveal .slide > img.r-stretch.quarto-figure-center {
+      display: block;
+      margin-left: auto;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-left,
+    .reveal .slide > img.r-stretch.quarto-figure-left  {
+      display: block;
+      margin-left: 0;
+      margin-right: auto; 
+    }
+    .reveal .slide > img.stretch.quarto-figure-right,
+    .reveal .slide > img.r-stretch.quarto-figure-right  {
+      display: block;
+      margin-left: auto;
+      margin-right: 0; 
+    }
+  </style>
+</head>
+<body class="quarto-light">
+  <div class="reveal">
+    <div class="slides">
+
+<section id="title-slide" class="quarto-title-block center">
+  <h1 class="title">Régimen hídrico · Parte II</h1>
+  <p class="subtitle">Balance hídrico, refinamientos y aplicaciones agrícolas</p>
+
+<div class="quarto-title-authors">
+<div class="quarto-title-author">
+<div class="quarto-title-author-name">
+Prof.&nbsp;Miguel Silva 
+</div>
+</div>
+</div>
+
+</section>
+<section id="presentación-y-alcance" class="slide level2 explanation-title">
+<h2>Presentación y alcance</h2>
+<p>Esta segunda parte profundiza en el <strong>balance hídrico</strong> como herramienta para estimar disponibilidad de agua en el suelo, evapotranspiración real, déficits y excedentes. Después introduce refinamientos y aplicaciones en pronóstico agrícola. La institución y cátedra consignadas en la portada corresponden al material docente original.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Identificar qué gana el análisis al incorporar un almacén de agua del suelo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 01.</small></p>
+</section>
+<section id="lámina-original-02-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 02 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_02.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 2 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="mapa-de-la-unidad" class="slide level2 explanation-title">
+<h2>Mapa de la unidad</h2>
+<p>El recorrido comienza con las <strong>entradas, salidas y almacenamiento</strong> de agua. Se aprende un balance simplificado y después se relajan sus supuestos: mejorar los aportes, representar la demanda del cultivo y describir mejor el almacén. Finalmente, los resultados del balance se convierten en variables e índices de interés agronómico.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Relacionar cada bloque de la clase con un proceso físico medible.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 02.</small></p>
+</section>
+<section id="balance-hídrico-y-agua-del-suelo" class="slide level2 section-title">
+<h2>Balance hídrico y agua del suelo</h2>
+<p><strong>Bloque 2 de 8</strong></p>
+</section>
+<section id="lámina-original-03-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 03 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_03.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 3 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="tres-niveles-de-caracterización" class="slide level2 explanation-title">
+<h2>Tres niveles de caracterización</h2>
+<p>Analizar solo la <strong>precipitación</strong> revela cuánto y cuándo llueve. Comparar <strong>P con ETo</strong> añade una referencia de demanda atmosférica. El <strong>balance hídrico</strong> incorpora memoria entre períodos: el agua almacenada puede compensar parcialmente la falta de lluvia. Por ello, dos meses con la misma lluvia pueden tener disponibilidades distintas según el almacenamiento previo.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> ¿Por qué P &lt; ETo no implica necesariamente déficit inmediato de ETr?</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 03.</small></p>
+</section>
+<section id="lámina-original-04-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 04 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_04.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 4 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="ecuación-de-conservación-de-masa" class="slide level2 explanation-title">
+<h2>Ecuación de conservación de masa</h2>
+<p>En un volumen de suelo y durante un intervalo de tiempo, el cambio de almacenamiento es la diferencia entre las <strong>entradas</strong> y las <strong>salidas</strong>. La expresión <code>Entradas = Salidas + ΔAlmacén</code> no es una fórmula empírica: representa conservación de masa. Es indispensable especificar el intervalo y el volumen de control; la misma lluvia puede dar resultados diferentes según las fronteras definidas.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Explicar por qué un almacén puede aumentar o disminuir sin que cambie la capacidad máxima.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 04.</small></p>
+</section>
+<section id="lámina-original-05-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 05 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_05.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 5 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="interpretar-cada-componente" class="slide level2 explanation-title">
+<h2>Interpretar cada componente</h2>
+<p>La expresión original es <strong>ΔAlmacén = P + Ese + AC − (ET + Ess + D)</strong>. P representa precipitación; Ese y Ess corresponden a flujos superficiales de entrada y salida según el esquema; AC representa aporte capilar; D, drenaje. Conviene expresar cada término como <strong>lámina de agua (mm por período)</strong> sobre una misma superficie. El signo es positivo para entradas y negativo para salidas.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Comprobar que todas las magnitudes tengan la misma unidad y período.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 05.</small></p>
+</section>
+<section id="lámina-original-06-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 06 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_06.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 6 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="el-esquema-físico-antes-del-cálculo" class="slide level2 explanation-title">
+<h2>El esquema físico antes del cálculo</h2>
+<p>Esta lámina principalmente gráfica sirve para localizar visualmente los flujos del balance y el suelo como reservorio. Antes de simplificar, deben distinguirse los movimientos de agua que cruzan los límites de la parcela, la evaporación/transpiración y el cambio del agua retenida en el perfil. No todos esos componentes son fáciles de medir directamente.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Señalar cuáles términos suelen omitirse en un balance mensual básico.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 06.</small></p>
+</section>
+<section id="lámina-original-07-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 07 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_07.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 7 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="contenido-frente-a-capacidad-de-almacenamiento" class="slide level2 explanation-title">
+<h2>Contenido frente a capacidad de almacenamiento</h2>
+<p>El <strong>contenido actual</strong> de agua varía día a día; la <strong>capacidad de almacenamiento aprovechable</strong> es un límite definido por las propiedades del suelo y la profundidad radicular. El material utiliza <code>[(CC − PMP)/100] × profundidad de raíces</code>, con CC y PMP en porcentaje volumétrico y la profundidad expresada como lámina equivalente. Ejemplo: diferencia de 15 puntos porcentuales y 800 mm de raíces → <strong>120 mm</strong> de capacidad.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Diferenciar 40 mm almacenados de una capacidad total de 120 mm.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 07.</small></p>
+</section>
+<section id="ejemplo-guiado-capacidad-de-almacenamiento" class="slide level2">
+<h2>Ejemplo guiado · capacidad de almacenamiento</h2>
+<p>Supongamos <strong>CC = 30 %</strong>, <strong>PMP = 15 %</strong> y raíces hasta <strong>80 cm</strong>.</p>
+<ol type="1">
+<li>Agua aprovechable por unidad de volumen: <code>(30 − 15)/100 = 0,15</code>.</li>
+<li>Profundidad radicular: <code>80 cm = 800 mm</code>.</li>
+<li>Capacidad: <code>0,15 × 800 = 120 mm</code>.</li>
+</ol>
+<p><strong>Interpretación:</strong> el suelo puede retener 120 mm de agua aprovechable dentro del perfil explorado por las raíces, bajo las hipótesis del modelo.</p>
+</section>
+<section id="lámina-original-08-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 08 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_08.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 8 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="cinco-supuestos-del-balance-simplificado" class="slide level2 explanation-title">
+<h2>Cinco supuestos del balance simplificado</h2>
+<p>La presentación supone: (1) precipitación como única entrada; (2) sin movimiento lateral o vertical; (3) toda la lluvia aprovechable; (4) demanda representada por ETo; (5) capacidad fija de <strong>100 mm</strong> y transferencia completa del almacén al siguiente mes. Son <strong>simplificaciones pedagógicas</strong>, no propiedades generales de cualquier suelo o cultivo. En particular, el 100 % de lluvia útil puede sobrestimar el aporte.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Explicar en qué situaciones se rompería el supuesto de lluvia útil del 100 %.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 08.</small></p>
+</section>
+<section id="lámina-original-09-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 09 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_09.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 9 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="balance-recursivo-de-un-período-a-otro" class="slide level2 explanation-title">
+<h2>Balance recursivo de un período a otro</h2>
+<p>Con las simplificaciones, el almacén final resulta de <strong>P + almacén inicial − ETr − exceso</strong>, sujeto a límites físicos entre 0 y la capacidad máxima. La lámina original usa ET de forma genérica; en el algoritmo se debe distinguir <strong>demanda ETo</strong> de <strong>evapotranspiración real ETr</strong>, que puede ser menor cuando el agua no alcanza. El exceso aparece cuando el suelo llega a su capacidad máxima.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Identificar el almacén inicial y final del mismo intervalo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 09.</small></p>
+</section>
+<section id="cálculo-paso-a-paso" class="slide level2 section-title">
+<h2>Cálculo paso a paso</h2>
+<p><strong>Bloque 3 de 8</strong></p>
+</section>
+<section id="lámina-original-10-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 10 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_10.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 10 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="ejemplo-1-recarga-parcial" class="slide level2 explanation-title">
+<h2>Ejemplo 1: recarga parcial</h2>
+<p>Con <strong>P = 110 mm</strong>, <strong>almacén inicial = 0 mm</strong> y <strong>ETo = 50 mm</strong>, la disponibilidad es 110 mm. Como supera la demanda, <strong>ETr = 50 mm</strong>. Quedan <strong>60 mm</strong>, que entran al almacén. Si la capacidad es 100 mm, <strong>no hay exceso</strong> ni déficit. Este resultado será el estado inicial del período siguiente.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Verificar la igualdad: entrada 110 = consumo 50 + aumento de almacén 60.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 10.</small></p>
+</section>
+<section id="lámina-original-11-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 11 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_11.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 11 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="ejemplo-2-consumo-y-almacenamiento" class="slide level2 explanation-title">
+<h2>Ejemplo 2: consumo y almacenamiento</h2>
+<p>Ahora ingresan <strong>20 mm</strong> y el suelo empieza con <strong>60 mm</strong>. La disponibilidad es <strong>80 mm</strong>; con <strong>ETo = 50 mm</strong>, ETr se mantiene en 50 y el almacén disminuye a <strong>30 mm</strong>. No existe déficit porque la reserva compensa la menor lluvia. El balance enlaza las condiciones de meses consecutivos.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> ¿Qué pasaría si el almacén inicial fuera 10 mm?</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 11.</small></p>
+</section>
+<section id="lámina-original-12-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 12 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_12.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 12 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="ejemplo-3-excedente-por-capacidad-limitada" class="slide level2 explanation-title">
+<h2>Ejemplo 3: excedente por capacidad limitada</h2>
+<p>Para <strong>P = 120 mm</strong>, <strong>almacén inicial = 60 mm</strong> y <strong>ETo = 50 mm</strong>, la disponibilidad es <strong>180 mm</strong>. Tras ETr quedan <strong>130 mm</strong>, pero solo caben <strong>100 mm</strong> en el suelo. Por tanto, el <strong>exceso es 30 mm</strong>. El límite de almacenamiento evita que el balance acumule agua ilimitadamente.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Comprobar: 120 = 50 + (100−60) + 30.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 12.</small></p>
+</section>
+<section id="ejemplos-encadenados-balance-simplificado" class="slide level2">
+<h2>Ejemplos encadenados · balance simplificado</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 11%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+<col style="width: 14%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Período</th>
+<th style="text-align: right;">P (mm)</th>
+<th style="text-align: right;">Almacén inicial (mm)</th>
+<th style="text-align: right;">ETo (mm)</th>
+<th style="text-align: right;">ETr (mm)</th>
+<th style="text-align: right;">Almacén final (mm)</th>
+<th style="text-align: right;">Exceso (mm)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1</td>
+<td style="text-align: right;">110</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td style="text-align: right;">20</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">30</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr class="odd">
+<td>3 (caso aparte)</td>
+<td style="text-align: right;">120</td>
+<td style="text-align: right;">60</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">50</td>
+<td style="text-align: right;">100</td>
+<td style="text-align: right;">30</td>
+</tr>
+</tbody>
+</table>
+<p>El tercer caso usa <strong>60 mm iniciales</strong>, tal como indica su lámina; no representa necesariamente la continuación temporal del segundo caso.</p>
+</section>
+<section id="balance-mensual-y-comparación-de-localidades" class="slide level2 section-title">
+<h2>Balance mensual y comparación de localidades</h2>
+<p><strong>Bloque 4 de 8</strong></p>
+</section>
+<section id="lámina-original-13-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 13 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_13.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 13 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="resolver-una-tabla-mensual-completa" class="slide level2 explanation-title">
+<h2>Resolver una tabla mensual completa</h2>
+<p>La localidad A presenta <strong>P anual = 970 mm</strong>, <strong>ETo anual = 1295 mm</strong>, lluvia útil del 100 % y <strong>capacidad de 100 mm</strong>. El procedimiento es: definir un mes de inicio con almacén conocido, sumar P al almacén previo, calcular ETr según disponibilidad, actualizar almacén y obtener déficit/exceso. El material trabaja junio: <strong>140−85 = 55 mm</strong> almacenados; julio: <strong>160+55−80 = 135 mm</strong>, de los que 100 quedan almacenados y 35 son exceso.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Rehacer junio y julio antes de completar el resto de los meses.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 13.</small></p>
+</section>
+<section id="lámina-original-14-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 14 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_14.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 14 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="interpretación-anual-y-meses-sin-déficit" class="slide level2 explanation-title">
+<h2>Interpretación anual y meses sin déficit</h2>
+<p>La solución ilustrada reconoce <strong>siete meses sin déficit (junio–diciembre)</strong>, recarga en junio y julio y consumo de reserva en octubre, noviembre, diciembre y enero. Es crucial distinguir <strong>mes sin déficit</strong> de <strong>mes con P ≥ ETo</strong>: el primero puede sostenerse usando agua previamente almacenada. Las cifras escritas en esta lámina deben leerse como resultado del ejemplo de balance, no como observaciones directas.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Comparar meses de recarga frente a meses de agotamiento de reservas.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 14.</small></p>
+</section>
+<section id="lámina-original-15-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 15 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_15.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 15 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="dos-definiciones-de-humedad" class="slide level2 explanation-title">
+<h2>Dos definiciones de humedad</h2>
+<p>En el <strong>balance hídrico</strong>, un mes se considera sin déficit cuando <strong>ETr = ETo</strong>, es decir, se satisface la demanda, aunque P pueda ser menor que ETo. En el criterio de <strong>períodos de crecimiento (FAO)</strong> mostrado en la lámina se usa <strong>P ≥ ETo</strong>. Son clasificaciones diferentes porque solo la primera contempla la contribución de las reservas del suelo.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Explicar un mes con P &lt; ETo pero ETr = ETo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 15.</small></p>
+</section>
+<section id="diferencia-que-no-debe-confundirse" class="slide level2">
+<h2>Diferencia que no debe confundirse</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pregunta</th>
+<th>Balance con almacén</th>
+<th>Comparación P/ETo</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>¿Hay déficit hídrico del período?</td>
+<td>Si <strong>ETr &lt; ETo</strong></td>
+<td>No calcula ETr</td>
+</tr>
+<tr class="even">
+<td>¿Mes “húmedo”?</td>
+<td><strong>Déficit = 0</strong></td>
+<td><strong>P ≥ ETo</strong></td>
+</tr>
+<tr class="odd">
+<td>¿Considera reservas anteriores?</td>
+<td><strong>Sí</strong></td>
+<td><strong>No</strong></td>
+</tr>
+</tbody>
+</table>
+<p>El mismo mes puede ser “intermedio” por P/ETo y “sin déficit” por balance si todavía existe reserva suficiente.</p>
+</section>
+<section id="lámina-original-16-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 16 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_16.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 16 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="ejemplo-estación-los-aguacates" class="slide level2 explanation-title">
+<h2>Ejemplo: estación Los Aguacates</h2>
+<p>La presentación incluye un caso para la estación <strong>Los Aguacates</strong>, con latitud <strong>10°00′51″</strong>, longitud <strong>68°02′18″</strong>, altitud <strong>467 m</strong>, profundidad de suelo considerada <strong>90 cm</strong> y capacidad del almacén de <strong>100 mm</strong>. Las dos figuras originales se preservan en la lámina anterior. Para analizar el ejemplo, identificar qué curvas o columnas corresponden a lluvia, demanda, almacén y déficit.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Reconocer el efecto de la capacidad de 100 mm en el caso ilustrado.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 16.</small></p>
+</section>
+<section id="lámina-original-17-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 17 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_17.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 17 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="cómo-leer-un-gráfico-de-balance" class="slide level2 explanation-title">
+<h2>Cómo leer un gráfico de balance</h2>
+<p>El gráfico de balance permite observar simultáneamente el momento de las lluvias, la demanda, la recarga del almacén y los déficits. La etiqueta <strong>Déficit</strong> de la figura identifica los períodos donde <strong>ETr &lt; ETo</strong>; no basta con que la precipitación puntual sea baja. Un mismo gráfico puede comunicar la estacionalidad y la intensidad del déficit.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Localizar visualmente dónde comienza el agotamiento del agua del suelo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 17.</small></p>
+</section>
+<section id="lámina-original-18-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 18 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_18.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 18 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="caso-san-carlos-de-río-negro" class="slide level2 explanation-title">
+<h2>Caso San Carlos de Río Negro</h2>
+<p>La tabla presenta un ambiente muy húmedo: precipitación útil anual <strong>3521 mm</strong>, ETo anual <strong>520 mm</strong> y <strong>déficit 0</strong> en el resumen. El almacén permanece lleno en muchos meses y se generan excedentes continuos. Atención: los totales de almacén son <strong>sumas de estados mensuales</strong>, no una entrada anual de agua; no se deben interpretar como volumen de agua recibido.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> ¿Por qué la lluvia anual muy superior a ETo produce excedentes?</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 18.</small></p>
+</section>
+<section id="lámina-original-19-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 19 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_19.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 19 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="caso-la-grita" class="slide level2 explanation-title">
+<h2>Caso La Grita</h2>
+<p>La tabla original registra <strong>P útil anual 981 mm</strong> y <strong>ETo anual 438 mm</strong>; muestra reservas que disminuyen de enero a marzo y se recuperan desde abril. El ejemplo distingue un patrón con estacionalidad de la lluvia pero <strong>sin déficit según la tabla</strong>. La disponibilidad almacenada explica por qué una lluvia mensual inferior a la demanda no siempre se traduce en reducción de ETr.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Reconocer los meses donde el suelo pierde parte de su reserva.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 19.</small></p>
+</section>
+<section id="lámina-original-20-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 20 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_20.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 20 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="caso-san-fernando-de-apure" class="slide level2 explanation-title">
+<h2>Caso San Fernando de Apure</h2>
+<p>La tabla combina una <strong>estación seca intensa</strong> al principio de año y una fase lluviosa con llenado del suelo y excedentes. Los valores mostrados incluyen <strong>P anual 1447 mm</strong>, <strong>ETo 1604 mm</strong> y <strong>déficit anual 912 mm</strong>. Observar que el régimen hídrico no depende solo de las sumas anuales: la <strong>distribución mensual</strong> de P determina cuándo se agota o recarga el almacén.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Comparar los meses de déficit severo con los de excedente.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 20.</small></p>
+</section>
+<section id="lámina-original-21-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 21 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_21.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 21 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="caso-maracay" class="slide level2 explanation-title">
+<h2>Caso Maracay</h2>
+<p>La tabla del material contiene <strong>P útil anual 920 mm</strong>, <strong>ETo 1125 mm</strong>, <strong>déficit 444 mm</strong> y <strong>exceso 262 mm</strong>. La reserva se recupera desde mayo, alcanza <strong>100 mm</strong> durante julio–octubre y se reduce al finalizar las lluvias. Enero–abril concentran condiciones de disponibilidad escasa. Conservar los valores originales permite contrastar este patrón con los de las prácticas previas.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> ¿En qué meses el balance identifica recarga y agotamiento?</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 21.</small></p>
+</section>
+<section id="lámina-original-22-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 22 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_22.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 22 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="caso-coro" class="slide level2 explanation-title">
+<h2>Caso Coro</h2>
+<p>Coro presenta el patrón más seco de los ejemplos: <strong>P anual 427 mm</strong>, <strong>ETo 2225 mm</strong>, <strong>déficit 1798 mm</strong> y <strong>sin excedentes</strong> en la tabla. El almacén está en cero en todos los meses, por lo que la demanda no satisfecha es alta. Este caso contrasta con Río Negro y muestra la importancia tanto del clima como de la distribución temporal de entradas y salidas.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Comparar por qué dos localidades pueden tener déficits muy diferentes.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 22.</small></p>
+</section>
+<section id="refinamientos-del-balance" class="slide level2 section-title">
+<h2>Refinamientos del balance</h2>
+<p><strong>Bloque 5 de 8</strong></p>
+</section>
+<section id="lámina-original-23-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 23 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_23.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 23 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="cómo-refinar-un-balance" class="slide level2 explanation-title">
+<h2>¿Cómo refinar un balance?</h2>
+<p>La presentación agrupa las mejoras en tres frentes. <strong>Aportes:</strong> lluvia efectiva, escurrimiento y ascenso capilar. <strong>Demanda:</strong> ET propia del cultivo, evaporación del suelo, dependencia de la humedad y diferencias entre días secos y lluviosos. <strong>Almacén:</strong> capacidad dependiente de textura/raíces, capas múltiples y estados por encima o por debajo de referencias de retención. Cada refinamiento modifica supuestos del modelo básico.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Elegir el refinamiento que más importaría en una parcela de raíces superficiales.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 23.</small></p>
+</section>
+<section id="lámina-original-24-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 24 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_24.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 24 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="precipitación-efectiva-pérdidas-y-umbrales" class="slide level2 explanation-title">
+<h2>Precipitación efectiva: pérdidas y umbrales</h2>
+<p>El ejemplo del material utiliza <strong>125 mm</strong> de precipitación y un coeficiente de pérdidas del <strong>15 %</strong> para suelo Fa y pendiente de 2 %. La pérdida aproximada es <strong>18,8 mm</strong> y la precipitación efectiva <strong>106,2 mm</strong>. También menciona un <strong>criterio aplicado en India</strong> con umbrales diarios y acumulados decadiarios: debe entenderse como ejemplo contextual, no una regla universal.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Calcular P efectiva cuando las pérdidas porcentuales son conocidas.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 24.</small></p>
+</section>
+<section id="lámina-original-25-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 25 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_25.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 25 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="la-demanda-depende-del-método-de-estimación" class="slide level2 explanation-title">
+<h2>La demanda depende del método de estimación</h2>
+<p>La lámina contrasta fórmulas empíricas de <strong>ETo</strong> usando el caso de Manuelote, Zulia. Distintas ecuaciones pueden producir valores distintos incluso para la misma estación porque requieren variables y supuestos diferentes. Antes de comparar resultados, revisar periodos, unidades, disponibilidad de observaciones y método utilizado.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Explicar por qué un sesgo en ETo se transmite al déficit estimado.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 25.</small></p>
+</section>
+<section id="lámina-original-26-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 26 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_26.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 26 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="eto-etc-y-suelo-desnudo" class="slide level2 explanation-title">
+<h2>ETo, ETc y suelo desnudo</h2>
+<p>El material distingue la referencia (<strong>ETo</strong>), la demanda específica de cultivo (<strong>ETc = ETo × Kc</strong>) y la del suelo desnudo (<strong>ETmi = ETo × coeficiente empírico de 0,40</strong>). Este 0,40 es el valor ilustrativo consignado en la diapositiva; no equivale a una constante física universal. El coeficiente Kc varía con el cultivo y su fase fenológica.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Describir qué cambia si el Kc del cultivo sube durante el ciclo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 26.</small></p>
+</section>
+<section id="lámina-original-27-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 27 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_27.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 27 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="representaciones-más-realistas-de-evapotranspiración" class="slide level2 explanation-title">
+<h2>Representaciones más realistas de evapotranspiración</h2>
+<p>La figura original amplía la discusión del refinamiento por demanda. Su lectura debe conectarse con la diferencia entre <strong>demanda potencial del cultivo</strong> y <strong>consumo real condicionado por el agua disponible</strong>. Para no perder información gráfica, se conserva la lámina íntegra, incluida la figura insertada en el PowerPoint.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Localizar en la figura qué proceso o variable modifica la demanda.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 27.</small></p>
+</section>
+<section id="lámina-original-28-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 28 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_28.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 28 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="reducción-de-etr-durante-el-agotamiento" class="slide level2 explanation-title">
+<h2>Reducción de ETr durante el agotamiento</h2>
+<p>La gráfica ilustra la caída de la razón <strong>ETr/ETc</strong> cuando disminuye la fracción de agua aprovechable en el suelo. El umbral de agotamiento <strong>f</strong> marca la transición a estrés: antes de ese límite el consumo real puede acompañar la demanda; después, la disponibilidad limita la transpiración. La posición exacta del umbral depende de cultivo y condiciones ambientales.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Interpretar por qué la curva no debe mantenerse en 1 bajo agotamiento severo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 28.</small></p>
+</section>
+<section id="lámina-original-29-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 29 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_29.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 29 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="dos-cultivos-distinta-tolerancia-al-agotamiento" class="slide level2 explanation-title">
+<h2>Dos cultivos, distinta tolerancia al agotamiento</h2>
+<p>Para un almacén de <strong>80 mm</strong> y ETo diaria <strong>4–6 mm</strong>, el ejemplo usa <strong>f = 0,6</strong> en cereales tropicales; puede agotarse el 60 % y quedan <strong>32 mm</strong> antes de reducir ETr. Para hortalizas usa <strong>f = 0,3</strong>, quedando <strong>56 mm</strong>. La diferencia muestra que las plantas no responden igual al mismo contenido de agua del suelo.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Justificar cuál de los dos grupos exige reposición de agua más temprana.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 29.</small></p>
+</section>
+<section id="interpretación-del-umbral-f" class="slide level2">
+<h2>Interpretación del umbral f</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 26%">
+<col style="width: 26%">
+<col style="width: 26%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Grupo de cultivos</th>
+<th style="text-align: right;">Fracción de agotamiento f</th>
+<th style="text-align: right;">Almacén inicial</th>
+<th style="text-align: right;">Umbral de agua restante</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Cereales tropicales</td>
+<td style="text-align: right;">0,60</td>
+<td style="text-align: right;">80 mm</td>
+<td style="text-align: right;">32 mm</td>
+</tr>
+<tr class="even">
+<td>Hortalizas</td>
+<td style="text-align: right;">0,30</td>
+<td style="text-align: right;">80 mm</td>
+<td style="text-align: right;">56 mm</td>
+</tr>
+</tbody>
+</table>
+<p>El segundo grupo comienza a experimentar restricciones con <strong>más agua remanente</strong>: necesita una reposición más temprana. Los valores son los <strong>supuestos del ejemplo original</strong>.</p>
+</section>
+<section id="lámina-original-30-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 30 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_30.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 30 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="escorrentía-y-erosión" class="slide level2 explanation-title">
+<h2>Escorrentía y erosión</h2>
+<p>La diapositiva destaca <strong>erosión</strong> como consecuencia relevante del manejo del agua. Parte de la precipitación puede salir por escorrentía superficial; al hacerlo, puede arrastrar suelo y reducir el aporte realmente infiltrado. En un balance más completo, el agua escurrida no debería contarse como agua disponible en la zona radicular.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Conectar intensidad de lluvia, escorrentía, pérdidas de suelo y lluvia efectiva.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 30.</small></p>
+</section>
+<section id="variabilidad-interanual-y-frecuencias" class="slide level2 section-title">
+<h2>Variabilidad interanual y frecuencias</h2>
+<p><strong>Bloque 6 de 8</strong></p>
+</section>
+<section id="lámina-original-31-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 31 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_31.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 31 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="componentes-comparados-entre-años" class="slide level2 explanation-title">
+<h2>Componentes comparados entre años</h2>
+<p>El esquema enumera por año <strong>ETr, déficit, escorrentía, almacén del suelo y ETr/ETm (o ETr/ETc)</strong>. La idea central es comparar las mismas variables para muchos años con idénticos procedimientos, no solo describir un año promedio. Las diferencias interanuales permiten valorar la frecuencia y severidad de situaciones desfavorables.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Determinar qué variable usarías para cuantificar estrés hídrico entre años.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 31.</small></p>
+</section>
+<section id="lámina-original-32-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 32 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_32.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 32 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="variabilidad-interanual-y-riesgo" class="slide level2 explanation-title">
+<h2>Variabilidad interanual y riesgo</h2>
+<p>Una secuencia de balances anuales puede resumirse con media, dispersión, percentiles y probabilidad de exceder umbrales de déficit o exceso. Para el análisis agrícola conviene separar la <strong>magnitud del evento</strong> de su <strong>frecuencia histórica</strong>. Una media anual puede ocultar años críticos para el rendimiento.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> ¿Por qué conviene ordenar resultados anuales antes de estimar probabilidades?</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 32.</small></p>
+</section>
+<section id="lámina-original-33-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 33 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_33.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 33 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="de-los-datos-originales-a-la-distribución" class="slide level2 explanation-title">
+<h2>De los datos originales a la distribución</h2>
+<p>El Cuadro 3.5.11 reúne resultados de balances originales. Cada fila representa una unidad temporal y cada columna una variable del balance. Primero deben verificarse el sentido de cada variable y las unidades; después pueden ordenarse los resultados de una variable específica para construir su distribución de frecuencia.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Seleccionar una columna de interés y explicar qué sería un resultado alto o bajo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 33.</small></p>
+</section>
+<section id="lámina-original-34-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 34 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_34.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 34 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="ordenar-observaciones-y-asignar-frecuencia" class="slide level2 explanation-title">
+<h2>Ordenar observaciones y asignar frecuencia</h2>
+<p>El Cuadro 3.5.12 presenta datos ordenados, paso necesario para estimar probabilidades empíricas y comparar años secos/húmedos. Cuando se usa una posición de orden <code>m</code>, el porcentaje depende del <strong>denominador o fórmula de posición</strong> escogidos; esa convención debe declararse explícitamente. No debe confundirse el rango de un dato con su año de ocurrencia.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Identificar de qué lado del ordenamiento quedan los déficits más altos.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 34.</small></p>
+</section>
+<section id="lámina-original-35-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 35 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_35.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 35 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="interpretar-una-tabla-de-frecuencia" class="slide level2 explanation-title">
+<h2>Interpretar una tabla de frecuencia</h2>
+<p>La tabla histórica del material permite convertir un valor del balance en una frecuencia acumulada. Si se ordena de menor a mayor, la frecuencia acumulada responde aproximadamente a qué proporción de observaciones son <strong>menores o iguales</strong> que un valor. Para la probabilidad de <strong>exceder</strong> un déficit se debe tomar el complemento, cuidando la convención adoptada.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Distinguir P(Déficit ≤ d) de P(Déficit &gt; d).</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 35.</small></p>
+</section>
+<section id="lámina-original-36-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 36 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_36.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 36 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="probabilidades-para-variables-del-balance" class="slide level2 explanation-title">
+<h2>Probabilidades para variables del balance</h2>
+<p>La tabla continúa el ejercicio de frecuencia de los resultados. La lección es que el balance no produce únicamente un valor de déficit, sino una <strong>distribución de resultados entre años</strong>. Esta puede utilizarse para seleccionar años de referencia y cuantificar incertidumbre en disponibilidad de agua.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Indicar si la pregunta agroclimática exige probabilidad acumulada o de excedencia.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 36.</small></p>
+</section>
+<section id="lámina-original-37-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 37 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_37.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 37 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="comparar-meses-y-amplitudes-de-déficit" class="slide level2 explanation-title">
+<h2>Comparar meses y amplitudes de déficit</h2>
+<p>La secuencia de cuadros permite observar cómo cambia la distribución de déficit entre meses. Una probabilidad alta de déficit pequeño no equivale a una probabilidad alta de déficit severo. Por eso, las tablas deben interpretarse a partir del valor del umbral y del sentido del ordenamiento.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Comparar dos meses por la probabilidad de superar un mismo déficit.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 37.</small></p>
+</section>
+<section id="lámina-original-38-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 38 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_38.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 38 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="de-frecuencias-a-riesgo-agroclimático" class="slide level2 explanation-title">
+<h2>De frecuencias a riesgo agroclimático</h2>
+<p>Al completar el ordenamiento, las frecuencias resumen la ocurrencia de diferentes estados hídricos. Los valores de frecuencia que aparecen en el material son ejemplos de la tabla original: deben distinguirse de los resultados que se obtendrían al recalcular con otra serie temporal.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Relacionar la posición 15/20 con el porcentaje acumulado bajo la convención del material.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 38.</small></p>
+</section>
+<section id="lámina-original-39-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 39 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_39.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 39 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="balance-frente-al-criterio-de-períodos-de-crecimiento" class="slide level2 explanation-title">
+<h2>Balance frente al criterio de períodos de crecimiento</h2>
+<p>La comparación presentada para <strong>julio</strong> muestra que el balance puede indicar ausencia de déficit en buena parte de los años, mientras que la clasificación P/ETo distingue condiciones secas, intermedias y húmedas. En la tabla de períodos de crecimiento se muestran <strong>5 % seco, 20 % intermedio y 75 % húmedo</strong>, con subcategorías de humedad. Son métodos con diferentes estados y supuestos; ninguno debe compararse sin explicar qué mide.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Contestar la pregunta original: «¿Cuál se aproxima más a la realidad?» y bajo qué supuestos.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 39.</small></p>
+</section>
+<section id="satisfacción-hídrica-y-rendimiento" class="slide level2 section-title">
+<h2>Satisfacción hídrica y rendimiento</h2>
+<p><strong>Bloque 7 de 8</strong></p>
+</section>
+<section id="lámina-original-40-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 40 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_40.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 40 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="índice-etreto-de-satisfacción-hídrica" class="slide level2 explanation-title">
+<h2>Índice ETr/ETo de satisfacción hídrica</h2>
+<p>La relación <strong>ETr/ETo</strong> expresa qué fracción de la demanda se cubre realmente. Valores <strong>menores que 0,5</strong> indican que se satisface menos de la mitad; entre <strong>0,5 y menos de 1</strong>, déficit moderado; <strong>igual a 1</strong>, demanda cubierta y ausencia de déficit de ETr. En el material se usan categorías cualitativas; deben mantenerse explícitos sus umbrales al interpretar resultados.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Traducir una razón ETr/ETo = 0,7 a porcentaje de demanda satisfecha.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 40.</small></p>
+</section>
+<section id="lámina-original-41-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 41 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_41.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 41 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="satisfacción-hídrica-y-rendimiento-1" class="slide level2 explanation-title">
+<h2>Satisfacción hídrica y rendimiento</h2>
+<p>La figura relaciona el grado de satisfacción hídrica con el rendimiento. La falta de agua puede reducir la actividad fisiológica y la producción; sin embargo, la magnitud depende del cultivo, fase del desarrollo y duración del estrés. Por tanto, un índice de satisfacción no se convierte automáticamente en rendimiento observado sin un modelo o calibración.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Explicar por qué dos cultivos pueden perder rendimientos distintos con igual ETr/ETo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 41.</small></p>
+</section>
+<section id="aplicación-a-pronóstico-agrícola" class="slide level2 section-title">
+<h2>Aplicación a pronóstico agrícola</h2>
+<p><strong>Bloque 8 de 8</strong></p>
+</section>
+<section id="lámina-original-42-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 42 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_42.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 42 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="modelo-fao-de-seguimiento-de-cosechas" class="slide level2 explanation-title">
+<h2>Modelo FAO de seguimiento de cosechas</h2>
+<p>El material cita <strong>«Pronóstico de cosechas basado en datos agrometeorológicos» (FAO, 1986)</strong>. Su objetivo es monitorear condiciones de humedad a lo largo del ciclo; usa balances de <strong>10 días</strong> y considera reducciones por déficit o exceso. La demanda específica se calcula como <strong>ETc = ETo × Kc</strong>. Se propone para seguimiento y pronóstico de cosechas y para zonificación de cultivos.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Argumentar la utilidad de una escala decadiaria para monitorear estrés.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 42.</small></p>
+</section>
+<section id="lámina-original-43-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 43 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_43.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 43 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="cálculo-del-índice-i-déficit-y-exceso" class="slide level2 explanation-title">
+<h2>Cálculo del índice I: déficit y exceso</h2>
+<p>El ejemplo presenta <strong>ΣETc del ciclo = 284 mm</strong>, un déficit de una década de <strong>36 mm</strong> y una reducción de aproximadamente <strong>13 puntos</strong>: <code>36/284 × 100 ≈ 13</code>; el índice pasa de <strong>100 a 87</strong>. Un exceso mayor de <strong>100 mm en una década</strong> ocasiona una penalización adicional de <strong>3 unidades</strong>, quedando <strong>I = 84</strong>. Es la regla del modelo <strong>ilustrativo de la lámina</strong>, no una relación universal de productividad.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Verificar los pasos 100 → 87 → 84 sin confundir porcentaje con mm.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 43.</small></p>
+</section>
+<section id="paso-a-paso-índice-de-cosecha-del-ejemplo" class="slide level2">
+<h2>Paso a paso · índice de cosecha del ejemplo</h2>
+<ol type="1">
+<li>Demanda de todo el ciclo: <strong>284 mm</strong>.</li>
+<li>Déficit decadiario: <strong>36 mm</strong>.</li>
+<li>Reducción relativa: <code>36 / 284 × 100 = 12,7 %</code>, redondeada en el material a <strong>13</strong>.</li>
+<li>Índice tras déficit: <code>100 − 13 = 87</code>.</li>
+<li>Penalización de <strong>3 puntos</strong> por exceso superior a 100 mm en una década (regla del modelo mostrado).</li>
+<li>Índice final: <strong>I = 84</strong>.</li>
+</ol>
+<p>Este cálculo pertenece al modelo didáctico citado, no constituye una calibración de rendimiento para cualquier cultivo.</p>
+</section>
+<section id="lámina-original-44-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 44 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_44.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 44 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="balance-decadiario-lectura-gráfica" class="slide level2 explanation-title">
+<h2>Balance decadiario: lectura gráfica</h2>
+<p>La figura del <strong>balance hídrico decadiario</strong> permite seguir entradas, demanda, cambios de almacén y episodios deficitarios o excedentarios dentro del ciclo agrícola. Cada década reúne aproximadamente diez días. La resolución temporal mayor puede identificar eventos cortos que se diluirían en un balance mensual.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Localizar visualmente la década crítica en la figura original.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 44.</small></p>
+</section>
+<section id="lámina-original-45-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 45 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_45.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 45 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="representación-del-ciclo-de-cultivo" class="slide level2 explanation-title">
+<h2>Representación del ciclo de cultivo</h2>
+<p>La segunda figura enlaza el balance hídrico con las fases del cultivo y su respuesta. La interpretación debe seguir el eje temporal, los cambios de demanda y los períodos en que la disponibilidad de agua limita el consumo. Se conserva el gráfico original, incluidos sus rótulos y escalas, para no perder información.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Explicar el significado agronómico de un déficit que coincida con la fase sensible.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 45.</small></p>
+</section>
+<section id="lámina-original-46-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 46 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_46.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 46 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="anexo-1-resultados-entre-campañas" class="slide level2 explanation-title">
+<h2>Anexo 1: resultados entre campañas</h2>
+<p>La tabla de <strong>Samán Mocho</strong> sintetiza, para distintos años, ET máxima y real, almacenamiento, excesos, déficit total, índice de rendimiento y pérdidas atribuidas a déficit/exceso. Los renglones vacíos y estadísticas al pie forman parte del formato original. Es un ejemplo de cómo pasar del balance decadiario al <strong>resumen interanual de riesgo y rendimiento</strong>.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Identificar qué columnas pertenecen al balance y cuáles a la respuesta del cultivo.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 46.</small></p>
+</section>
+<section id="lámina-original-47-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 47 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_47.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 47 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="consumo-de-agua-y-reducción-de-cosecha" class="slide level2 explanation-title">
+<h2>Consumo de agua y reducción de cosecha</h2>
+<p>La gráfica de la fuente vincula <strong>reducción del consumo de agua</strong> con <strong>reducción del rendimiento</strong>. La relación no debe asumirse universalmente lineal: pueden intervenir la sensibilidad fenológica, estrés acumulado y excesos. La figura debe interpretarse dentro de las hipótesis del modelo de la clase.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Diferenciar pérdida relativa de agua consumida de pérdida relativa de cosecha.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 47.</small></p>
+</section>
+<section id="lámina-original-48-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 48 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_48.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 48 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="del-índice-al-rendimiento-previsto" class="slide level2 explanation-title">
+<h2>Del índice al rendimiento previsto</h2>
+<p>El material expresa <code>Rendimiento real = Rendimiento potencial × I</code>. Para que la ecuación sea dimensionalmente coherente, <strong>I debe utilizarse como fracción</strong> (por ejemplo, 0,84 cuando el índice de la lámina anterior es 84/100). Si se mantiene la escala de 0 a 100, debe escribirse <code>Rreal = Rpotencial × I/100</code>. Así, con Rpotencial de 4.000 kg/ha e I = 84, el valor ilustrativo es <strong>3.360 kg/ha</strong>.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> Evitar multiplicar directamente 4.000 por 84 cuando I está expresado en %.</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 48.</small></p>
+</section>
+<section id="unidad-del-índice-i-ejemplo" class="slide level2">
+<h2>Unidad del índice I · ejemplo</h2>
+<p><strong>Atención:</strong> si el índice I se reporta en puntos porcentuales, se divide entre 100 para calcular un rendimiento.</p>
+<p><span class="math display">\[R_{real}=R_{potencial}\times\frac{I}{100}\]</span></p>
+<p><strong>Ejemplo:</strong> para <strong>4.000 kg/ha</strong> e <strong>I = 84</strong>, <code>4.000 × 0,84 = 3.360 kg/ha</code>.</p>
+<p>Esto aclara la notación resumida de la diapositiva original sin alterar su gráfico.</p>
+</section>
+<section id="lámina-original-49-fuente-íntegra" class="slide level2 source-title">
+<h2>Lámina original 49 <span class="source-label">Fuente íntegra</span></h2>
+
+<img data-src="figuras_originales/lamina_49.jpg" class="original-slide r-stretch"><p><small class="orig-foot">Diapositiva 49 de 49 · Use → para ver la explicación</small></p>
+</section>
+<section id="anexo-2-ordenar-índices-y-rendimientos" class="slide level2 explanation-title">
+<h2>Anexo 2: ordenar índices y rendimientos</h2>
+<p>La última tabla reúne <strong>índices de rendimiento</strong>, pérdidas por déficit/exceso, rendimientos y estadísticos: media, desviación estándar, CV y posiciones P25/P50/P75. El material incluye una fórmula de posición <code>F(%) = n/(N+1) × 100</code> para el ordenamiento. Los encabezados y los espacios vacíos se conservan, porque muestran la estructura de salida destinada a análisis probabilístico de cosechas.</p>
+<div class="pregunta">
+<p><strong>Para pensar:</strong> ¿Qué diferencia hay entre la probabilidad de bajo rendimiento y la de exceder un nivel de rendimiento?</p>
+</div>
+<p><small class="source-link">Corresponde a la lámina original 49.</small></p>
+</section>
+<section id="síntesis-final-cuatro-mensajes" class="slide level2">
+<h2>Síntesis final · cuatro mensajes</h2>
+<ol type="1">
+<li>El <strong>balance hídrico</strong> conserva agua entre períodos mediante la reserva del suelo.</li>
+<li>La comparación <strong>P/ETo</strong> y el balance con <strong>ETr</strong> responden preguntas distintas.</li>
+<li>La calidad del resultado depende de representar bien <strong>aportes, demanda y almacenamiento</strong>.</li>
+<li>Las series de balances permiten calcular <strong>frecuencias, riesgo hídrico e índices de rendimiento</strong>.</li>
+</ol>
+<p><strong>Material de consulta:</strong> <a href="transcripcion_original.html">transcripción de las 49 láminas</a> · Carpeta <code>tablas_originales</code> con todas las tablas editables.</p>
+
+
+</section>
+    </div>
+  <div class="quarto-auto-generated-content" style="display: none;">
+<div class="footer footer-default">
+
+</div>
+</div></div>
+
+  <script>window.backupDefine = window.define; window.define = undefined;</script>
+  <script src="site_libs/revealjs/dist/reveal.js"></script>
+  <!-- reveal.js plugins -->
+  <script src="site_libs/revealjs/plugin/quarto-line-highlight/line-highlight.js"></script>
+  <script src="site_libs/revealjs/plugin/pdf-export/pdfexport.js"></script>
+  <script src="site_libs/revealjs/plugin/reveal-menu/menu.js"></script>
+  <script src="site_libs/revealjs/plugin/reveal-menu/quarto-menu.js"></script>
+  <script src="site_libs/revealjs/plugin/quarto-support/support.js"></script>
+  
+
+  <script src="site_libs/revealjs/plugin/notes/notes.js"></script>
+  <script src="site_libs/revealjs/plugin/search/search.js"></script>
+  <script src="site_libs/revealjs/plugin/zoom/zoom.js"></script>
+  <script src="site_libs/revealjs/plugin/math/math.js"></script>
+  <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
+
+  <script>
+
+      // Full list of configuration options available at:
+      // https://revealjs.com/config/
+      Reveal.initialize({
+'controlsAuto': false,
+'previewLinksAuto': false,
+'pdfSeparateFragments': false,
+'autoAnimateEasing': "ease",
+'autoAnimateDuration': 1,
+'autoAnimateUnmatched': true,
+'jumpToSlide': true,
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'smaller': false,
+ 
+        // Display controls in the bottom right corner
+        controls: true,
+
+        // Help the user learn the controls by providing hints, for example by
+        // bouncing the down arrow when they first encounter a vertical slide
+        controlsTutorial: false,
+
+        // Determines where controls appear, "edges" or "bottom-right"
+        controlsLayout: 'edges',
+
+        // Visibility rule for backwards navigation arrows; "faded", "hidden"
+        // or "visible"
+        controlsBackArrows: 'faded',
+
+        // Display a presentation progress bar
+        progress: true,
+
+        // Display the page number of the current slide
+        slideNumber: 'c/t',
+
+        // 'all', 'print', or 'speaker'
+        showSlideNumber: 'all',
+
+        // Add the current slide number to the URL hash so that reloading the
+        // page/copying the URL will return you to the same slide
+        hash: true,
+
+        // Start with 1 for the hash rather than 0
+        hashOneBasedIndex: false,
+
+        // Flags if we should monitor the hash and change slides accordingly
+        respondToHashChanges: true,
+
+        // Push each slide change to the browser history
+        history: true,
+
+        // Enable keyboard shortcuts for navigation
+        keyboard: true,
+
+        // Enable the slide overview mode
+        overview: true,
+
+        // Disables the default reveal.js slide layout (scaling and centering)
+        // so that you can use custom CSS layout
+        disableLayout: false,
+
+        // Vertical centering of slides
+        center: false,
+
+        // Enables touch navigation on devices with touch input
+        touch: true,
+
+        // Loop the presentation
+        loop: false,
+
+        // Change the presentation direction to be RTL
+        rtl: false,
+
+        // see https://revealjs.com/vertical-slides/#navigation-mode
+        navigationMode: 'linear',
+
+        // Randomizes the order of slides each time the presentation loads
+        shuffle: false,
+
+        // Turns fragments on and off globally
+        fragments: true,
+
+        // Flags whether to include the current fragment in the URL,
+        // so that reloading brings you to the same fragment position
+        fragmentInURL: false,
+
+        // Flags if the presentation is running in an embedded mode,
+        // i.e. contained within a limited portion of the screen
+        embedded: false,
+
+        // Flags if we should show a help overlay when the questionmark
+        // key is pressed
+        help: true,
+
+        // Flags if it should be possible to pause the presentation (blackout)
+        pause: true,
+
+        // Flags if speaker notes should be visible to all viewers
+        showNotes: false,
+
+        // Global override for autoplaying embedded media (null/true/false)
+        autoPlayMedia: null,
+
+        // Global override for preloading lazy-loaded iframes (null/true/false)
+        preloadIframes: null,
+
+        // Number of milliseconds between automatically proceeding to the
+        // next slide, disabled when set to 0, this value can be overwritten
+        // by using a data-autoslide attribute on your slides
+        autoSlide: 0,
+
+        // Stop auto-sliding after user input
+        autoSlideStoppable: true,
+
+        // Use this method for navigation when auto-sliding
+        autoSlideMethod: null,
+
+        // Specify the average time in seconds that you think you will spend
+        // presenting each slide. This is used to show a pacing timer in the
+        // speaker view
+        defaultTiming: null,
+
+        // Enable slide navigation via mouse wheel
+        mouseWheel: false,
+
+        // The display mode that will be used to show slides
+        display: 'block',
+
+        // Hide cursor if inactive
+        hideInactiveCursor: true,
+
+        // Time before the cursor is hidden (in ms)
+        hideCursorTime: 5000,
+
+        // Opens links in an iframe preview overlay
+        previewLinks: false,
+
+        // Transition style (none/fade/slide/convex/concave/zoom)
+        transition: 'fade',
+
+        // Transition speed (default/fast/slow)
+        transitionSpeed: 'default',
+
+        // Transition style for full page slide backgrounds
+        // (none/fade/slide/convex/concave/zoom)
+        backgroundTransition: 'none',
+
+        // Number of slides away from the current that are visible
+        viewDistance: 3,
+
+        // Number of slides away from the current that are visible on mobile
+        // devices. It is advisable to set this to a lower number than
+        // viewDistance in order to save resources.
+        mobileViewDistance: 2,
+
+        // The "normal" size of the presentation, aspect ratio will be preserved
+        // when the presentation is scaled to fit different resolutions. Can be
+        // specified using percentage units.
+        width: 1280,
+
+        height: 720,
+
+        // Factor of the display size that should remain empty around the content
+        margin: 3.5e-2,
+
+        math: {
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
+          config: 'TeX-AMS_HTML-full',
+          tex2jax: {
+            inlineMath: [['\\(','\\)']],
+            displayMath: [['\\[','\\]']],
+            balanceBraces: true,
+            processEscapes: false,
+            processRefs: true,
+            processEnvironments: true,
+            preview: 'TeX',
+            skipTags: ['script','noscript','style','textarea','pre','code'],
+            ignoreClass: 'tex2jax_ignore',
+            processClass: 'tex2jax_process'
+          },
+        },
+
+        // reveal.js plugins
+        plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
+
+          RevealMath,
+          RevealNotes,
+          RevealSearch,
+          RevealZoom
+        ]
+      });
+    </script>
+    <script id="quarto-html-after-body" type="application/javascript">
+      window.document.addEventListener("DOMContentLoaded", function (event) {
+        const tabsets =  window.document.querySelectorAll(".panel-tabset-tabby")
+        tabsets.forEach(function(tabset) {
+          const tabby = new Tabby('#' + tabset.id);
+        });
+        const isCodeAnnotation = (el) => {
+          for (const clz of el.classList) {
+            if (clz.startsWith('code-annotation-')) {                     
+              return true;
+            }
+          }
+          return false;
+        }
+        const onCopySuccess = function(e) {
+          // button target
+          const button = e.trigger;
+          // don't keep focus
+          button.blur();
+          // flash "checked"
+          button.classList.add('code-copy-button-checked');
+          var currentTitle = button.getAttribute("title");
+          button.setAttribute("title", "Copiado");
+          let tooltip;
+          if (window.bootstrap) {
+            button.setAttribute("data-bs-toggle", "tooltip");
+            button.setAttribute("data-bs-placement", "left");
+            button.setAttribute("data-bs-title", "Copiado");
+            tooltip = new bootstrap.Tooltip(button, 
+              { trigger: "manual", 
+                customClass: "code-copy-button-tooltip",
+                offset: [0, -8]});
+            tooltip.show();    
+          }
+          setTimeout(function() {
+            if (tooltip) {
+              tooltip.hide();
+              button.removeAttribute("data-bs-title");
+              button.removeAttribute("data-bs-toggle");
+              button.removeAttribute("data-bs-placement");
+            }
+            button.setAttribute("title", currentTitle);
+            button.classList.remove('code-copy-button-checked');
+          }, 1000);
+          // clear code selection
+          e.clearSelection();
+        }
+        const getTextToCopy = function(trigger) {
+          const outerScaffold = trigger.parentElement.cloneNode(true);
+          const codeEl = outerScaffold.querySelector('code');
+          for (const childEl of codeEl.children) {
+            if (isCodeAnnotation(childEl)) {
+              childEl.remove();
+            }
+          }
+          return codeEl.innerText;
+        }
+        const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+          text: getTextToCopy
+        });
+        clipboard.on('success', onCopySuccess);
+        if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+          const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+            text: getTextToCopy,
+            container: window.document.getElementById('quarto-embedded-source-code-modal')
+          });
+          clipboardModal.on('success', onCopySuccess);
+        }
+          var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+          var mailtoRegex = new RegExp(/^mailto:/);
+            var filterRegex = new RegExp('/' + window.location.host + '/');
+          var isInternal = (href) => {
+              return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+          }
+          // Inspect non-navigation links and adorn them if external
+         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          for (var i=0; i<links.length; i++) {
+            const link = links[i];
+            if (!isInternal(link.href)) {
+              // undo the damage that might have been done by quarto-nav.js in the case of
+              // links that we want to consider external
+              if (link.dataset.originalHref !== undefined) {
+                link.href = link.dataset.originalHref;
+              }
+                // target, if specified
+                link.setAttribute("target", "_blank");
+                if (link.getAttribute("rel") === null) {
+                  link.setAttribute("rel", "noopener");
+                }
+            }
+          }
+        function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+          const config = {
+            allowHTML: true,
+            maxWidth: 500,
+            delay: 100,
+            arrow: false,
+            appendTo: function(el) {
+                return el.closest('section.slide') || el.parentElement;
+            },
+            interactive: true,
+            interactiveBorder: 10,
+            theme: 'light-border',
+            placement: 'bottom-start',
+          };
+          if (contentFn) {
+            config.content = contentFn;
+          }
+          if (onTriggerFn) {
+            config.onTrigger = onTriggerFn;
+          }
+          if (onUntriggerFn) {
+            config.onUntrigger = onUntriggerFn;
+          }
+            config['offset'] = [0,0];
+            config['maxWidth'] = 700;
+          window.tippy(el, config); 
+        }
+        const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+        for (var i=0; i<noterefs.length; i++) {
+          const ref = noterefs[i];
+          tippyHover(ref, function() {
+            // use id or data attribute instead here
+            let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+            try { href = new URL(href).hash; } catch {}
+            const id = href.replace(/^#\/?/, "");
+            const note = window.document.getElementById(id);
+            if (note) {
+              return note.innerHTML;
+            } else {
+              return "";
+            }
+          });
+        }
+        const findCites = (el) => {
+          const parentEl = el.parentElement;
+          if (parentEl) {
+            const cites = parentEl.dataset.cites;
+            if (cites) {
+              return {
+                el,
+                cites: cites.split(' ')
+              };
+            } else {
+              return findCites(el.parentElement)
+            }
+          } else {
+            return undefined;
+          }
+        };
+        var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+        for (var i=0; i<bibliorefs.length; i++) {
+          const ref = bibliorefs[i];
+          const citeInfo = findCites(ref);
+          if (citeInfo) {
+            tippyHover(citeInfo.el, function() {
+              var popup = window.document.createElement('div');
+              citeInfo.cites.forEach(function(cite) {
+                var citeDiv = window.document.createElement('div');
+                citeDiv.classList.add('hanging-indent');
+                citeDiv.classList.add('csl-entry');
+                var biblioDiv = window.document.getElementById('ref-' + cite);
+                if (biblioDiv) {
+                  citeDiv.innerHTML = biblioDiv.innerHTML;
+                }
+                popup.appendChild(citeDiv);
+              });
+              return popup.innerHTML;
+            });
+          }
+        }
+      });
+      </script>
+    
+
+</body></html>
