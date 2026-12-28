@@ -18,17 +18,39 @@ format:
     width: 1280
     height: 720
     margin: 0.04
-    fontsize: 32px
+    fontsize: 25px
     center: false
     hash: true
     overview: true
 execute:
   echo: false
+header-includes: |
+  <style>
+    .reveal { font-size: 25px; }
+    .reveal .slides { text-align: left; }
+    .reveal .slides section { box-sizing: border-box; }
+    .reveal h2 { font-size: 1.35em; line-height: 1.13; margin: 0 0 .45em; }
+    .reveal .slides section p, .reveal .slides section li { line-height: 1.23; }
+    .reveal .slides section .slide-tag { color: #667b86; font-size: .6em; font-weight: normal; }
+    .reveal .texto-clase { font-size: .90em; }
+    .reveal .explicacion { background: #eef6f5; border-left: 4px solid #298d92; padding: .50em .65em; margin: .45em 0; }
+    .reveal .contenido-base { background: #f7fbfc; border-left: 4px solid #92b9c6; padding: .45em .65em; margin: .40em 0; }
+    .reveal .pregunta { background: #fbf6ec; border-left: 4px solid #c69a4f; padding: .35em .6em; margin-top: .4em; }
+    .reveal .original-visual { max-height: 65vh; max-width: 100%; width: auto; object-fit: contain; display: block; margin: .3em auto; }
+    .reveal .columns { gap: 1.0em; }
+    .reveal .tabla-clase { border-collapse: collapse; width: 100%; font-size: .65em; line-height: 1.12; margin: .15em auto; }
+    .reveal .tabla-clase th, .reveal .tabla-clase td { border: 1px solid #cfdde5; padding: .18em .32em; text-align: center; }
+    .reveal .tabla-clase th { background: #e5f1f2; font-weight: bold; }
+    .reveal .tabla-clase tr:nth-child(even) td { background: #f7fafb; }
+    .reveal .tabla-aux { font-size: .64em; color: #647582; }
+    .reveal .formula-destacada { font-size: 1.06em; }
+    .reveal iframe { max-width: 95%; max-height: 70vh; }
+  </style>
 ---
 
-## 
 
-::: {.contenido-base}
+## Introducción al régimen hídrico
+
 **Contenido de la clase:**
 
 - RÉGIMEN HÍDRICO
@@ -41,179 +63,85 @@ execute:
     - Con relación al almacén 
 - Variables a analizar en el balance
 
-:::
-
----
 
 ## Balance hídrico y agua del suelo {.section-title}
 
----
 
 ## Tres niveles de caracterización <span class="slide-tag">Lámina 03</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 **- Métodos para caracterizar el régimen de disponibilidad de agua**
 
 - 1. Precipitación
 - 2. Comparación precipitación y ETo
 - 3. Balance hídrico
-:::
 
-::: {.explicacion}
 Analizar solo la **precipitación** revela cuánto y cuándo llueve. Comparar **P con ETo** añade una referencia de demanda atmosférica. El **balance hídrico** incorpora memoria entre períodos: el agua almacenada puede compensar parcialmente la falta de lluvia. Por ello, dos meses con la misma lluvia pueden tener disponibilidades distintas según el almacenamiento previo.
 
-:::
 
-:::
+## Tres niveles de caracterización · Figura
 
-::: {.column width="38%"}
+![](figuras_originales/lamina_03.jpg){.original-visual}
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_03.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Ecuación de conservación de masa <span class="slide-tag">Lámina 04</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 - COMPORTAMIENTO DE LA DISPONIBILIDAD DE AGUA EN UN LUGAR
 - ENTRADAS
 - SALIDAS
 - ALMACÉN
 - Balance hídrico: Para un intervalo de tiempo dado Entradas = Salidas + Δ Almacén
-:::
 
-::: {.explicacion}
 En un volumen de suelo y durante un intervalo de tiempo, el cambio de almacenamiento es la diferencia entre las **entradas** y las **salidas**. La expresión `Entradas = Salidas + ΔAlmacén` no es una fórmula empírica: representa conservación de masa. Es indispensable especificar el intervalo y el volumen de control; la misma lluvia puede dar resultados diferentes según las fronteras definidas.
 
-:::
 
-:::
+## Ecuación de conservación de masa · Figura
 
-::: {.column width="38%"}
+![](figuras_originales/lamina_04.jpg){.original-visual}
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_04.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Interpretar cada componente <span class="slide-tag">Lámina 05</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 - ALMACÉN
 - Entradas = Salidas + Δ Almacén
 - Δ Almacén = Entradas - Salidas
 - Δ Almacén = P + Ese + AC – ( ET + Ess+ D)
 - UNIDADES ???
-:::
 
-::: {.explicacion}
 La expresión original es **ΔAlmacén = P + Ese + AC − (ET + Ess + D)**. P representa precipitación; Ese y Ess corresponden a flujos superficiales de entrada y salida según el esquema; AC representa aporte capilar; D, drenaje. Conviene expresar cada término como **lámina de agua (mm por período)** sobre una misma superficie. El signo es positivo para entradas y negativo para salidas.
 
-:::
 
-:::
+## Interpretar cada componente · Figura
 
-::: {.column width="38%"}
+![](figuras_originales/lamina_05.jpg){.original-visual}
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_05.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## El esquema físico antes del cálculo <span class="slide-tag">Lámina 06</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 Antes de simplificar, deben distinguirse los movimientos de agua que cruzan los límites de la parcela, la evaporación/transpiración y el cambio del agua retenida en el perfil. No todos esos componentes son fáciles de medir directamente.
 
-:::
+![](figuras_originales/lamina_06.jpg){.original-visual}
 
-:::
-
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_06.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Contenido frente a capacidad de almacenamiento <span class="slide-tag">Lámina 07</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 **CONTENIDO DE AGUA DEL SUELO Y CAPACIDAD DE ALMACENAMIENTO**
 
 - ALMACENAMIENTO O CONTENIDO DE AGUA DEL SUELO: Cantidad de agua que hay en el suelo (mm)
 - CAPACIDAD DE ALMACENAMIENTO: Lámina máxima de agua que puede almacenar el suelo = [(CC-PMP)/100] x Prof. RAÍCES Se considera que las plantas pueden extraer el agua entre un límite superior (capacidad de campo, CC) y un límite inferior (punto de marchitez permanente, PMP). CC y PMP expresados como % en base a volumen
-:::
 
-::: {.explicacion}
+
+## Contenido frente a capacidad de almacenamiento <span class="slide-tag">Lámina 07</span> · Explicación 2
+
 El **contenido actual** de agua varía día a día; la **capacidad de almacenamiento aprovechable** es un límite definido por las propiedades del suelo y la profundidad radicular. La fórmula `[(CC − PMP)/100] × profundidad de raíces`, con CC y PMP en porcentaje volumétrico y la profundidad expresada como lámina equivalente. Ejemplo: diferencia de 15 puntos porcentuales y 800 mm de raíces → **120 mm** de capacidad.
 
-:::
 
-:::
+## Contenido frente a capacidad de almacenamiento · Figura
 
-::: {.column width="38%"}
+![](figuras_originales/lamina_07.jpg){.original-visual}
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_07.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Cinco supuestos del balance simplificado <span class="slide-tag">Lámina 08</span>
 
-
-::: {.contenido-base}
 **BALANCE HIDRICO SIMPLIFICADO**
 
 - Simplificaciones : 
@@ -225,69 +153,32 @@ El **contenido actual** de agua varía día a día; la **capacidad de almacenami
   - El almacén de agua en el suelo de un período (por ej. Un mes), está completamente disponible para el período siguiente, sin importar su monto.
 
 
-:::
-
-
----
-
 ## Balance recursivo de un período a otro <span class="slide-tag">Lámina 09</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 **ALMACÉN**
 
 - Δ Almacén = P + Ese + AC – ( ET + Ess+ D)
 - Almacén = P - ET – Exceso
 - Almacént2- Almacént1 = P - ET – Exceso Almacént2 = P + Almacént1 - ET – Exceso
-:::
 
-::: {.explicacion}
 Con las simplificaciones, el almacén final resulta de **P + almacén inicial − ETr − exceso**, sujeto a límites físicos entre 0 y la capacidad máxima. La lámina original usa ET de forma genérica; en el algoritmo se debe distinguir **demanda ETo** de **evapotranspiración real ETr**, que puede ser menor cuando el agua no alcanza. El exceso aparece cuando el suelo llega a su capacidad máxima.
 
-:::
 
-:::
+## Balance recursivo de un período a otro · Figura
 
-::: {.column width="38%"}
+![](figuras_originales/lamina_09.jpg){.original-visual}
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_09.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Cálculo paso a paso {.section-title}
 
 
----
-
-##
-
-
-::: {style="text-align: center;"}
+## Video: balance hídrico
 
 {{< video https://youtu.be/VlWmgbMJOlM width="850" height="478" >}}
-
-:::
-
----
 
 
 ## Interpretación anual y meses sin déficit
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 **LOCALIDAD A**
 
 - Lluvia útil= 100%
@@ -298,975 +189,799 @@ Con las simplificaciones, el almacén final resulta de **P + almacén inicial �
 - Meses en los que se recarga la reserva del suelo Junio: 55 mm Julio: 45 mm
 - Meses en los que se consume la reserva del suelo Octubre: 100-85=15 mm Noviembre: 85-70=15 mm Diciembre: 70-5=65 mm Enero: 5 mm
 
-:::
 
-::: {.explicacion}
+## Interpretación anual y meses sin déficit · Explicación 2
 
 La solución ilustrada reconoce **siete meses sin déficit (junio–diciembre)**, recarga en junio y julio y consumo de reserva en octubre, noviembre, diciembre y enero. Es crucial distinguir **mes sin déficit** de **mes con P ≥ ETo**: el primero puede sostenerse usando agua previamente almacenada. Las cifras escritas en esta lámina deben leerse como resultado del ejemplo de balance, no como observaciones directas.
 
-:::
 
-:::
+## Interpretación anual y meses sin déficit · Figura
 
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_14.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
+![](figuras_originales/lamina_14.jpg){.original-visual}
 
 
 ## Balance mensual y comparación de localidades {.section-title}
 
----
 
 ## Dos definiciones de humedad <span class="slide-tag">Lámina 15</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 - DEFINICION DE MES HÚMEDO
 - BALANCE HÍDRICO
 - PERÍODOS DE CRECIMIENTO (FAO)
 - DÉFICIT=0 ETR=ETO
 - P≥ETo
-:::
 
-::: {.explicacion}
 En el **balance hídrico**, un mes se considera sin déficit cuando **ETr = ETo**, es decir, se satisface la demanda, aunque P pueda ser menor que ETo. En el criterio de **períodos de crecimiento (FAO)** mostrado en la lámina se usa **P ≥ ETo**. Son clasificaciones diferentes porque solo la primera contempla la contribución de las reservas del suelo.
 
-:::
 
-:::
+## Dos definiciones de humedad · Figura
 
-::: {.column width="38%"}
+![](figuras_originales/lamina_15.jpg){.original-visual}
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_15.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Ejemplo: estación Los Aguacates <span class="slide-tag">Lámina 16</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 - EJEMPLO DE CALCULO DEL B.H. SIMPLIFICADO
 - ESTACIÓN : LOS AGUACATES LAT.: 10º 00´51¨ LONG.: 68º 02´18¨ ALTITUD : 467 msnm CAP. ALMACENAMIENTO DEL SUELO : 100 mm PROFUNDIDAD : 90 cm
-:::
 
-:::
+![](figuras_originales/lamina_16.jpg){.original-visual}
 
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_16.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Cómo leer un gráfico de balance <span class="slide-tag">Lámina 17</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 - Graficación del balance hídrico
 - Déficit
-:::
 
-::: {.explicacion}
 El gráfico de balance permite observar simultáneamente el momento de las lluvias, la demanda, la recarga del almacén y los déficits. La etiqueta **Déficit** de la figura identifica los períodos donde **ETr < ETo**; no basta con que la precipitación puntual sea baja. Un mismo gráfico puede comunicar la estacionalidad y la intensidad del déficit.
 
-:::
+![](figuras_originales/lamina_17.jpg){.original-visual}
 
-:::
-
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_17.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Caso San Carlos de Río Negro <span class="slide-tag">Lámina 18</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 **- San Carlos de Río Negro**
 
-:::
-
-::: {.explicacion}
 La tabla presenta un ambiente muy húmedo: precipitación útil anual **3521 mm**, ETo anual **520 mm** y **déficit 0** en el resumen. El almacén permanece lleno en muchos meses y se generan excedentes continuos. Atención: los totales de almacén son **sumas de estados mensuales**, no una entrada anual de agua; no se deben interpretar como volumen de agua recibido.
 
-:::
 
-:::
+## Caso San Carlos de Río Negro · Tabla 1
 
-::: {.column width="38%"}
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes</th>
+<th>P útil</th>
+<th>ETo</th>
+<th>Almac</th>
+<th>ETr</th>
+<th>Def</th>
+<th>Exc</th>
+</tr></thead>
+<tbody>
+<tr>
+<td></td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+</tr>
+<tr>
+<td>Ene</td>
+<td>222</td>
+<td>46</td>
+<td>100</td>
+<td>46</td>
+<td>0</td>
+<td>113</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>229</td>
+<td>44</td>
+<td>100</td>
+<td>44</td>
+<td>0</td>
+<td>185</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>206</td>
+<td>51</td>
+<td>100</td>
+<td>51</td>
+<td>0</td>
+<td>155</td>
+</tr>
+<tr>
+<td>Abr</td>
+<td>395</td>
+<td>40</td>
+<td>100</td>
+<td>40</td>
+<td>0</td>
+<td>355</td>
+</tr>
+<tr>
+<td>May</td>
+<td>381</td>
+<td>35</td>
+<td>100</td>
+<td>35</td>
+<td>0</td>
+<td>346</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>390</td>
+<td>35</td>
+<td>100</td>
+<td>35</td>
+<td>0</td>
+<td>355</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>330</td>
+<td>37</td>
+<td>100</td>
+<td>37</td>
+<td>0</td>
+<td>293</td>
+</tr>
+<tr>
+<td>Ago</td>
+<td>328</td>
+<td>41</td>
+<td>100</td>
+<td>41</td>
+<td>0</td>
+<td>287</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>249</td>
+<td>51</td>
+<td>100</td>
+<td>51</td>
+<td>0</td>
+<td>198</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>257</td>
+<td>50</td>
+<td>100</td>
+<td>50</td>
+<td>0</td>
+<td>207</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>314</td>
+<td>45</td>
+<td>100</td>
+<td>45</td>
+<td>0</td>
+<td>269</td>
+</tr>
+<tr>
+<td>Dic</td>
+<td>220</td>
+<td>45</td>
+<td>100</td>
+<td>45</td>
+<td>0</td>
+<td>175</td>
+</tr>
+<tr>
+<td>Anual</td>
+<td>3521</td>
+<td>520</td>
+<td>1200</td>
+<td>520</td>
+<td>0</td>
+<td>2938</td>
+</tr>
+</tbody></table>
 
-<div class="table-box">
-<div class="table-caption">lamina_18_tabla_02.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Mes</th>
-      <th>P útil</th>
-      <th>ETo</th>
-      <th>Almac</th>
-      <th>ETr</th>
-      <th>Def</th>
-      <th>Exc</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td></td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-    </tr>
-    <tr>
-      <td>Ene</td>
-      <td>222</td>
-      <td>46</td>
-      <td>100</td>
-      <td>46</td>
-      <td>0</td>
-      <td>113</td>
-    </tr>
-    <tr>
-      <td>Feb</td>
-      <td>229</td>
-      <td>44</td>
-      <td>100</td>
-      <td>44</td>
-      <td>0</td>
-      <td>185</td>
-    </tr>
-    <tr>
-      <td>Mar</td>
-      <td>206</td>
-      <td>51</td>
-      <td>100</td>
-      <td>51</td>
-      <td>0</td>
-      <td>155</td>
-    </tr>
-    <tr>
-      <td>Abr</td>
-      <td>395</td>
-      <td>40</td>
-      <td>100</td>
-      <td>40</td>
-      <td>0</td>
-      <td>355</td>
-    </tr>
-    <tr>
-      <td>May</td>
-      <td>381</td>
-      <td>35</td>
-      <td>100</td>
-      <td>35</td>
-      <td>0</td>
-      <td>346</td>
-    </tr>
-    <tr>
-      <td>Jun</td>
-      <td>390</td>
-      <td>35</td>
-      <td>100</td>
-      <td>35</td>
-      <td>0</td>
-      <td>355</td>
-    </tr>
-    <tr>
-      <td>Jul</td>
-      <td>330</td>
-      <td>37</td>
-      <td>100</td>
-      <td>37</td>
-      <td>0</td>
-      <td>293</td>
-    </tr>
-    <tr>
-      <td>Ago</td>
-      <td>328</td>
-      <td>41</td>
-      <td>100</td>
-      <td>41</td>
-      <td>0</td>
-      <td>287</td>
-    </tr>
-    <tr>
-      <td>Sep</td>
-      <td>249</td>
-      <td>51</td>
-      <td>100</td>
-      <td>51</td>
-      <td>0</td>
-      <td>198</td>
-    </tr>
-    <tr>
-      <td>Oct</td>
-      <td>257</td>
-      <td>50</td>
-      <td>100</td>
-      <td>50</td>
-      <td>0</td>
-      <td>207</td>
-    </tr>
-    <tr>
-      <td>Nov</td>
-      <td>314</td>
-      <td>45</td>
-      <td>100</td>
-      <td>45</td>
-      <td>0</td>
-      <td>269</td>
-    </tr>
-    <tr>
-      <td>Dic</td>
-      <td>220</td>
-      <td>45</td>
-      <td>100</td>
-      <td>45</td>
-      <td>0</td>
-      <td>175</td>
-    </tr>
-    <tr>
-      <td>Anual</td>
-      <td>3521</td>
-      <td>520</td>
-      <td>1200</td>
-      <td>520</td>
-      <td>0</td>
-      <td>2938</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-
-:::
-
-::::
-
----
 
 ## Caso La Grita <span class="slide-tag">Lámina 19</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La tabla con **P útil anual 981 mm** y **ETo anual 438 mm**; muestra reservas que disminuyen de enero a marzo y se recuperan desde abril. El ejemplo distingue un patrón con estacionalidad de la lluvia pero **sin déficit según la tabla**. La disponibilidad almacenada explica por qué una lluvia mensual inferior a la demanda no siempre se traduce en reducción de ETr.
 
-:::
 
+## Caso La Grita · Tabla 2
 
-:::
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes</th>
+<th>P útil</th>
+<th>ETo</th>
+<th>Almac</th>
+<th>ETr</th>
+<th>Def</th>
+<th>Exc</th>
+</tr></thead>
+<tbody>
+<tr>
+<td></td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+</tr>
+<tr>
+<td>Ene</td>
+<td>25</td>
+<td>39</td>
+<td>80</td>
+<td>39</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>26</td>
+<td>38</td>
+<td>68</td>
+<td>38</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>18</td>
+<td>49</td>
+<td>37</td>
+<td>49</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Abr</td>
+<td>150</td>
+<td>32</td>
+<td>100</td>
+<td>32</td>
+<td>0</td>
+<td>55</td>
+</tr>
+<tr>
+<td>May</td>
+<td>145</td>
+<td>37</td>
+<td>100</td>
+<td>37</td>
+<td>0</td>
+<td>108</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>108</td>
+<td>30</td>
+<td>100</td>
+<td>30</td>
+<td>0</td>
+<td>78</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>70</td>
+<td>34</td>
+<td>100</td>
+<td>34</td>
+<td>0</td>
+<td>36</td>
+</tr>
+<tr>
+<td>Ago</td>
+<td>70</td>
+<td>37</td>
+<td>100</td>
+<td>37</td>
+<td>0</td>
+<td>33</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>85</td>
+<td>41</td>
+<td>100</td>
+<td>41</td>
+<td>0</td>
+<td>44</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>131</td>
+<td>35</td>
+<td>100</td>
+<td>35</td>
+<td>0</td>
+<td>96</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>125</td>
+<td>32</td>
+<td>100</td>
+<td>32</td>
+<td>0</td>
+<td>93</td>
+</tr>
+<tr>
+<td>Dic</td>
+<td>28</td>
+<td>34</td>
+<td>94</td>
+<td>34</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Anual</td>
+<td>981</td>
+<td>438</td>
+<td>1079</td>
+<td>438</td>
+<td>0</td>
+<td>543</td>
+</tr>
+</tbody></table>
 
-::: {.column width="38%"}
-
-<div class="table-box">
-<div class="table-caption">lamina_19_tabla_01.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Mes</th>
-      <th>P útil</th>
-      <th>ETo</th>
-      <th>Almac</th>
-      <th>ETr</th>
-      <th>Def</th>
-      <th>Exc</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td></td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-    </tr>
-    <tr>
-      <td>Ene</td>
-      <td>25</td>
-      <td>39</td>
-      <td>80</td>
-      <td>39</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Feb</td>
-      <td>26</td>
-      <td>38</td>
-      <td>68</td>
-      <td>38</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Mar</td>
-      <td>18</td>
-      <td>49</td>
-      <td>37</td>
-      <td>49</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Abr</td>
-      <td>150</td>
-      <td>32</td>
-      <td>100</td>
-      <td>32</td>
-      <td>0</td>
-      <td>55</td>
-    </tr>
-    <tr>
-      <td>May</td>
-      <td>145</td>
-      <td>37</td>
-      <td>100</td>
-      <td>37</td>
-      <td>0</td>
-      <td>108</td>
-    </tr>
-    <tr>
-      <td>Jun</td>
-      <td>108</td>
-      <td>30</td>
-      <td>100</td>
-      <td>30</td>
-      <td>0</td>
-      <td>78</td>
-    </tr>
-    <tr>
-      <td>Jul</td>
-      <td>70</td>
-      <td>34</td>
-      <td>100</td>
-      <td>34</td>
-      <td>0</td>
-      <td>36</td>
-    </tr>
-    <tr>
-      <td>Ago</td>
-      <td>70</td>
-      <td>37</td>
-      <td>100</td>
-      <td>37</td>
-      <td>0</td>
-      <td>33</td>
-    </tr>
-    <tr>
-      <td>Sep</td>
-      <td>85</td>
-      <td>41</td>
-      <td>100</td>
-      <td>41</td>
-      <td>0</td>
-      <td>44</td>
-    </tr>
-    <tr>
-      <td>Oct</td>
-      <td>131</td>
-      <td>35</td>
-      <td>100</td>
-      <td>35</td>
-      <td>0</td>
-      <td>96</td>
-    </tr>
-    <tr>
-      <td>Nov</td>
-      <td>125</td>
-      <td>32</td>
-      <td>100</td>
-      <td>32</td>
-      <td>0</td>
-      <td>93</td>
-    </tr>
-    <tr>
-      <td>Dic</td>
-      <td>28</td>
-      <td>34</td>
-      <td>94</td>
-      <td>34</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Anual</td>
-      <td>981</td>
-      <td>438</td>
-      <td>1079</td>
-      <td>438</td>
-      <td>0</td>
-      <td>543</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-:::
-
-::::
-
----
 
 ## Caso San Fernando de Apure <span class="slide-tag">Lámina 20</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La tabla combina una **estación seca intensa** al principio de año y una fase lluviosa con llenado del suelo y excedentes. Los valores mostrados incluyen **P anual 1447 mm**, **ETo 1604 mm** y **déficit anual 912 mm**. Observar que el régimen hídrico no depende solo de las sumas anuales: la **distribución mensual** de P determina cuándo se agota o recarga el almacén.
 
-:::
 
+## Caso San Fernando de Apure · Tabla 3
 
-:::
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes</th>
+<th>P útil</th>
+<th>ETo</th>
+<th>Almac</th>
+<th>ETr</th>
+<th>Def</th>
+<th>Exc</th>
+</tr></thead>
+<tbody>
+<tr>
+<td></td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+</tr>
+<tr>
+<td>Ene</td>
+<td>1</td>
+<td>184</td>
+<td>0</td>
+<td>1</td>
+<td>183</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>3</td>
+<td>218</td>
+<td>0</td>
+<td>3</td>
+<td>215</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>6</td>
+<td>280</td>
+<td>0</td>
+<td>6</td>
+<td>274</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Abr</td>
+<td>67</td>
+<td>228</td>
+<td>0</td>
+<td>67</td>
+<td>161</td>
+<td>0</td>
+</tr>
+<tr>
+<td>May</td>
+<td>166</td>
+<td>130</td>
+<td>36</td>
+<td>130</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>260</td>
+<td>66</td>
+<td>100</td>
+<td>66</td>
+<td>0</td>
+<td>130</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>311</td>
+<td>56</td>
+<td>100</td>
+<td>56</td>
+<td>0</td>
+<td>255</td>
+</tr>
+<tr>
+<td>Ago</td>
+<td>286</td>
+<td>55</td>
+<td>100</td>
+<td>55</td>
+<td>0</td>
+<td>231</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>173</td>
+<td>63</td>
+<td>100</td>
+<td>63</td>
+<td>0</td>
+<td>110</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>112</td>
+<td>83</td>
+<td>100</td>
+<td>83</td>
+<td>0</td>
+<td>29</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>47</td>
+<td>100</td>
+<td>47</td>
+<td>100</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Dic</td>
+<td>15</td>
+<td>141</td>
+<td>0</td>
+<td>62</td>
+<td>79</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Anual</td>
+<td>1447</td>
+<td>1604</td>
+<td>583</td>
+<td>692</td>
+<td>912</td>
+<td>755</td>
+</tr>
+</tbody></table>
 
-::: {.column width="38%"}
-
-<div class="table-box">
-<div class="table-caption">lamina_20_tabla_04.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Mes</th>
-      <th>P útil</th>
-      <th>ETo</th>
-      <th>Almac</th>
-      <th>ETr</th>
-      <th>Def</th>
-      <th>Exc</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td></td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-    </tr>
-    <tr>
-      <td>Ene</td>
-      <td>1</td>
-      <td>184</td>
-      <td>0</td>
-      <td>1</td>
-      <td>183</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Feb</td>
-      <td>3</td>
-      <td>218</td>
-      <td>0</td>
-      <td>3</td>
-      <td>215</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Mar</td>
-      <td>6</td>
-      <td>280</td>
-      <td>0</td>
-      <td>6</td>
-      <td>274</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Abr</td>
-      <td>67</td>
-      <td>228</td>
-      <td>0</td>
-      <td>67</td>
-      <td>161</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>May</td>
-      <td>166</td>
-      <td>130</td>
-      <td>36</td>
-      <td>130</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Jun</td>
-      <td>260</td>
-      <td>66</td>
-      <td>100</td>
-      <td>66</td>
-      <td>0</td>
-      <td>130</td>
-    </tr>
-    <tr>
-      <td>Jul</td>
-      <td>311</td>
-      <td>56</td>
-      <td>100</td>
-      <td>56</td>
-      <td>0</td>
-      <td>255</td>
-    </tr>
-    <tr>
-      <td>Ago</td>
-      <td>286</td>
-      <td>55</td>
-      <td>100</td>
-      <td>55</td>
-      <td>0</td>
-      <td>231</td>
-    </tr>
-    <tr>
-      <td>Sep</td>
-      <td>173</td>
-      <td>63</td>
-      <td>100</td>
-      <td>63</td>
-      <td>0</td>
-      <td>110</td>
-    </tr>
-    <tr>
-      <td>Oct</td>
-      <td>112</td>
-      <td>83</td>
-      <td>100</td>
-      <td>83</td>
-      <td>0</td>
-      <td>29</td>
-    </tr>
-    <tr>
-      <td>Nov</td>
-      <td>47</td>
-      <td>100</td>
-      <td>47</td>
-      <td>100</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Dic</td>
-      <td>15</td>
-      <td>141</td>
-      <td>0</td>
-      <td>62</td>
-      <td>79</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Anual</td>
-      <td>1447</td>
-      <td>1604</td>
-      <td>583</td>
-      <td>692</td>
-      <td>912</td>
-      <td>755</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-
-:::
-
-::::
-
----
 
 ## Caso Maracay <span class="slide-tag">Lámina 21</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La tabla del material contiene **P útil anual 920 mm**, **ETo 1125 mm**, **déficit 444 mm** y **exceso 262 mm**. La reserva se recupera desde mayo, alcanza **100 mm** durante julio–octubre y se reduce al finalizar las lluvias. Enero–abril concentran condiciones de disponibilidad escasa. Conservar los valores originales permite contrastar este patrón con los de las prácticas previas.
 
-::: {.pregunta}
 **Para pensar:** ¿En qué meses el balance identifica recarga y agotamiento?
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Caso Maracay · Tabla 4
 
-<div class="table-box">
-<div class="table-caption">lamina_21_tabla_04.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Mes</th>
-      <th>P útil</th>
-      <th>ETo</th>
-      <th>Almac</th>
-      <th>ETr</th>
-      <th>Def</th>
-      <th>Exc</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td></td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-    </tr>
-    <tr>
-      <td>Ene</td>
-      <td>8</td>
-      <td>114</td>
-      <td>0</td>
-      <td>31</td>
-      <td>83</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Feb</td>
-      <td>6</td>
-      <td>122</td>
-      <td>0</td>
-      <td>6</td>
-      <td>116</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Mar</td>
-      <td>5</td>
-      <td>147</td>
-      <td>0</td>
-      <td>5</td>
-      <td>142</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Abr</td>
-      <td>28</td>
-      <td>127</td>
-      <td>0</td>
-      <td>28</td>
-      <td>99</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>May</td>
-      <td>109</td>
-      <td>99</td>
-      <td>10</td>
-      <td>99</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Jun</td>
-      <td>154</td>
-      <td>76</td>
-      <td>88</td>
-      <td>76</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Jul</td>
-      <td>134</td>
-      <td>71</td>
-      <td>100</td>
-      <td>71</td>
-      <td>0</td>
-      <td>51</td>
-    </tr>
-    <tr>
-      <td>Ago</td>
-      <td>194</td>
-      <td>64</td>
-      <td>100</td>
-      <td>64</td>
-      <td>0</td>
-      <td>130</td>
-    </tr>
-    <tr>
-      <td>Sep</td>
-      <td>131</td>
-      <td>64</td>
-      <td>100</td>
-      <td>64</td>
-      <td>0</td>
-      <td>67</td>
-    </tr>
-    <tr>
-      <td>Oct</td>
-      <td>85</td>
-      <td>71</td>
-      <td>100</td>
-      <td>71</td>
-      <td>0</td>
-      <td>14</td>
-    </tr>
-    <tr>
-      <td>Nov</td>
-      <td>45</td>
-      <td>76</td>
-      <td>69</td>
-      <td>76</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Dic</td>
-      <td>21</td>
-      <td>94</td>
-      <td>0</td>
-      <td>90</td>
-      <td>4</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Anual</td>
-      <td>920</td>
-      <td>1125</td>
-      <td>567</td>
-      <td>681</td>
-      <td>444</td>
-      <td>262</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes</th>
+<th>P útil</th>
+<th>ETo</th>
+<th>Almac</th>
+<th>ETr</th>
+<th>Def</th>
+<th>Exc</th>
+</tr></thead>
+<tbody>
+<tr>
+<td></td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+</tr>
+<tr>
+<td>Ene</td>
+<td>8</td>
+<td>114</td>
+<td>0</td>
+<td>31</td>
+<td>83</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>6</td>
+<td>122</td>
+<td>0</td>
+<td>6</td>
+<td>116</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>5</td>
+<td>147</td>
+<td>0</td>
+<td>5</td>
+<td>142</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Abr</td>
+<td>28</td>
+<td>127</td>
+<td>0</td>
+<td>28</td>
+<td>99</td>
+<td>0</td>
+</tr>
+<tr>
+<td>May</td>
+<td>109</td>
+<td>99</td>
+<td>10</td>
+<td>99</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>154</td>
+<td>76</td>
+<td>88</td>
+<td>76</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>134</td>
+<td>71</td>
+<td>100</td>
+<td>71</td>
+<td>0</td>
+<td>51</td>
+</tr>
+<tr>
+<td>Ago</td>
+<td>194</td>
+<td>64</td>
+<td>100</td>
+<td>64</td>
+<td>0</td>
+<td>130</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>131</td>
+<td>64</td>
+<td>100</td>
+<td>64</td>
+<td>0</td>
+<td>67</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>85</td>
+<td>71</td>
+<td>100</td>
+<td>71</td>
+<td>0</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>45</td>
+<td>76</td>
+<td>69</td>
+<td>76</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Dic</td>
+<td>21</td>
+<td>94</td>
+<td>0</td>
+<td>90</td>
+<td>4</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Anual</td>
+<td>920</td>
+<td>1125</td>
+<td>567</td>
+<td>681</td>
+<td>444</td>
+<td>262</td>
+</tr>
+</tbody></table>
 
-:::
-
-::::
-
----
 
 ## Caso Coro <span class="slide-tag">Lámina 22</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-
-::: {.explicacion}
 Coro presenta el patrón más seco de los ejemplos: **P anual 427 mm**, **ETo 2225 mm**, **déficit 1798 mm** y **sin excedentes** en la tabla. El almacén está en cero en todos los meses, por lo que la demanda no satisfecha es alta. Este caso contrasta con Río Negro y muestra la importancia tanto del clima como de la distribución temporal de entradas y salidas.
 
-::: {.pregunta}
 **Para pensar:** Comparar por qué dos localidades pueden tener déficits muy diferentes.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Caso Coro · Tabla 5
 
-<div class="table-box">
-<div class="table-caption">lamina_22_tabla_01.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Mes</th>
-      <th>P útil</th>
-      <th>ETo</th>
-      <th>Almac</th>
-      <th>ETr</th>
-      <th>Def</th>
-      <th>Exc</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td></td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-      <td>(mm)</td>
-    </tr>
-    <tr>
-      <td>Ene</td>
-      <td>35</td>
-      <td>167</td>
-      <td>0</td>
-      <td>35</td>
-      <td>132</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Feb</td>
-      <td>17</td>
-      <td>181</td>
-      <td>0</td>
-      <td>17</td>
-      <td>164</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Mar</td>
-      <td>8</td>
-      <td>223</td>
-      <td>0</td>
-      <td>8</td>
-      <td>215</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Abr</td>
-      <td>21</td>
-      <td>210</td>
-      <td>0</td>
-      <td>21</td>
-      <td>189</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>May</td>
-      <td>26</td>
-      <td>209</td>
-      <td>0</td>
-      <td>26</td>
-      <td>183</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Jun</td>
-      <td>22</td>
-      <td>205</td>
-      <td>0</td>
-      <td>22</td>
-      <td>183</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Jul</td>
-      <td>36</td>
-      <td>209</td>
-      <td>0</td>
-      <td>36</td>
-      <td>173</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Ago</td>
-      <td>31</td>
-      <td>211</td>
-      <td>0</td>
-      <td>31</td>
-      <td>180</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Sep</td>
-      <td>42</td>
-      <td>201</td>
-      <td>0</td>
-      <td>42</td>
-      <td>159</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Oct</td>
-      <td>66</td>
-      <td>117</td>
-      <td>0</td>
-      <td>66</td>
-      <td>51</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Nov</td>
-      <td>65</td>
-      <td>147</td>
-      <td>0</td>
-      <td>65</td>
-      <td>82</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Dic</td>
-      <td>58</td>
-      <td>145</td>
-      <td>0</td>
-      <td>58</td>
-      <td>87</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>Anual</td>
-      <td>427</td>
-      <td>2225</td>
-      <td>0</td>
-      <td>427</td>
-      <td>1798</td>
-      <td>0</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes</th>
+<th>P útil</th>
+<th>ETo</th>
+<th>Almac</th>
+<th>ETr</th>
+<th>Def</th>
+<th>Exc</th>
+</tr></thead>
+<tbody>
+<tr>
+<td></td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+<td>(mm)</td>
+</tr>
+<tr>
+<td>Ene</td>
+<td>35</td>
+<td>167</td>
+<td>0</td>
+<td>35</td>
+<td>132</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>17</td>
+<td>181</td>
+<td>0</td>
+<td>17</td>
+<td>164</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>8</td>
+<td>223</td>
+<td>0</td>
+<td>8</td>
+<td>215</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Abr</td>
+<td>21</td>
+<td>210</td>
+<td>0</td>
+<td>21</td>
+<td>189</td>
+<td>0</td>
+</tr>
+<tr>
+<td>May</td>
+<td>26</td>
+<td>209</td>
+<td>0</td>
+<td>26</td>
+<td>183</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>22</td>
+<td>205</td>
+<td>0</td>
+<td>22</td>
+<td>183</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>36</td>
+<td>209</td>
+<td>0</td>
+<td>36</td>
+<td>173</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Ago</td>
+<td>31</td>
+<td>211</td>
+<td>0</td>
+<td>31</td>
+<td>180</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>42</td>
+<td>201</td>
+<td>0</td>
+<td>42</td>
+<td>159</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>66</td>
+<td>117</td>
+<td>0</td>
+<td>66</td>
+<td>51</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>65</td>
+<td>147</td>
+<td>0</td>
+<td>65</td>
+<td>82</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Dic</td>
+<td>58</td>
+<td>145</td>
+<td>0</td>
+<td>58</td>
+<td>87</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Anual</td>
+<td>427</td>
+<td>2225</td>
+<td>0</td>
+<td>427</td>
+<td>1798</td>
+<td>0</td>
+</tr>
+</tbody></table>
 
-:::
-
-::::
-
----
 
 ## Refinamientos del balance {.section-title}
 
----
 
 ## ¿Cómo refinar un balance? <span class="slide-tag">Lámina 23</span>
-
-::: {.contenido-base}
 
 Con relación a los aportes 
 
@@ -1285,3217 +1000,3858 @@ Con relación al almacén
 - Considerar varias capas de suelo. 
 - Considerar que el suelo puede llegar a valores superiores a capacidad de campo. 
 - Considerar que el suelo puede secarse hasta valores inferiores al límite de marchitez permanente
-:::
 
----
 
 ## Precipitación efectiva: pérdidas y umbrales <span class="slide-tag">Lámina 24</span>
 
-![](figuras_originales/lamina_24.jpg){.mini-visual}
 
----
+![](figuras_originales/lamina_24.jpg){.original-visual}
+
 
 ## La demanda depende del método de estimación <span class="slide-tag">Lámina 25</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La lámina contrasta fórmulas empíricas de **ETo** usando el caso de Manuelote, Zulia. Distintas ecuaciones pueden producir valores distintos incluso para la misma estación porque requieren variables y supuestos diferentes. 
 
-::: {.pregunta}
 **Para pensar:** Explicar por qué un sesgo en ETo se transmite al déficit estimado.
-:::
-:::
 
-:::
+![](figuras_originales/lamina_25.jpg){.original-visual}
 
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_25.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## ETo, ETc y suelo desnudo <span class="slide-tag">Lámina 26</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 El material distingue la referencia (**ETo**), la demanda específica de cultivo (**ETc = ETo × Kc**) y la del suelo desnudo (**ETmi = ETo × coeficiente empírico de 0,40**). Este 0,40 es el valor ilustrativo; no equivale a una constante física universal. El coeficiente Kc varía con el cultivo y su fase fenológica.
 
-::: {.pregunta}
 **Para pensar:** Describir qué cambia si el Kc del cultivo sube durante el ciclo.
-:::
-:::
 
-:::
+![](figuras_originales/lamina_26.jpg){.original-visual}
 
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_26.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Representaciones más realistas de evapotranspiración <span class="slide-tag">Lámina 27</span>
 
-:::: {.columns}
+Su lectura debe conectarse con la diferencia entre **demanda potencial del cultivo** y **consumo real condicionado por el agua disponible**.
 
-::: {.column width="62%"}
+![](figuras_originales/lamina_27.jpg){.original-visual}
 
-::: {.explicacion}
-Su lectura debe conectarse con la diferencia entre **demanda potencial del cultivo** y **consumo real condicionado por el agua disponible**. 
-
-:::
-
-:::
-
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_27.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Reducción de ETr durante el agotamiento <span class="slide-tag">Lámina 28</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La gráfica ilustra la caída de la razón **ETr/ETc** cuando disminuye la fracción de agua aprovechable en el suelo. El umbral de agotamiento **f** marca la transición a estrés: antes de ese límite el consumo real puede acompañar la demanda; después, la disponibilidad limita la transpiración. La posición exacta del umbral depende de cultivo y condiciones ambientales.
 
-::: {.pregunta}
 **Para pensar:** Interpretar por qué la curva no debe mantenerse en 1 bajo agotamiento severo.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Reducción de ETr durante el agotamiento · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_28.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_28.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## Dos cultivos, distinta tolerancia al agotamiento <span class="slide-tag">Lámina 29</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 Para un almacén de **80 mm** y ETo diaria **4–6 mm**, el ejemplo usa **f = 0,6** en cereales tropicales; puede agotarse el 60 % y quedan **32 mm** antes de reducir ETr. Para hortalizas usa **f = 0,3**, quedando **56 mm**. La diferencia muestra que las plantas no responden igual al mismo contenido de agua del suelo.
 
-::: {.pregunta}
 **Para pensar:** Justificar cuál de los dos grupos exige reposición de agua más temprana.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Dos cultivos, distinta tolerancia al agotamiento · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_29.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_29.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## Escorrentía y erosión <span class="slide-tag">Lámina 30</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La **erosión** como consecuencia relevante del manejo del agua. Parte de la precipitación puede salir por escorrentía superficial; al hacerlo, puede arrastrar suelo y reducir el aporte realmente infiltrado. En un balance más completo, el agua escurrida no debería contarse como agua disponible en la zona radicular.
 
-::: {.pregunta}
 **Para pensar:** Conectar intensidad de lluvia, escorrentía, pérdidas de suelo y lluvia efectiva.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Escorrentía y erosión · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_30.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_30.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## Variabilidad interanual y frecuencias {.section-title}
 
----
 
 ## Componentes comparados entre años <span class="slide-tag">Lámina 31</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 El esquema enumera por año **ETr, déficit, escorrentía, almacén del suelo y ETr/ETm (o ETr/ETc)**. La idea central es comparar las mismas variables para muchos años con idénticos procedimientos, no solo describir un año promedio. Las diferencias interanuales permiten valorar la frecuencia y severidad de situaciones desfavorables.
 
-::: {.pregunta}
 **Para pensar:** Determinar qué variable usarías para cuantificar estrés hídrico entre años.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Componentes comparados entre años · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_31.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_31.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## Variabilidad interanual y riesgo <span class="slide-tag">Lámina 32</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 Una secuencia de balances anuales puede resumirse con media, dispersión, percentiles y probabilidad de exceder umbrales de déficit o exceso. Para el análisis agrícola conviene separar la **magnitud del evento** de su **frecuencia histórica**. Una media anual puede ocultar años críticos para el rendimiento.
 
-::: {.pregunta}
 **Para pensar:** ¿Por qué conviene ordenar resultados anuales antes de estimar probabilidades?
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Variabilidad interanual y riesgo · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_32.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_32.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## De los datos originales a la distribución <span class="slide-tag">Lámina 33</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 El Cuadro reúne resultados de balances. Cada fila representa una unidad temporal y cada columna una variable del balance. Primero deben verificarse el sentido de cada variable y las unidades; después pueden ordenarse los resultados de una variable específica para construir su distribución de frecuencia.
 
-::: {.pregunta}
 **Para pensar:** Seleccionar una columna de interés y explicar qué sería un resultado alto o bajo.
-:::
-:::
 
 
-:::
+## De los datos originales a la distribución · Tabla 6
 
-::: {.column width="38%"}
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–11 de 20</small>
 
-<div class="table-box">
-<div class="table-caption">lamina_33_tabla_00.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Año</th>
-      <th>Mes  inicio Húmedo</th>
-      <th>Mes Término Húmedo</th>
-      <th>Longitud Húmedo</th>
-      <th>Nº Meses Déficit</th>
-      <th>Nº Meses Exceso</th>
-      <th>Total Déficit</th>
-      <th>Total Exceso</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>1981</td>
-      <td>4</td>
-      <td>12</td>
-      <td>9</td>
-      <td>3</td>
-      <td>6</td>
-      <td>331</td>
-      <td>506</td>
-    </tr>
-    <tr>
-      <td>1982</td>
-      <td>4</td>
-      <td>11</td>
-      <td>7</td>
-      <td>5</td>
-      <td>2</td>
-      <td>440</td>
-      <td>26</td>
-    </tr>
-    <tr>
-      <td>1983</td>
-      <td>5</td>
-      <td>11</td>
-      <td>7</td>
-      <td>5</td>
-      <td>3</td>
-      <td>483</td>
-      <td>88</td>
-    </tr>
-    <tr>
-      <td>1984</td>
-      <td>6</td>
-      <td>11</td>
-      <td>6</td>
-      <td>6</td>
-      <td>1</td>
-      <td>594</td>
-      <td>21</td>
-    </tr>
-    <tr>
-      <td>1985</td>
-      <td>6</td>
-      <td>12</td>
-      <td>7</td>
-      <td>5</td>
-      <td>3</td>
-      <td>502</td>
-      <td>67</td>
-    </tr>
-    <tr>
-      <td>1986</td>
-      <td>5</td>
-      <td>11</td>
-      <td>7</td>
-      <td>5</td>
-      <td>5</td>
-      <td>404</td>
-      <td>86</td>
-    </tr>
-    <tr>
-      <td>1987</td>
-      <td>5</td>
-      <td>11</td>
-      <td>7</td>
-      <td>5</td>
-      <td>4</td>
-      <td>473</td>
-      <td>134</td>
-    </tr>
-    <tr>
-      <td>1988</td>
-      <td>6</td>
-      <td>12</td>
-      <td>7</td>
-      <td>5</td>
-      <td>6</td>
-      <td>564</td>
-      <td>397</td>
-    </tr>
-    <tr>
-      <td>1989</td>
-      <td>6</td>
-      <td>11</td>
-      <td>6</td>
-      <td>6</td>
-      <td>3</td>
-      <td>499</td>
-      <td>277</td>
-    </tr>
-    <tr>
-      <td>1990</td>
-      <td>6</td>
-      <td>12</td>
-      <td>7</td>
-      <td>5</td>
-      <td>4</td>
-      <td>524</td>
-      <td>189</td>
-    </tr>
-    <tr>
-      <td>1991</td>
-      <td>6</td>
-      <td>12</td>
-      <td>7</td>
-      <td>5</td>
-      <td>4</td>
-      <td>542</td>
-      <td>147</td>
-    </tr>
-    <tr>
-      <td>1992</td>
-      <td>7</td>
-      <td>11</td>
-      <td>5</td>
-      <td>7</td>
-      <td>2</td>
-      <td>493</td>
-      <td>104</td>
-    </tr>
-    <tr>
-      <td>1993</td>
-      <td>7</td>
-      <td>12</td>
-      <td>6</td>
-      <td>5</td>
-      <td>3</td>
-      <td>350</td>
-      <td>145</td>
-    </tr>
-    <tr>
-      <td>1994</td>
-      <td>4</td>
-      <td>11</td>
-      <td>8</td>
-      <td>4</td>
-      <td>3</td>
-      <td>529</td>
-      <td>215</td>
-    </tr>
-    <tr>
-      <td>1995</td>
-      <td>7</td>
-      <td>12</td>
-      <td>6</td>
-      <td>6</td>
-      <td>3</td>
-      <td>485</td>
-      <td>257</td>
-    </tr>
-    <tr>
-      <td>1996</td>
-      <td>5</td>
-      <td>12</td>
-      <td>8</td>
-      <td>4</td>
-      <td>5</td>
-      <td>484</td>
-      <td>523</td>
-    </tr>
-    <tr>
-      <td>1997</td>
-      <td>7</td>
-      <td>11</td>
-      <td>5</td>
-      <td>7</td>
-      <td>3</td>
-      <td>497</td>
-      <td>101</td>
-    </tr>
-    <tr>
-      <td>1998</td>
-      <td>4</td>
-      <td>11</td>
-      <td>8</td>
-      <td>4</td>
-      <td>4</td>
-      <td>410</td>
-      <td>165</td>
-    </tr>
-    <tr>
-      <td>1999</td>
-      <td>4</td>
-      <td>12</td>
-      <td>8</td>
-      <td>4</td>
-      <td>5</td>
-      <td>406</td>
-      <td>794</td>
-    </tr>
-    <tr>
-      <td>2000</td>
-      <td>8</td>
-      <td>11</td>
-      <td>4</td>
-      <td>8</td>
-      <td>2</td>
-      <td>575</td>
-      <td>168</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<table class="tabla-clase">
+<thead><tr>
+<th>Año</th>
+<th>Mes  inicio Húmedo</th>
+<th>Mes Término Húmedo</th>
+<th>Longitud Húmedo</th>
+<th>Nº Meses Déficit</th>
+<th>Nº Meses Exceso</th>
+<th>Total Déficit</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1981</td>
+<td>4</td>
+<td>12</td>
+<td>9</td>
+<td>3</td>
+<td>6</td>
+<td>331</td>
+</tr>
+<tr>
+<td>1982</td>
+<td>4</td>
+<td>11</td>
+<td>7</td>
+<td>5</td>
+<td>2</td>
+<td>440</td>
+</tr>
+<tr>
+<td>1983</td>
+<td>5</td>
+<td>11</td>
+<td>7</td>
+<td>5</td>
+<td>3</td>
+<td>483</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>6</td>
+<td>11</td>
+<td>6</td>
+<td>6</td>
+<td>1</td>
+<td>594</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>6</td>
+<td>12</td>
+<td>7</td>
+<td>5</td>
+<td>3</td>
+<td>502</td>
+</tr>
+<tr>
+<td>1986</td>
+<td>5</td>
+<td>11</td>
+<td>7</td>
+<td>5</td>
+<td>5</td>
+<td>404</td>
+</tr>
+<tr>
+<td>1987</td>
+<td>5</td>
+<td>11</td>
+<td>7</td>
+<td>5</td>
+<td>4</td>
+<td>473</td>
+</tr>
+<tr>
+<td>1988</td>
+<td>6</td>
+<td>12</td>
+<td>7</td>
+<td>5</td>
+<td>6</td>
+<td>564</td>
+</tr>
+<tr>
+<td>1989</td>
+<td>6</td>
+<td>11</td>
+<td>6</td>
+<td>6</td>
+<td>3</td>
+<td>499</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>6</td>
+<td>12</td>
+<td>7</td>
+<td>5</td>
+<td>4</td>
+<td>524</td>
+</tr>
+<tr>
+<td>1991</td>
+<td>6</td>
+<td>12</td>
+<td>7</td>
+<td>5</td>
+<td>4</td>
+<td>542</td>
+</tr>
+</tbody></table>
 
-:::
 
-::::
+## De los datos originales a la distribución · Tabla 7
 
----
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 12–20 de 20</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Año</th>
+<th>Mes  inicio Húmedo</th>
+<th>Mes Término Húmedo</th>
+<th>Longitud Húmedo</th>
+<th>Nº Meses Déficit</th>
+<th>Nº Meses Exceso</th>
+<th>Total Déficit</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1992</td>
+<td>7</td>
+<td>11</td>
+<td>5</td>
+<td>7</td>
+<td>2</td>
+<td>493</td>
+</tr>
+<tr>
+<td>1993</td>
+<td>7</td>
+<td>12</td>
+<td>6</td>
+<td>5</td>
+<td>3</td>
+<td>350</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>4</td>
+<td>11</td>
+<td>8</td>
+<td>4</td>
+<td>3</td>
+<td>529</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>7</td>
+<td>12</td>
+<td>6</td>
+<td>6</td>
+<td>3</td>
+<td>485</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>5</td>
+<td>12</td>
+<td>8</td>
+<td>4</td>
+<td>5</td>
+<td>484</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>7</td>
+<td>11</td>
+<td>5</td>
+<td>7</td>
+<td>3</td>
+<td>497</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>4</td>
+<td>11</td>
+<td>8</td>
+<td>4</td>
+<td>4</td>
+<td>410</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>4</td>
+<td>12</td>
+<td>8</td>
+<td>4</td>
+<td>5</td>
+<td>406</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>8</td>
+<td>11</td>
+<td>4</td>
+<td>8</td>
+<td>2</td>
+<td>575</td>
+</tr>
+</tbody></table>
+
+
+## De los datos originales a la distribución · Tabla 8
+
+<small class="tabla-aux">Columnas 1, 8 · Filas 1–11 de 20</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Año</th>
+<th>Total Exceso</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1981</td>
+<td>506</td>
+</tr>
+<tr>
+<td>1982</td>
+<td>26</td>
+</tr>
+<tr>
+<td>1983</td>
+<td>88</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>21</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>67</td>
+</tr>
+<tr>
+<td>1986</td>
+<td>86</td>
+</tr>
+<tr>
+<td>1987</td>
+<td>134</td>
+</tr>
+<tr>
+<td>1988</td>
+<td>397</td>
+</tr>
+<tr>
+<td>1989</td>
+<td>277</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>189</td>
+</tr>
+<tr>
+<td>1991</td>
+<td>147</td>
+</tr>
+</tbody></table>
+
+
+## De los datos originales a la distribución · Tabla 9
+
+<small class="tabla-aux">Columnas 1, 8 · Filas 12–20 de 20</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Año</th>
+<th>Total Exceso</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1992</td>
+<td>104</td>
+</tr>
+<tr>
+<td>1993</td>
+<td>145</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>215</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>257</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>523</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>101</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>165</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>794</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>168</td>
+</tr>
+</tbody></table>
+
 
 ## Ordenar observaciones y asignar frecuencia <span class="slide-tag">Lámina 34</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 El Cuadro presenta datos ordenados, paso necesario para estimar probabilidades empíricas y comparar años secos/húmedos. Cuando se usa una posición de orden `m`, el porcentaje depende del **denominador o fórmula de posición** escogidos; esa convención debe declararse explícitamente. No debe confundirse el rango de un dato con su año de ocurrencia.
 
-::: {.pregunta}
 **Para pensar:** Identificar de qué lado del ordenamiento quedan los déficits más altos.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Ordenar observaciones y asignar frecuencia · Tabla 10
 
-<div class="table-box">
-<div class="table-caption">lamina_34_tabla_02.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Mes  inicio Húmedo</th>
-      <th>Mes Término Húmedo</th>
-      <th>Longitud Húmedo</th>
-      <th>Nº Meses Déficit</th>
-      <th>Nº Meses Exceso</th>
-      <th>Total Déficit</th>
-      <th>Total Exceso</th>
-      <th>m</th>
-      <th>F (%)</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>4</td>
-      <td>11.0</td>
-      <td>9.0</td>
-      <td>8.0</td>
-      <td>6.0</td>
-      <td>594.0</td>
-      <td>794.0</td>
-      <td>1.0</td>
-      <td>5.0</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>11.0</td>
-      <td>8.0</td>
-      <td>7.0</td>
-      <td>6.0</td>
-      <td>575.0</td>
-      <td>523.0</td>
-      <td>2.0</td>
-      <td>10.0</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>11.0</td>
-      <td>8.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>564.0</td>
-      <td>506.0</td>
-      <td>3.0</td>
-      <td>15.0</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>11.0</td>
-      <td>8.0</td>
-      <td>6.0</td>
-      <td>5.0</td>
-      <td>542.0</td>
-      <td>397.0</td>
-      <td>4.0</td>
-      <td>20.0</td>
-    </tr>
-    <tr>
-      <td>4</td>
-      <td>11.0</td>
-      <td>8.0</td>
-      <td>6.0</td>
-      <td>5.0</td>
-      <td>529.0</td>
-      <td>277.0</td>
-      <td>5.0</td>
-      <td>25.0</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>11.0</td>
-      <td>7.0</td>
-      <td>6.0</td>
-      <td>4.0</td>
-      <td>524.0</td>
-      <td>257.0</td>
-      <td>6.0</td>
-      <td>30.0</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>11.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>4.0</td>
-      <td>502.0</td>
-      <td>215.0</td>
-      <td>7.0</td>
-      <td>35.0</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>11.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>4.0</td>
-      <td>499.0</td>
-      <td>189.0</td>
-      <td>8.0</td>
-      <td>40.0</td>
-    </tr>
-    <tr>
-      <td>5</td>
-      <td>11.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>4.0</td>
-      <td>497.0</td>
-      <td>168.0</td>
-      <td>9.0</td>
-      <td>45.0</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>11.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>3.0</td>
-      <td>493.0</td>
-      <td>165.0</td>
-      <td>10.0</td>
-      <td>50.0</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>11.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>3.0</td>
-      <td>485.0</td>
-      <td>147.0</td>
-      <td>11.0</td>
-      <td>55.0</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>12.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>3.0</td>
-      <td>484.0</td>
-      <td>145.0</td>
-      <td>12.0</td>
-      <td>60.0</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>12.0</td>
-      <td>7.0</td>
-      <td>5.0</td>
-      <td>3.0</td>
-      <td>483.0</td>
-      <td>134.0</td>
-      <td>13.0</td>
-      <td>65.0</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>12.0</td>
-      <td>6.0</td>
-      <td>5.0</td>
-      <td>3.0</td>
-      <td>473.0</td>
-      <td>104.0</td>
-      <td>14.0</td>
-      <td>70.0</td>
-    </tr>
-    <tr>
-      <td>6</td>
-      <td>12.0</td>
-      <td>6.0</td>
-      <td>5.0</td>
-      <td>3.0</td>
-      <td>440.0</td>
-      <td>101.0</td>
-      <td>15.0</td>
-      <td>75.0</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>12.0</td>
-      <td>6.0</td>
-      <td>4.0</td>
-      <td>3.0</td>
-      <td>410.0</td>
-      <td>88.0</td>
-      <td>16.0</td>
-      <td>80.0</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>12.0</td>
-      <td>6.0</td>
-      <td>4.0</td>
-      <td>2.0</td>
-      <td>406.0</td>
-      <td>86.0</td>
-      <td>17.0</td>
-      <td>85.0</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>12.0</td>
-      <td>5.0</td>
-      <td>4.0</td>
-      <td>2.0</td>
-      <td>404.0</td>
-      <td>67.0</td>
-      <td>18.0</td>
-      <td>90.0</td>
-    </tr>
-    <tr>
-      <td>7</td>
-      <td>12.0</td>
-      <td>5.0</td>
-      <td>4.0</td>
-      <td>2.0</td>
-      <td>350.0</td>
-      <td>26.0</td>
-      <td>19.0</td>
-      <td>95.0</td>
-    </tr>
-    <tr>
-      <td>8</td>
-      <td>12.0</td>
-      <td>4.0</td>
-      <td>3.0</td>
-      <td>1.0</td>
-      <td>331.0</td>
-      <td>21.0</td>
-      <td>20.0</td>
-      <td>100.0</td>
-    </tr>
-    <tr>
-      <td>Promedio</td>
-      <td>11.5</td>
-      <td>6.8</td>
-      <td>5.2</td>
-      <td>3.6</td>
-      <td>479.3</td>
-      <td>220.5</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Prob. 25%</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Prob. 75%</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–11 de 23</small>
 
-<div class="table-box">
-<div class="table-caption">lamina_34_tabla_04.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>12</th>
-      <th>6</th>
-      <th>5</th>
-      <th>3</th>
-      <th>440</th>
-      <th>101</th>
-    </tr>
-  </thead>
-  <tbody>
-  </tbody>
-</table>
-</div>
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes  inicio Húmedo</th>
+<th>Mes Término Húmedo</th>
+<th>Longitud Húmedo</th>
+<th>Nº Meses Déficit</th>
+<th>Nº Meses Exceso</th>
+<th>Total Déficit</th>
+<th>Total Exceso</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>11.0</td>
+<td>9.0</td>
+<td>8.0</td>
+<td>6.0</td>
+<td>594.0</td>
+<td>794.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>11.0</td>
+<td>8.0</td>
+<td>7.0</td>
+<td>6.0</td>
+<td>575.0</td>
+<td>523.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>11.0</td>
+<td>8.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>564.0</td>
+<td>506.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>11.0</td>
+<td>8.0</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>542.0</td>
+<td>397.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>11.0</td>
+<td>8.0</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>529.0</td>
+<td>277.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>11.0</td>
+<td>7.0</td>
+<td>6.0</td>
+<td>4.0</td>
+<td>524.0</td>
+<td>257.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>11.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>502.0</td>
+<td>215.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>11.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>499.0</td>
+<td>189.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>11.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>497.0</td>
+<td>168.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>11.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>3.0</td>
+<td>493.0</td>
+<td>165.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>11.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>3.0</td>
+<td>485.0</td>
+<td>147.0</td>
+</tr>
+</tbody></table>
 
-<div class="table-box">
-<div class="table-caption">lamina_34_tabla_06.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>11</th>
-      <th>8</th>
-      <th>6</th>
-      <th>5</th>
-      <th>529</th>
-      <th>277</th>
-    </tr>
-  </thead>
-  <tbody>
-  </tbody>
-</table>
-</div>
 
-:::
+## Ordenar observaciones y asignar frecuencia · Tabla 11
 
-::::
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 12–22 de 23</small>
 
----
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes  inicio Húmedo</th>
+<th>Mes Término Húmedo</th>
+<th>Longitud Húmedo</th>
+<th>Nº Meses Déficit</th>
+<th>Nº Meses Exceso</th>
+<th>Total Déficit</th>
+<th>Total Exceso</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>6</td>
+<td>12.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>3.0</td>
+<td>484.0</td>
+<td>145.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>12.0</td>
+<td>7.0</td>
+<td>5.0</td>
+<td>3.0</td>
+<td>483.0</td>
+<td>134.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>12.0</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>3.0</td>
+<td>473.0</td>
+<td>104.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>12.0</td>
+<td>6.0</td>
+<td>5.0</td>
+<td>3.0</td>
+<td>440.0</td>
+<td>101.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>12.0</td>
+<td>6.0</td>
+<td>4.0</td>
+<td>3.0</td>
+<td>410.0</td>
+<td>88.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>12.0</td>
+<td>6.0</td>
+<td>4.0</td>
+<td>2.0</td>
+<td>406.0</td>
+<td>86.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>12.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>2.0</td>
+<td>404.0</td>
+<td>67.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>12.0</td>
+<td>5.0</td>
+<td>4.0</td>
+<td>2.0</td>
+<td>350.0</td>
+<td>26.0</td>
+</tr>
+<tr>
+<td>8</td>
+<td>12.0</td>
+<td>4.0</td>
+<td>3.0</td>
+<td>1.0</td>
+<td>331.0</td>
+<td>21.0</td>
+</tr>
+<tr>
+<td>Promedio</td>
+<td>11.5</td>
+<td>6.8</td>
+<td>5.2</td>
+<td>3.6</td>
+<td>479.3</td>
+<td>220.5</td>
+</tr>
+<tr>
+<td>Prob. 25%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
+
+## Ordenar observaciones y asignar frecuencia · Tabla 12
+
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 23–23 de 23</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes  inicio Húmedo</th>
+<th>Mes Término Húmedo</th>
+<th>Longitud Húmedo</th>
+<th>Nº Meses Déficit</th>
+<th>Nº Meses Exceso</th>
+<th>Total Déficit</th>
+<th>Total Exceso</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Prob. 75%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
+
+## Ordenar observaciones y asignar frecuencia · Tabla 13
+
+<small class="tabla-aux">Columnas 1, 8, 9 · Filas 1–11 de 23</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes  inicio Húmedo</th>
+<th>m</th>
+<th>F (%)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>1.0</td>
+<td>5.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>2.0</td>
+<td>10.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>3.0</td>
+<td>15.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>4.0</td>
+<td>20.0</td>
+</tr>
+<tr>
+<td>4</td>
+<td>5.0</td>
+<td>25.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>6.0</td>
+<td>30.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>7.0</td>
+<td>35.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>8.0</td>
+<td>40.0</td>
+</tr>
+<tr>
+<td>5</td>
+<td>9.0</td>
+<td>45.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>10.0</td>
+<td>50.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>11.0</td>
+<td>55.0</td>
+</tr>
+</tbody></table>
+
+
+## Ordenar observaciones y asignar frecuencia · Tabla 14
+
+<small class="tabla-aux">Columnas 1, 8, 9 · Filas 12–22 de 23</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes  inicio Húmedo</th>
+<th>m</th>
+<th>F (%)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>6</td>
+<td>12.0</td>
+<td>60.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>13.0</td>
+<td>65.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>14.0</td>
+<td>70.0</td>
+</tr>
+<tr>
+<td>6</td>
+<td>15.0</td>
+<td>75.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>16.0</td>
+<td>80.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>17.0</td>
+<td>85.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>18.0</td>
+<td>90.0</td>
+</tr>
+<tr>
+<td>7</td>
+<td>19.0</td>
+<td>95.0</td>
+</tr>
+<tr>
+<td>8</td>
+<td>20.0</td>
+<td>100.0</td>
+</tr>
+<tr>
+<td>Promedio</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Prob. 25%</td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
+
+## Ordenar observaciones y asignar frecuencia · Tabla 15
+
+<small class="tabla-aux">Columnas 1, 8, 9 · Filas 23–23 de 23</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Mes  inicio Húmedo</th>
+<th>m</th>
+<th>F (%)</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Prob. 75%</td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
 
 ## Interpretar una tabla de frecuencia <span class="slide-tag">Lámina 35</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La tabla histórica permite convertir un valor del balance en una frecuencia acumulada. Al ordenarse de menor a mayor, la frecuencia acumulada responde aproximadamente a qué proporción de observaciones son **menores o iguales** que un valor. Para la probabilidad de **exceder** un déficit se debe tomar el complemento, cuidando la convención adoptada.
 
-::: {.pregunta}
 **Para pensar:** Distinguir P(Déficit ≤ d) de P(Déficit > d).
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Interpretar una tabla de frecuencia · Tabla 16
 
-<div class="table-box">
-<div class="table-caption">lamina_35_tabla_00.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Unnamed: 0</th>
-      <th>DÉFICITS  (valores ORIGINALES)</th>
-      <th>Unnamed: 2</th>
-      <th>Unnamed: 3</th>
-      <th>Unnamed: 4</th>
-      <th>Unnamed: 5</th>
-      <th>Unnamed: 6</th>
-      <th>Unnamed: 7</th>
-      <th>Unnamed: 8</th>
-      <th>Unnamed: 9</th>
-      <th>Unnamed: 10</th>
-      <th>Unnamed: 11</th>
-      <th>Unnamed: 12</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Año</td>
-      <td>Ene</td>
-      <td>Feb</td>
-      <td>Mar</td>
-      <td>Abr</td>
-      <td>May</td>
-      <td>Jun</td>
-      <td>Jul</td>
-      <td>Ago</td>
-      <td>Sept</td>
-      <td>Oct</td>
-      <td>Nov</td>
-      <td>Dic</td>
-    </tr>
-    <tr>
-      <td>1981</td>
-      <td>100</td>
-      <td>96</td>
-      <td>135</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1982</td>
-      <td>41</td>
-      <td>119</td>
-      <td>154</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>39</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>87</td>
-    </tr>
-    <tr>
-      <td>1983</td>
-      <td>108</td>
-      <td>120</td>
-      <td>153</td>
-      <td>50</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>52</td>
-    </tr>
-    <tr>
-      <td>1984</td>
-      <td>106</td>
-      <td>119</td>
-      <td>154</td>
-      <td>104</td>
-      <td>95</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>16</td>
-    </tr>
-    <tr>
-      <td>1985</td>
-      <td>108</td>
-      <td>119</td>
-      <td>154</td>
-      <td>86</td>
-      <td>35</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1986</td>
-      <td>49</td>
-      <td>113</td>
-      <td>154</td>
-      <td>29</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>59</td>
-    </tr>
-    <tr>
-      <td>1987</td>
-      <td>105</td>
-      <td>120</td>
-      <td>144</td>
-      <td>86</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>18</td>
-    </tr>
-    <tr>
-      <td>1988</td>
-      <td>108</td>
-      <td>108</td>
-      <td>154</td>
-      <td>119</td>
-      <td>75</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1989</td>
-      <td>82</td>
-      <td>119</td>
-      <td>154</td>
-      <td>132</td>
-      <td>3</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>9</td>
-    </tr>
-    <tr>
-      <td>1990</td>
-      <td>108</td>
-      <td>119</td>
-      <td>154</td>
-      <td>132</td>
-      <td>11</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1991</td>
-      <td>102</td>
-      <td>120</td>
-      <td>141</td>
-      <td>27</td>
-      <td>64</td>
-      <td>57</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>31</td>
-    </tr>
-    <tr>
-      <td>1992</td>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>105</td>
-      <td>0</td>
-      <td>6</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1993</td>
-      <td>60</td>
-      <td>120</td>
-      <td>139</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>31</td>
-    </tr>
-    <tr>
-      <td>1994</td>
-      <td>108</td>
-      <td>109</td>
-      <td>96</td>
-      <td>92</td>
-      <td>82</td>
-      <td>42</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1995</td>
-      <td>101</td>
-      <td>120</td>
-      <td>7</td>
-      <td>116</td>
-      <td>75</td>
-      <td>38</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>28</td>
-    </tr>
-    <tr>
-      <td>1996</td>
-      <td>105</td>
-      <td>120</td>
-      <td>146</td>
-      <td>113</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1997</td>
-      <td>43</td>
-      <td>104</td>
-      <td>154</td>
-      <td>80</td>
-      <td>33</td>
-      <td>21</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>62</td>
-    </tr>
-    <tr>
-      <td>1998</td>
-      <td>108</td>
-      <td>120</td>
-      <td>115</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>67</td>
-    </tr>
-    <tr>
-      <td>1999</td>
-      <td>105</td>
-      <td>120</td>
-      <td>153</td>
-      <td>0</td>
-      <td>28</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>2000</td>
-      <td>62</td>
-      <td>120</td>
-      <td>114</td>
-      <td>127</td>
-      <td>53</td>
-      <td>27</td>
-      <td>46</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>26</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–11 de 21</small>
 
-:::
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>DÉFICITS  (valores ORIGINALES)</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Año</td>
+<td>Ene</td>
+<td>Feb</td>
+<td>Mar</td>
+<td>Abr</td>
+<td>May</td>
+<td>Jun</td>
+</tr>
+<tr>
+<td>1981</td>
+<td>100</td>
+<td>96</td>
+<td>135</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1982</td>
+<td>41</td>
+<td>119</td>
+<td>154</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1983</td>
+<td>108</td>
+<td>120</td>
+<td>153</td>
+<td>50</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>106</td>
+<td>119</td>
+<td>154</td>
+<td>104</td>
+<td>95</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>108</td>
+<td>119</td>
+<td>154</td>
+<td>86</td>
+<td>35</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1986</td>
+<td>49</td>
+<td>113</td>
+<td>154</td>
+<td>29</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1987</td>
+<td>105</td>
+<td>120</td>
+<td>144</td>
+<td>86</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1988</td>
+<td>108</td>
+<td>108</td>
+<td>154</td>
+<td>119</td>
+<td>75</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1989</td>
+<td>82</td>
+<td>119</td>
+<td>154</td>
+<td>132</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>108</td>
+<td>119</td>
+<td>154</td>
+<td>132</td>
+<td>11</td>
+<td>0</td>
+</tr>
+</tbody></table>
 
-::::
 
----
+## Interpretar una tabla de frecuencia · Tabla 17
+
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>DÉFICITS  (valores ORIGINALES)</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1991</td>
+<td>102</td>
+<td>120</td>
+<td>141</td>
+<td>27</td>
+<td>64</td>
+<td>57</td>
+</tr>
+<tr>
+<td>1992</td>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>105</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>1993</td>
+<td>60</td>
+<td>120</td>
+<td>139</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>108</td>
+<td>109</td>
+<td>96</td>
+<td>92</td>
+<td>82</td>
+<td>42</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>101</td>
+<td>120</td>
+<td>7</td>
+<td>116</td>
+<td>75</td>
+<td>38</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>105</td>
+<td>120</td>
+<td>146</td>
+<td>113</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>43</td>
+<td>104</td>
+<td>154</td>
+<td>80</td>
+<td>33</td>
+<td>21</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>108</td>
+<td>120</td>
+<td>115</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>105</td>
+<td>120</td>
+<td>153</td>
+<td>0</td>
+<td>28</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>62</td>
+<td>120</td>
+<td>114</td>
+<td>127</td>
+<td>53</td>
+<td>27</td>
+</tr>
+</tbody></table>
+
+
+## Interpretar una tabla de frecuencia · Tabla 18
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 1–11 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Año</td>
+<td>Jul</td>
+<td>Ago</td>
+<td>Sept</td>
+<td>Oct</td>
+<td>Nov</td>
+<td>Dic</td>
+</tr>
+<tr>
+<td>1981</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1982</td>
+<td>39</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>87</td>
+</tr>
+<tr>
+<td>1983</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>52</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>16</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1986</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>59</td>
+</tr>
+<tr>
+<td>1987</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>18</td>
+</tr>
+<tr>
+<td>1988</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1989</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>9</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
+
+
+## Interpretar una tabla de frecuencia · Tabla 19
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1991</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>31</td>
+</tr>
+<tr>
+<td>1992</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1993</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>31</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>28</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>62</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>67</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>46</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>26</td>
+</tr>
+</tbody></table>
+
 
 ## Probabilidades para variables del balance <span class="slide-tag">Lámina 36</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La tabla continúa el ejercicio de frecuencia de los resultados. La lección es que el balance no produce únicamente un valor de déficit, sino una **distribución de resultados entre años**. Esta puede utilizarse para seleccionar años de referencia y cuantificar incertidumbre en disponibilidad de agua.
 
-::: {.pregunta}
 **Para pensar:** Indicar si la pregunta agroclimática exige probabilidad acumulada o de excedencia.
-:::
-:::
 
 
+## Probabilidades para variables del balance · Tabla 20
 
-:::
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–11 de 21</small>
 
-::: {.column width="38%"}
+<table class="tabla-clase">
+<thead><tr>
+<th>DÉFICITS  (valores ORDENADOS)</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Ene</td>
+<td>Feb</td>
+<td>Mar</td>
+<td>Abr</td>
+<td>May</td>
+<td>Jun</td>
+<td>Jul</td>
+</tr>
+<tr>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>132</td>
+<td>95</td>
+<td>57</td>
+<td>46</td>
+</tr>
+<tr>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>132</td>
+<td>82</td>
+<td>42</td>
+<td>39</td>
+</tr>
+<tr>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>127</td>
+<td>75</td>
+<td>38</td>
+<td>0</td>
+</tr>
+<tr>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>119</td>
+<td>75</td>
+<td>27</td>
+<td>0</td>
+</tr>
+<tr>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>116</td>
+<td>64</td>
+<td>21</td>
+<td>0</td>
+</tr>
+<tr>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>113</td>
+<td>53</td>
+<td>6</td>
+<td>0</td>
+</tr>
+<tr>
+<td>108</td>
+<td>120</td>
+<td>154</td>
+<td>105</td>
+<td>35</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>106</td>
+<td>120</td>
+<td>154</td>
+<td>104</td>
+<td>33</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>105</td>
+<td>120</td>
+<td>154</td>
+<td>92</td>
+<td>28</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>105</td>
+<td>120</td>
+<td>153</td>
+<td>86</td>
+<td>11</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
 
-<div class="table-box">
-<div class="table-caption">lamina_36_tabla_00.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>DÉFICITS  (valores ORDENADOS)</th>
-      <th>Unnamed: 1</th>
-      <th>Unnamed: 2</th>
-      <th>Unnamed: 3</th>
-      <th>Unnamed: 4</th>
-      <th>Unnamed: 5</th>
-      <th>Unnamed: 6</th>
-      <th>Unnamed: 7</th>
-      <th>Unnamed: 8</th>
-      <th>Unnamed: 9</th>
-      <th>Unnamed: 10</th>
-      <th>Unnamed: 11</th>
-      <th>Unnamed: 12</th>
-      <th>Unnamed: 13</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Ene</td>
-      <td>Feb</td>
-      <td>Mar</td>
-      <td>Abr</td>
-      <td>May</td>
-      <td>Jun</td>
-      <td>Jul</td>
-      <td>Ago</td>
-      <td>Sept</td>
-      <td>Oct</td>
-      <td>Nov</td>
-      <td>Dic</td>
-      <td>m</td>
-      <td>F(%)</td>
-    </tr>
-    <tr>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>132</td>
-      <td>95</td>
-      <td>57</td>
-      <td>46</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>87</td>
-      <td>1</td>
-      <td>5</td>
-    </tr>
-    <tr>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>132</td>
-      <td>82</td>
-      <td>42</td>
-      <td>39</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>67</td>
-      <td>2</td>
-      <td>10</td>
-    </tr>
-    <tr>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>127</td>
-      <td>75</td>
-      <td>38</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>62</td>
-      <td>3</td>
-      <td>15</td>
-    </tr>
-    <tr>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>119</td>
-      <td>75</td>
-      <td>27</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>59</td>
-      <td>4</td>
-      <td>20</td>
-    </tr>
-    <tr>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>116</td>
-      <td>64</td>
-      <td>21</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>52</td>
-      <td>5</td>
-      <td>25</td>
-    </tr>
-    <tr>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>113</td>
-      <td>53</td>
-      <td>6</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>31</td>
-      <td>6</td>
-      <td>30</td>
-    </tr>
-    <tr>
-      <td>108</td>
-      <td>120</td>
-      <td>154</td>
-      <td>105</td>
-      <td>35</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>31</td>
-      <td>7</td>
-      <td>35</td>
-    </tr>
-    <tr>
-      <td>106</td>
-      <td>120</td>
-      <td>154</td>
-      <td>104</td>
-      <td>33</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>28</td>
-      <td>8</td>
-      <td>40</td>
-    </tr>
-    <tr>
-      <td>105</td>
-      <td>120</td>
-      <td>154</td>
-      <td>92</td>
-      <td>28</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>26</td>
-      <td>9</td>
-      <td>45</td>
-    </tr>
-    <tr>
-      <td>105</td>
-      <td>120</td>
-      <td>153</td>
-      <td>86</td>
-      <td>11</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>18</td>
-      <td>10</td>
-      <td>50</td>
-    </tr>
-    <tr>
-      <td>105</td>
-      <td>119</td>
-      <td>153</td>
-      <td>86</td>
-      <td>3</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>16</td>
-      <td>11</td>
-      <td>55</td>
-    </tr>
-    <tr>
-      <td>102</td>
-      <td>119</td>
-      <td>146</td>
-      <td>80</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>9</td>
-      <td>12</td>
-      <td>60</td>
-    </tr>
-    <tr>
-      <td>101</td>
-      <td>119</td>
-      <td>144</td>
-      <td>50</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>13</td>
-      <td>65</td>
-    </tr>
-    <tr>
-      <td>100</td>
-      <td>119</td>
-      <td>141</td>
-      <td>29</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>14</td>
-      <td>70</td>
-    </tr>
-    <tr>
-      <td>82</td>
-      <td>119</td>
-      <td>139</td>
-      <td>27</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>15</td>
-      <td>75</td>
-    </tr>
-    <tr>
-      <td>62</td>
-      <td>113</td>
-      <td>135</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>16</td>
-      <td>80</td>
-    </tr>
-    <tr>
-      <td>60</td>
-      <td>109</td>
-      <td>115</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>17</td>
-      <td>85</td>
-    </tr>
-    <tr>
-      <td>49</td>
-      <td>108</td>
-      <td>114</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>18</td>
-      <td>90</td>
-    </tr>
-    <tr>
-      <td>43</td>
-      <td>104</td>
-      <td>96</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>19</td>
-      <td>95</td>
-    </tr>
-    <tr>
-      <td>41</td>
-      <td>96</td>
-      <td>7</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>20</td>
-      <td>100</td>
-    </tr>
-  </tbody>
-</table>
-</div>
 
-:::
+## Probabilidades para variables del balance · Tabla 21
 
-::::
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 12–21 de 21</small>
 
----
+<table class="tabla-clase">
+<thead><tr>
+<th>DÉFICITS  (valores ORDENADOS)</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>105</td>
+<td>119</td>
+<td>153</td>
+<td>86</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>102</td>
+<td>119</td>
+<td>146</td>
+<td>80</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>101</td>
+<td>119</td>
+<td>144</td>
+<td>50</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>100</td>
+<td>119</td>
+<td>141</td>
+<td>29</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>82</td>
+<td>119</td>
+<td>139</td>
+<td>27</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>62</td>
+<td>113</td>
+<td>135</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>60</td>
+<td>109</td>
+<td>115</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>49</td>
+<td>108</td>
+<td>114</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>43</td>
+<td>104</td>
+<td>96</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>41</td>
+<td>96</td>
+<td>7</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
+
+
+## Probabilidades para variables del balance · Tabla 22
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 1–11 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>DÉFICITS  (valores ORDENADOS)</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Ene</td>
+<td>Ago</td>
+<td>Sept</td>
+<td>Oct</td>
+<td>Nov</td>
+<td>Dic</td>
+<td>m</td>
+</tr>
+<tr>
+<td>108</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>87</td>
+<td>1</td>
+</tr>
+<tr>
+<td>108</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>67</td>
+<td>2</td>
+</tr>
+<tr>
+<td>108</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>62</td>
+<td>3</td>
+</tr>
+<tr>
+<td>108</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>59</td>
+<td>4</td>
+</tr>
+<tr>
+<td>108</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>52</td>
+<td>5</td>
+</tr>
+<tr>
+<td>108</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>31</td>
+<td>6</td>
+</tr>
+<tr>
+<td>108</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>31</td>
+<td>7</td>
+</tr>
+<tr>
+<td>106</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>28</td>
+<td>8</td>
+</tr>
+<tr>
+<td>105</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>26</td>
+<td>9</td>
+</tr>
+<tr>
+<td>105</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>18</td>
+<td>10</td>
+</tr>
+</tbody></table>
+
+
+## Probabilidades para variables del balance · Tabla 23
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>DÉFICITS  (valores ORDENADOS)</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>105</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>16</td>
+<td>11</td>
+</tr>
+<tr>
+<td>102</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>9</td>
+<td>12</td>
+</tr>
+<tr>
+<td>101</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>13</td>
+</tr>
+<tr>
+<td>100</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>14</td>
+</tr>
+<tr>
+<td>82</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>15</td>
+</tr>
+<tr>
+<td>62</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>16</td>
+</tr>
+<tr>
+<td>60</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>17</td>
+</tr>
+<tr>
+<td>49</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>18</td>
+</tr>
+<tr>
+<td>43</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>19</td>
+</tr>
+<tr>
+<td>41</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+</tr>
+</tbody></table>
+
+
+## Probabilidades para variables del balance · Tabla 24
+
+<small class="tabla-aux">Columnas 1, 14 · Filas 1–11 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>DÉFICITS  (valores ORDENADOS)</th>
+<th>Unnamed: 13</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Ene</td>
+<td>F(%)</td>
+</tr>
+<tr>
+<td>108</td>
+<td>5</td>
+</tr>
+<tr>
+<td>108</td>
+<td>10</td>
+</tr>
+<tr>
+<td>108</td>
+<td>15</td>
+</tr>
+<tr>
+<td>108</td>
+<td>20</td>
+</tr>
+<tr>
+<td>108</td>
+<td>25</td>
+</tr>
+<tr>
+<td>108</td>
+<td>30</td>
+</tr>
+<tr>
+<td>108</td>
+<td>35</td>
+</tr>
+<tr>
+<td>106</td>
+<td>40</td>
+</tr>
+<tr>
+<td>105</td>
+<td>45</td>
+</tr>
+<tr>
+<td>105</td>
+<td>50</td>
+</tr>
+</tbody></table>
+
+
+## Probabilidades para variables del balance · Tabla 25
+
+<small class="tabla-aux">Columnas 1, 14 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>DÉFICITS  (valores ORDENADOS)</th>
+<th>Unnamed: 13</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>105</td>
+<td>55</td>
+</tr>
+<tr>
+<td>102</td>
+<td>60</td>
+</tr>
+<tr>
+<td>101</td>
+<td>65</td>
+</tr>
+<tr>
+<td>100</td>
+<td>70</td>
+</tr>
+<tr>
+<td>82</td>
+<td>75</td>
+</tr>
+<tr>
+<td>62</td>
+<td>80</td>
+</tr>
+<tr>
+<td>60</td>
+<td>85</td>
+</tr>
+<tr>
+<td>49</td>
+<td>90</td>
+</tr>
+<tr>
+<td>43</td>
+<td>95</td>
+</tr>
+<tr>
+<td>41</td>
+<td>100</td>
+</tr>
+</tbody></table>
+
 
 ## Comparar meses y amplitudes de déficit <span class="slide-tag">Lámina 37</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La secuencia de cuadros permite observar cómo cambia la distribución de déficit entre meses. Una probabilidad alta de déficit pequeño no equivale a una probabilidad alta de déficit severo. Por eso, las tablas deben interpretarse a partir del valor del umbral y del sentido del ordenamiento.
 
-::: {.pregunta}
 **Para pensar:** Comparar dos meses por la probabilidad de superar un mismo déficit.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Comparar meses y amplitudes de déficit · Tabla 26
 
-<div class="table-box">
-<div class="table-caption">lamina_37_tabla_00.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Unnamed: 0</th>
-      <th>EXCESOS  (valores ORIGINALES)</th>
-      <th>Unnamed: 2</th>
-      <th>Unnamed: 3</th>
-      <th>Unnamed: 4</th>
-      <th>Unnamed: 5</th>
-      <th>Unnamed: 6</th>
-      <th>Unnamed: 7</th>
-      <th>Unnamed: 8</th>
-      <th>Unnamed: 9</th>
-      <th>Unnamed: 10</th>
-      <th>Unnamed: 11</th>
-      <th>Unnamed: 12</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Año</td>
-      <td>Ene</td>
-      <td>Feb</td>
-      <td>Mar</td>
-      <td>Abr</td>
-      <td>May</td>
-      <td>Jun</td>
-      <td>Jul</td>
-      <td>Ago</td>
-      <td>Sept</td>
-      <td>Oct</td>
-      <td>Nov</td>
-      <td>Dic</td>
-    </tr>
-    <tr>
-      <td>1981</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>12</td>
-      <td>86</td>
-      <td>0</td>
-      <td>227</td>
-      <td>89</td>
-      <td>67</td>
-      <td>0</td>
-      <td>25</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1982</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>2</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>24</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1983</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>69</td>
-      <td>9</td>
-      <td>10</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1984</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>21</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1985</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>49</td>
-      <td>0</td>
-      <td>1</td>
-      <td>17</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1986</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>26</td>
-      <td>1</td>
-      <td>20</td>
-      <td>22</td>
-      <td>17</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1987</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>23</td>
-      <td>0</td>
-      <td>25</td>
-      <td>74</td>
-      <td>12</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1988</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>6</td>
-      <td>45</td>
-      <td>94</td>
-      <td>144</td>
-      <td>63</td>
-      <td>45</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1989</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>103</td>
-      <td>135</td>
-      <td>39</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1990</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>10</td>
-      <td>54</td>
-      <td>55</td>
-      <td>70</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1991</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>139</td>
-      <td>8</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1992</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>47</td>
-      <td>42</td>
-      <td>15</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1993</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>35</td>
-      <td>0</td>
-      <td>15</td>
-      <td>95</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1994</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>13</td>
-      <td>158</td>
-      <td>44</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1995</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>66</td>
-      <td>35</td>
-      <td>137</td>
-      <td>19</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1996</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>16</td>
-      <td>178</td>
-      <td>111</td>
-      <td>140</td>
-      <td>78</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1997</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>80</td>
-      <td>20</td>
-      <td>1</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1998</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>2</td>
-      <td>0</td>
-      <td>92</td>
-      <td>37</td>
-      <td>34</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>1999</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>132</td>
-      <td>330</td>
-      <td>176</td>
-      <td>125</td>
-      <td>31</td>
-      <td>0</td>
-    </tr>
-    <tr>
-      <td>2000</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>146</td>
-      <td>22</td>
-      <td>0</td>
-      <td>0</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–11 de 21</small>
 
-:::
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>EXCESOS  (valores ORIGINALES)</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Año</td>
+<td>Ene</td>
+<td>Feb</td>
+<td>Mar</td>
+<td>Abr</td>
+<td>May</td>
+<td>Jun</td>
+</tr>
+<tr>
+<td>1981</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>12</td>
+<td>86</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1982</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1983</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1986</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>26</td>
+</tr>
+<tr>
+<td>1987</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>23</td>
+</tr>
+<tr>
+<td>1988</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>1989</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
 
-::::
 
----
+## Comparar meses y amplitudes de déficit · Tabla 27
+
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>EXCESOS  (valores ORIGINALES)</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1991</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1992</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1993</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>35</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>16</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
+
+
+## Comparar meses y amplitudes de déficit · Tabla 28
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 1–11 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Año</td>
+<td>Jul</td>
+<td>Ago</td>
+<td>Sept</td>
+<td>Oct</td>
+<td>Nov</td>
+<td>Dic</td>
+</tr>
+<tr>
+<td>1981</td>
+<td>227</td>
+<td>89</td>
+<td>67</td>
+<td>0</td>
+<td>25</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1982</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>24</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1983</td>
+<td>0</td>
+<td>69</td>
+<td>9</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1984</td>
+<td>0</td>
+<td>21</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1985</td>
+<td>0</td>
+<td>49</td>
+<td>0</td>
+<td>1</td>
+<td>17</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1986</td>
+<td>1</td>
+<td>20</td>
+<td>22</td>
+<td>17</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1987</td>
+<td>0</td>
+<td>25</td>
+<td>74</td>
+<td>12</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1988</td>
+<td>45</td>
+<td>94</td>
+<td>144</td>
+<td>63</td>
+<td>45</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1989</td>
+<td>0</td>
+<td>103</td>
+<td>135</td>
+<td>39</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1990</td>
+<td>10</td>
+<td>54</td>
+<td>55</td>
+<td>70</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
+
+
+## Comparar meses y amplitudes de déficit · Tabla 29
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1991</td>
+<td>0</td>
+<td>139</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1992</td>
+<td>0</td>
+<td>0</td>
+<td>47</td>
+<td>42</td>
+<td>15</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1993</td>
+<td>15</td>
+<td>95</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1994</td>
+<td>0</td>
+<td>13</td>
+<td>158</td>
+<td>44</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1995</td>
+<td>66</td>
+<td>35</td>
+<td>137</td>
+<td>19</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>178</td>
+<td>111</td>
+<td>140</td>
+<td>78</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>80</td>
+<td>20</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1998</td>
+<td>0</td>
+<td>92</td>
+<td>37</td>
+<td>34</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>1999</td>
+<td>132</td>
+<td>330</td>
+<td>176</td>
+<td>125</td>
+<td>31</td>
+<td>0</td>
+</tr>
+<tr>
+<td>2000</td>
+<td>0</td>
+<td>0</td>
+<td>146</td>
+<td>22</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
+
 
 ## De frecuencias a riesgo agroclimático <span class="slide-tag">Lámina 38</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 Al completar el ordenamiento, las frecuencias resumen la ocurrencia de diferentes estados hídricos. Los valores de frecuencia que aparecen en el material son ejemplos de la tabla original: deben distinguirse de los resultados que se obtendrían al recalcular con otra serie temporal.
 
-::: {.pregunta}
 **Para pensar:** Relacionar la posición 15/20 con el porcentaje acumulado bajo la convención del material.
-:::
-:::
 
 
+## De frecuencias a riesgo agroclimático · Tabla 30
 
-:::
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–11 de 21</small>
 
-::: {.column width="38%"}
+<table class="tabla-clase">
+<thead><tr>
+<th>EXCESOS  (valores ORDENADOS)</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Ene</td>
+<td>Feb</td>
+<td>Mar</td>
+<td>Abr</td>
+<td>May</td>
+<td>Jun</td>
+<td>Jul</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>12</td>
+<td>86</td>
+<td>26</td>
+<td>227</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>35</td>
+<td>23</td>
+<td>178</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>16</td>
+<td>132</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+<td>80</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>66</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>45</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>15</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
 
-<div class="table-box">
-<div class="table-caption">lamina_38_tabla_00.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>EXCESOS  (valores ORDENADOS)</th>
-      <th>Unnamed: 1</th>
-      <th>Unnamed: 2</th>
-      <th>Unnamed: 3</th>
-      <th>Unnamed: 4</th>
-      <th>Unnamed: 5</th>
-      <th>Unnamed: 6</th>
-      <th>Unnamed: 7</th>
-      <th>Unnamed: 8</th>
-      <th>Unnamed: 9</th>
-      <th>Unnamed: 10</th>
-      <th>Unnamed: 11</th>
-      <th>Unnamed: 12</th>
-      <th>Unnamed: 13</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Ene</td>
-      <td>Feb</td>
-      <td>Mar</td>
-      <td>Abr</td>
-      <td>May</td>
-      <td>Jun</td>
-      <td>Jul</td>
-      <td>Ago</td>
-      <td>Sept</td>
-      <td>Oct</td>
-      <td>Nov</td>
-      <td>Dic</td>
-      <td>m</td>
-      <td>F(%)</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>12</td>
-      <td>86</td>
-      <td>26</td>
-      <td>227</td>
-      <td>330</td>
-      <td>176</td>
-      <td>125</td>
-      <td>45</td>
-      <td>0</td>
-      <td>1</td>
-      <td>5</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>35</td>
-      <td>23</td>
-      <td>178</td>
-      <td>139</td>
-      <td>158</td>
-      <td>78</td>
-      <td>31</td>
-      <td>0</td>
-      <td>2</td>
-      <td>10</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>2</td>
-      <td>16</td>
-      <td>132</td>
-      <td>111</td>
-      <td>146</td>
-      <td>70</td>
-      <td>25</td>
-      <td>0</td>
-      <td>3</td>
-      <td>15</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>6</td>
-      <td>80</td>
-      <td>103</td>
-      <td>144</td>
-      <td>63</td>
-      <td>17</td>
-      <td>0</td>
-      <td>4</td>
-      <td>20</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>2</td>
-      <td>66</td>
-      <td>95</td>
-      <td>140</td>
-      <td>44</td>
-      <td>15</td>
-      <td>0</td>
-      <td>5</td>
-      <td>25</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>45</td>
-      <td>94</td>
-      <td>137</td>
-      <td>42</td>
-      <td>0</td>
-      <td>0</td>
-      <td>6</td>
-      <td>30</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>15</td>
-      <td>92</td>
-      <td>135</td>
-      <td>39</td>
-      <td>0</td>
-      <td>0</td>
-      <td>7</td>
-      <td>35</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>10</td>
-      <td>89</td>
-      <td>74</td>
-      <td>34</td>
-      <td>0</td>
-      <td>0</td>
-      <td>8</td>
-      <td>40</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>1</td>
-      <td>69</td>
-      <td>67</td>
-      <td>24</td>
-      <td>0</td>
-      <td>0</td>
-      <td>9</td>
-      <td>45</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>54</td>
-      <td>55</td>
-      <td>22</td>
-      <td>0</td>
-      <td>0</td>
-      <td>10</td>
-      <td>50</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>49</td>
-      <td>47</td>
-      <td>19</td>
-      <td>0</td>
-      <td>0</td>
-      <td>11</td>
-      <td>55</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>35</td>
-      <td>37</td>
-      <td>17</td>
-      <td>0</td>
-      <td>0</td>
-      <td>12</td>
-      <td>60</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>25</td>
-      <td>22</td>
-      <td>12</td>
-      <td>0</td>
-      <td>0</td>
-      <td>13</td>
-      <td>65</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>21</td>
-      <td>9</td>
-      <td>10</td>
-      <td>0</td>
-      <td>0</td>
-      <td>14</td>
-      <td>70</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>20</td>
-      <td>8</td>
-      <td>1</td>
-      <td>0</td>
-      <td>0</td>
-      <td>15</td>
-      <td>75</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>20</td>
-      <td>1</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>16</td>
-      <td>80</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>13</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>17</td>
-      <td>85</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>18</td>
-      <td>90</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>19</td>
-      <td>95</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>20</td>
-      <td>100</td>
-    </tr>
-  </tbody>
-</table>
-</div>
 
-:::
+## De frecuencias a riesgo agroclimático · Tabla 31
 
-::::
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 12–21 de 21</small>
 
----
+<table class="tabla-clase">
+<thead><tr>
+<th>EXCESOS  (valores ORDENADOS)</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table>
+
+
+## De frecuencias a riesgo agroclimático · Tabla 32
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 1–11 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>EXCESOS  (valores ORDENADOS)</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Ene</td>
+<td>Ago</td>
+<td>Sept</td>
+<td>Oct</td>
+<td>Nov</td>
+<td>Dic</td>
+<td>m</td>
+</tr>
+<tr>
+<td>0</td>
+<td>330</td>
+<td>176</td>
+<td>125</td>
+<td>45</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>0</td>
+<td>139</td>
+<td>158</td>
+<td>78</td>
+<td>31</td>
+<td>0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>0</td>
+<td>111</td>
+<td>146</td>
+<td>70</td>
+<td>25</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td>0</td>
+<td>103</td>
+<td>144</td>
+<td>63</td>
+<td>17</td>
+<td>0</td>
+<td>4</td>
+</tr>
+<tr>
+<td>0</td>
+<td>95</td>
+<td>140</td>
+<td>44</td>
+<td>15</td>
+<td>0</td>
+<td>5</td>
+</tr>
+<tr>
+<td>0</td>
+<td>94</td>
+<td>137</td>
+<td>42</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>0</td>
+<td>92</td>
+<td>135</td>
+<td>39</td>
+<td>0</td>
+<td>0</td>
+<td>7</td>
+</tr>
+<tr>
+<td>0</td>
+<td>89</td>
+<td>74</td>
+<td>34</td>
+<td>0</td>
+<td>0</td>
+<td>8</td>
+</tr>
+<tr>
+<td>0</td>
+<td>69</td>
+<td>67</td>
+<td>24</td>
+<td>0</td>
+<td>0</td>
+<td>9</td>
+</tr>
+<tr>
+<td>0</td>
+<td>54</td>
+<td>55</td>
+<td>22</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+</tr>
+</tbody></table>
+
+
+## De frecuencias a riesgo agroclimático · Tabla 33
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>EXCESOS  (valores ORDENADOS)</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>49</td>
+<td>47</td>
+<td>19</td>
+<td>0</td>
+<td>0</td>
+<td>11</td>
+</tr>
+<tr>
+<td>0</td>
+<td>35</td>
+<td>37</td>
+<td>17</td>
+<td>0</td>
+<td>0</td>
+<td>12</td>
+</tr>
+<tr>
+<td>0</td>
+<td>25</td>
+<td>22</td>
+<td>12</td>
+<td>0</td>
+<td>0</td>
+<td>13</td>
+</tr>
+<tr>
+<td>0</td>
+<td>21</td>
+<td>9</td>
+<td>10</td>
+<td>0</td>
+<td>0</td>
+<td>14</td>
+</tr>
+<tr>
+<td>0</td>
+<td>20</td>
+<td>8</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>15</td>
+</tr>
+<tr>
+<td>0</td>
+<td>20</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>16</td>
+</tr>
+<tr>
+<td>0</td>
+<td>13</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>17</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>18</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>19</td>
+</tr>
+<tr>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>20</td>
+</tr>
+</tbody></table>
+
+
+## De frecuencias a riesgo agroclimático · Tabla 34
+
+<small class="tabla-aux">Columnas 1, 14 · Filas 1–11 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>EXCESOS  (valores ORDENADOS)</th>
+<th>Unnamed: 13</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Ene</td>
+<td>F(%)</td>
+</tr>
+<tr>
+<td>0</td>
+<td>5</td>
+</tr>
+<tr>
+<td>0</td>
+<td>10</td>
+</tr>
+<tr>
+<td>0</td>
+<td>15</td>
+</tr>
+<tr>
+<td>0</td>
+<td>20</td>
+</tr>
+<tr>
+<td>0</td>
+<td>25</td>
+</tr>
+<tr>
+<td>0</td>
+<td>30</td>
+</tr>
+<tr>
+<td>0</td>
+<td>35</td>
+</tr>
+<tr>
+<td>0</td>
+<td>40</td>
+</tr>
+<tr>
+<td>0</td>
+<td>45</td>
+</tr>
+<tr>
+<td>0</td>
+<td>50</td>
+</tr>
+</tbody></table>
+
+
+## De frecuencias a riesgo agroclimático · Tabla 35
+
+<small class="tabla-aux">Columnas 1, 14 · Filas 12–21 de 21</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>EXCESOS  (valores ORDENADOS)</th>
+<th>Unnamed: 13</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>55</td>
+</tr>
+<tr>
+<td>0</td>
+<td>60</td>
+</tr>
+<tr>
+<td>0</td>
+<td>65</td>
+</tr>
+<tr>
+<td>0</td>
+<td>70</td>
+</tr>
+<tr>
+<td>0</td>
+<td>75</td>
+</tr>
+<tr>
+<td>0</td>
+<td>80</td>
+</tr>
+<tr>
+<td>0</td>
+<td>85</td>
+</tr>
+<tr>
+<td>0</td>
+<td>90</td>
+</tr>
+<tr>
+<td>0</td>
+<td>95</td>
+</tr>
+<tr>
+<td>0</td>
+<td>100</td>
+</tr>
+</tbody></table>
+
 
 ## Balance frente al criterio de períodos de crecimiento <span class="slide-tag">Lámina 39</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La comparación presentada para **julio** muestra que el balance puede indicar ausencia de déficit en buena parte de los años, mientras que la clasificación P/ETo distingue condiciones secas, intermedias y húmedas. En la tabla de períodos de crecimiento se muestran **5 % seco, 20 % intermedio y 75 % húmedo**, con subcategorías de humedad. Son métodos con diferentes estados y supuestos; ninguno debe compararse sin explicar qué mide.
 
-::: {.pregunta}
 **Para pensar:** Contestar la pregunta original: «¿Cuál se aproxima más a la realidad?» y bajo qué supuestos.
-:::
-:::
 
 
-:::
+## Balance frente al criterio de períodos de crecimiento · Tabla 36
 
-::: {.column width="38%"}
+<small class="tabla-aux">Columnas 1, 2, 3 · Filas 1–15 de 22</small>
 
-<div class="table-box">
-<div class="table-caption">lamina_39_tabla_01.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>BALANCE HÍDRICO</th>
-      <th>Unnamed: 1</th>
-      <th>Unnamed: 2</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>DEFICIT DE JULIO</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td>m</td>
-      <td>F(%)</td>
-    </tr>
-    <tr>
-      <td>46</td>
-      <td>1</td>
-      <td>5</td>
-    </tr>
-    <tr>
-      <td>39</td>
-      <td>2</td>
-      <td>10</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>3</td>
-      <td>15</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>4</td>
-      <td>20</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>5</td>
-      <td>25</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>6</td>
-      <td>30</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>7</td>
-      <td>35</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>8</td>
-      <td>40</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>9</td>
-      <td>45</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>10</td>
-      <td>50</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>11</td>
-      <td>55</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>12</td>
-      <td>60</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>13</td>
-      <td>65</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>14</td>
-      <td>70</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>15</td>
-      <td>75</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>16</td>
-      <td>80</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>17</td>
-      <td>85</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>18</td>
-      <td>90</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>19</td>
-      <td>95</td>
-    </tr>
-    <tr>
-      <td>0</td>
-      <td>20</td>
-      <td>100</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<table class="tabla-clase">
+<thead><tr>
+<th>BALANCE HÍDRICO</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>DEFICIT DE JULIO</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>m</td>
+<td>F(%)</td>
+</tr>
+<tr>
+<td>46</td>
+<td>1</td>
+<td>5</td>
+</tr>
+<tr>
+<td>39</td>
+<td>2</td>
+<td>10</td>
+</tr>
+<tr>
+<td>0</td>
+<td>3</td>
+<td>15</td>
+</tr>
+<tr>
+<td>0</td>
+<td>4</td>
+<td>20</td>
+</tr>
+<tr>
+<td>0</td>
+<td>5</td>
+<td>25</td>
+</tr>
+<tr>
+<td>0</td>
+<td>6</td>
+<td>30</td>
+</tr>
+<tr>
+<td>0</td>
+<td>7</td>
+<td>35</td>
+</tr>
+<tr>
+<td>0</td>
+<td>8</td>
+<td>40</td>
+</tr>
+<tr>
+<td>0</td>
+<td>9</td>
+<td>45</td>
+</tr>
+<tr>
+<td>0</td>
+<td>10</td>
+<td>50</td>
+</tr>
+<tr>
+<td>0</td>
+<td>11</td>
+<td>55</td>
+</tr>
+<tr>
+<td>0</td>
+<td>12</td>
+<td>60</td>
+</tr>
+<tr>
+<td>0</td>
+<td>13</td>
+<td>65</td>
+</tr>
+</tbody></table>
 
-<div class="table-box">
-<div class="table-caption">lamina_39_tabla_02.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>PERÍODOS DE CRECIMIENTO</th>
-      <th>Unnamed: 1</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td></td>
-      <td>JUlIO</td>
-    </tr>
-    <tr>
-      <td>Seco</td>
-      <td>5%</td>
-    </tr>
-    <tr>
-      <td>Intermedio</td>
-      <td>20%</td>
-    </tr>
-    <tr>
-      <td>Húmedo</td>
-      <td>75%</td>
-    </tr>
-    <tr>
-      <td></td>
-      <td>15%</td>
-    </tr>
-    <tr>
-      <td>H. Óptima</td>
-      <td>60%</td>
-    </tr>
-    <tr>
-      <td>Aguachinam.</td>
-      <td>5%</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-:::
 
-::::
+## Balance frente al criterio de períodos de crecimiento · Tabla 37
 
----
+<small class="tabla-aux">Columnas 1, 2, 3 · Filas 16–22 de 22</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>BALANCE HÍDRICO</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>0</td>
+<td>14</td>
+<td>70</td>
+</tr>
+<tr>
+<td>0</td>
+<td>15</td>
+<td>75</td>
+</tr>
+<tr>
+<td>0</td>
+<td>16</td>
+<td>80</td>
+</tr>
+<tr>
+<td>0</td>
+<td>17</td>
+<td>85</td>
+</tr>
+<tr>
+<td>0</td>
+<td>18</td>
+<td>90</td>
+</tr>
+<tr>
+<td>0</td>
+<td>19</td>
+<td>95</td>
+</tr>
+<tr>
+<td>0</td>
+<td>20</td>
+<td>100</td>
+</tr>
+</tbody></table>
+
+
+## Balance frente al criterio de períodos de crecimiento · Tabla 38
+
+<table class="tabla-clase">
+<thead><tr>
+<th>PERÍODOS DE CRECIMIENTO</th>
+<th>Unnamed: 1</th>
+</tr></thead>
+<tbody>
+<tr>
+<td></td>
+<td>JUlIO</td>
+</tr>
+<tr>
+<td>Seco</td>
+<td>5%</td>
+</tr>
+<tr>
+<td>Intermedio</td>
+<td>20%</td>
+</tr>
+<tr>
+<td>Húmedo</td>
+<td>75%</td>
+</tr>
+<tr>
+<td></td>
+<td>15%</td>
+</tr>
+<tr>
+<td>H. Óptima</td>
+<td>60%</td>
+</tr>
+<tr>
+<td>Aguachinam.</td>
+<td>5%</td>
+</tr>
+</tbody></table>
+
 
 ## Satisfacción hídrica y rendimiento {.section-title}
 
----
 
 ## Índice ETr/ETo de satisfacción hídrica <span class="slide-tag">Lámina 40</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La relación **ETr/ETo** expresa qué fracción de la demanda se cubre realmente. Valores **menores que 0,5** indican que se satisface menos de la mitad; entre **0,5 y menos de 1**, déficit moderado; **igual a 1**, demanda cubierta y ausencia de déficit de ETr. En el material se usan categorías cualitativas; deben mantenerse explícitos sus umbrales al interpretar resultados.
 
-::: {.pregunta}
 **Para pensar:** Traducir una razón ETr/ETo = 0,7 a porcentaje de demanda satisfecha.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Índice ETr/ETo de satisfacción hídrica · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_40.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_40.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## Satisfacción hídrica y rendimiento <span class="slide-tag">Lámina 41</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La figura relaciona el grado de satisfacción hídrica con el rendimiento. La falta de agua puede reducir la actividad fisiológica y la producción; sin embargo, la magnitud depende del cultivo, fase del desarrollo y duración del estrés. Por tanto, un índice de satisfacción no se convierte automáticamente en rendimiento observado sin un modelo o calibración.
 
-::: {.pregunta}
 **Para pensar:** Explicar por qué dos cultivos pueden perder rendimientos distintos con igual ETr/ETo.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Satisfacción hídrica y rendimiento · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_41.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_41.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## Aplicación a pronóstico agrícola {.section-title}
 
----
 
 ## Modelo FAO de seguimiento de cosechas <span class="slide-tag">Lámina 42</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 **«Pronóstico de cosechas basado en datos agrometeorológicos» (FAO, 1986)**. 
 
 Su objetivo es monitorear condiciones de humedad a lo largo del ciclo; usa balances de **10 días** y considera reducciones por déficit o exceso. La demanda específica se calcula como **ETc = ETo × Kc**. Se propone para seguimiento y pronóstico de cosechas y para zonificación de cultivos.
 
-::: {.pregunta}
 **Para pensar:** Argumentar la utilidad de una escala decadiaria para monitorear estrés.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Modelo FAO de seguimiento de cosechas · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_42.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_42.jpg){.original-visual}
 
-:::
-
-::::
-
----
 
 ## Cálculo del índice I: déficit y exceso <span class="slide-tag">Lámina 43</span>
-
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 
 - Ejemplo de balance y cálculo del índice I
 - Reducción por déficit: Red= Déficit década *100 => Etc ciclo Red = (36/284)*100 => 13 I = 100 – 13 => I = 87
 - Reducción por exceso: Por excesos > 100 mm en una década el índice se reduce en 3 unidades. RedI = 87-3 => RedI = 84
-:::
 
-::: {.explicacion}
+
+## Cálculo del índice I: déficit y exceso <span class="slide-tag">Lámina 43</span> · Explicación 2
+
 El ejemplo presenta **ΣETc del ciclo = 284 mm**, un déficit de una década de **36 mm** y una reducción de aproximadamente **13 puntos**: `36/284 × 100 ≈ 13`; el índice pasa de **100 a 87**. Un exceso mayor de **100 mm en una década** ocasiona una penalización adicional de **3 unidades**, quedando **I = 84**. Es la regla del modelo **ilustrativo de la lámina**, no una relación universal de productividad.
 
-::: {.pregunta}
 **Para pensar:** Verificar los pasos 100 → 87 → 84 sin confundir porcentaje con mm.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Cálculo del índice I: déficit y exceso · Tabla 39
 
-<div class="table-box">
-<div class="table-caption">lamina_43_tabla_00.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Unnamed: 0</th>
-      <th>Junio</th>
-      <th>Unnamed: 2</th>
-      <th>Unnamed: 3</th>
-      <th>Julio</th>
-      <th>Unnamed: 5</th>
-      <th>Unnamed: 6</th>
-      <th>Agosto</th>
-      <th>Unnamed: 8</th>
-      <th>Unnamed: 9</th>
-      <th>Septiembre</th>
-      <th>Unnamed: 11</th>
-      <th>Unnamed: 12</th>
-      <th>Octubre</th>
-      <th>Unnamed: 14</th>
-      <th>Unnamed: 15</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>P</td>
-      <td>0.0</td>
-      <td>23.0</td>
-      <td>11.0</td>
-      <td>33.0</td>
-      <td>46.0</td>
-      <td>17.0</td>
-      <td>41.0</td>
-      <td>10</td>
-      <td>6</td>
-      <td>208</td>
-      <td>21.0</td>
-      <td>29.0</td>
-      <td>0</td>
-      <td>14.0</td>
-      <td>-</td>
-    </tr>
-    <tr>
-      <td>Eto</td>
-      <td>65.0</td>
-      <td>62.0</td>
-      <td>59.0</td>
-      <td>53.0</td>
-      <td>51.0</td>
-      <td>52.0</td>
-      <td>46.0</td>
-      <td>43</td>
-      <td>47</td>
-      <td>43</td>
-      <td>45.0</td>
-      <td>49.0</td>
-      <td>49</td>
-      <td>48.0</td>
-      <td>-</td>
-    </tr>
-    <tr>
-      <td>Kc</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>0.3</td>
-      <td>0.4</td>
-      <td>0.5</td>
-      <td>0.8</td>
-      <td>1</td>
-      <td>1</td>
-      <td>1</td>
-      <td>0.6</td>
-      <td>0.5</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Etc</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>16.0</td>
-      <td>20.0</td>
-      <td>26.0</td>
-      <td>37.0</td>
-      <td>43</td>
-      <td>47</td>
-      <td>43</td>
-      <td>27.0</td>
-      <td>25.0</td>
-      <td> Etc=284</td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>P-Etc</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>17.0</td>
-      <td>26.0</td>
-      <td>-9.0</td>
-      <td>4.0</td>
-      <td>-33</td>
-      <td>-41</td>
-      <td>165</td>
-      <td>-6.0</td>
-      <td>4.0</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Alm</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>17.0</td>
-      <td>43.0</td>
-      <td>34.0</td>
-      <td>38.0</td>
-      <td>5</td>
-      <td>0</td>
-      <td>60</td>
-      <td>54.0</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Exc</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>0.0</td>
-      <td>0.0</td>
-      <td>0.0</td>
-      <td>0.0</td>
-      <td>0</td>
-      <td>0</td>
-      <td>105</td>
-      <td>0.0</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Def</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>0.0</td>
-      <td>0.0</td>
-      <td>0.0</td>
-      <td>0.0</td>
-      <td>0</td>
-      <td>36</td>
-      <td>0</td>
-      <td>0.0</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>I</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>100.0</td>
-      <td>100.0</td>
-      <td>100.0</td>
-      <td>100.0</td>
-      <td>100</td>
-      <td>87</td>
-      <td>84</td>
-      <td>84.0</td>
-      <td>84.0</td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–9 de 9</small>
 
-:::
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>Junio</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Julio</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>P</td>
+<td>0.0</td>
+<td>23.0</td>
+<td>11.0</td>
+<td>33.0</td>
+<td>46.0</td>
+<td>17.0</td>
+</tr>
+<tr>
+<td>Eto</td>
+<td>65.0</td>
+<td>62.0</td>
+<td>59.0</td>
+<td>53.0</td>
+<td>51.0</td>
+<td>52.0</td>
+</tr>
+<tr>
+<td>Kc</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.3</td>
+<td>0.4</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>Etc</td>
+<td></td>
+<td></td>
+<td></td>
+<td>16.0</td>
+<td>20.0</td>
+<td>26.0</td>
+</tr>
+<tr>
+<td>P-Etc</td>
+<td></td>
+<td></td>
+<td></td>
+<td>17.0</td>
+<td>26.0</td>
+<td>-9.0</td>
+</tr>
+<tr>
+<td>Alm</td>
+<td></td>
+<td></td>
+<td></td>
+<td>17.0</td>
+<td>43.0</td>
+<td>34.0</td>
+</tr>
+<tr>
+<td>Exc</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Def</td>
+<td></td>
+<td></td>
+<td></td>
+<td>0.0</td>
+<td>0.0</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>I</td>
+<td></td>
+<td></td>
+<td></td>
+<td>100.0</td>
+<td>100.0</td>
+<td>100.0</td>
+</tr>
+</tbody></table>
 
-::::
 
----
+## Cálculo del índice I: déficit y exceso · Tabla 40
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12, 13 · Filas 1–9 de 9</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>Agosto</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Septiembre</th>
+<th>Unnamed: 11</th>
+<th>Unnamed: 12</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>P</td>
+<td>41.0</td>
+<td>10</td>
+<td>6</td>
+<td>208</td>
+<td>21.0</td>
+<td>29.0</td>
+</tr>
+<tr>
+<td>Eto</td>
+<td>46.0</td>
+<td>43</td>
+<td>47</td>
+<td>43</td>
+<td>45.0</td>
+<td>49.0</td>
+</tr>
+<tr>
+<td>Kc</td>
+<td>0.8</td>
+<td>1</td>
+<td>1</td>
+<td>1</td>
+<td>0.6</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>Etc</td>
+<td>37.0</td>
+<td>43</td>
+<td>47</td>
+<td>43</td>
+<td>27.0</td>
+<td>25.0</td>
+</tr>
+<tr>
+<td>P-Etc</td>
+<td>4.0</td>
+<td>-33</td>
+<td>-41</td>
+<td>165</td>
+<td>-6.0</td>
+<td>4.0</td>
+</tr>
+<tr>
+<td>Alm</td>
+<td>38.0</td>
+<td>5</td>
+<td>0</td>
+<td>60</td>
+<td>54.0</td>
+<td></td>
+</tr>
+<tr>
+<td>Exc</td>
+<td>0.0</td>
+<td>0</td>
+<td>0</td>
+<td>105</td>
+<td>0.0</td>
+<td></td>
+</tr>
+<tr>
+<td>Def</td>
+<td>0.0</td>
+<td>0</td>
+<td>36</td>
+<td>0</td>
+<td>0.0</td>
+<td></td>
+</tr>
+<tr>
+<td>I</td>
+<td>100.0</td>
+<td>100</td>
+<td>87</td>
+<td>84</td>
+<td>84.0</td>
+<td>84.0</td>
+</tr>
+</tbody></table>
+
+
+## Cálculo del índice I: déficit y exceso · Tabla 41
+
+<small class="tabla-aux">Columnas 1, 14, 15, 16 · Filas 1–9 de 9</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Unnamed: 0</th>
+<th>Octubre</th>
+<th>Unnamed: 14</th>
+<th>Unnamed: 15</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>P</td>
+<td>0</td>
+<td>14.0</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Eto</td>
+<td>49</td>
+<td>48.0</td>
+<td>-</td>
+</tr>
+<tr>
+<td>Kc</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Etc</td>
+<td> Etc=284</td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P-Etc</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Alm</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Exc</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Def</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>I</td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
 
 ## Balance decadiario: lectura gráfica <span class="slide-tag">Lámina 44</span>
 
-::: {.explicacion}
 El **balance hídrico decadiario** permite seguir entradas, demanda, cambios de almacén y episodios deficitarios o excedentarios dentro del ciclo agrícola. Cada década reúne aproximadamente diez días. La resolución temporal mayor puede identificar eventos cortos que se diluirían en un balance mensual.
 
-::: {.pregunta}
 **Para pensar:** Localizar visualmente la década crítica en la figura original.
-:::
-:::
 
-:::
+![](figuras_originales/lamina_44.jpg){.original-visual}
 
-
----
-
-![](figuras_originales/lamina_44.jpg){.mini-visual}
----
 
 ## Representación del ciclo de cultivo <span class="slide-tag">Lámina 45</span>
 
-::: {.explicacion}
 Balance hídrico con las fases del cultivo y su respuesta. 
 
 La interpretación debe seguir el eje temporal, los cambios de demanda y los períodos en que la disponibilidad de agua limita el consumo. Se conserva el gráfico original, incluidos sus rótulos y escalas, para no perder información.
 
-::: {.pregunta}
 **Para pensar:** Explicar el significado agronómico de un déficit que coincida con la fase sensible.
-:::
-:::
 
+![](figuras_originales/lamina_45.jpg){.original-visual}
 
-
----
-
-![](figuras_originales/lamina_45.jpg){.mini-visual}
----
 
 ## Anexo 1: resultados entre campañas <span class="slide-tag">Lámina 46</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La tabla de **Samán Mocho** sintetiza, para distintos años, ET máxima y real, almacenamiento, excesos, déficit total, índice de rendimiento y pérdidas atribuidas a déficit/exceso. Los renglones vacíos y estadísticas al pie forman parte del formato original. Es un ejemplo de cómo pasar del balance decadiario al **resumen interanual de riesgo y rendimiento**.
 
-::: {.pregunta}
 **Para pensar:** Identificar qué columnas pertenecen al balance y cuáles a la respuesta del cultivo.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Anexo 1: resultados entre campañas · Tabla 42
 
-<div class="table-box">
-<div class="table-caption">lamina_46_tabla_00.csv</div>
-<table class="dataframe tabla-reconstruida">
-  <thead>
-    <tr style="text-align: right;">
-      <th>Anexo 1. Resumen de balances hídricos</th>
-      <th>Unnamed: 1</th>
-      <th>Unnamed: 2</th>
-      <th>Unnamed: 3</th>
-      <th>Unnamed: 4</th>
-      <th>Unnamed: 5</th>
-      <th>Unnamed: 6</th>
-      <th>Unnamed: 7</th>
-      <th>Unnamed: 8</th>
-      <th>Unnamed: 9</th>
-      <th>Unnamed: 10</th>
-      <th>Unnamed: 11</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>Saman  Mocho</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td>Fecha Siembra:</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td>Cultivo :</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>Año</td>
-      <td>Etm         (mm)</td>
-      <td>E Ta        (mm)</td>
-      <td></td>
-      <td>Almacen D.12 (mm)</td>
-      <td>Exceso       D.1 (mm)</td>
-      <td>P no efectiva D.1 (mm)</td>
-      <td>Exceso    Total (mm)</td>
-      <td>Deficit    Total (mm)</td>
-      <td>Indice de Rendim\nD.12</td>
-      <td>Dismin por Deficit</td>
-      <td>Dismin por exceso</td>
-    </tr>
-    <tr>
-      <td>1968</td>
-      <td>289.4</td>
-      <td>317.0</td>
-      <td></td>
-      <td>80.0</td>
-      <td>0.0</td>
-      <td>1.2</td>
-      <td>118.8</td>
-      <td>16.9</td>
-      <td>97.0</td>
-      <td>0.0</td>
-      <td>3.0</td>
-    </tr>
-    <tr>
-      <td>1969</td>
-      <td>289.4</td>
-      <td>315.1</td>
-      <td></td>
-      <td>80.0</td>
-      <td>10.9</td>
-      <td>10.4</td>
-      <td>191.1</td>
-      <td>15.0</td>
-      <td>100.0</td>
-      <td>0.0</td>
-      <td>0.0</td>
-    </tr>
-    <tr>
-      <td>1970</td>
-      <td>289.4</td>
-      <td>307.6</td>
-      <td></td>
-      <td>80.0</td>
-      <td>0.0</td>
-      <td>8.9</td>
-      <td>171.1</td>
-      <td>24.4</td>
-      <td>97.0</td>
-      <td>0.0</td>
-      <td>3.0</td>
-    </tr>
-    <tr>
-      <td>1971</td>
-      <td>289.4</td>
-      <td>311.6</td>
-      <td></td>
-      <td>64.9</td>
-      <td>0.0</td>
-      <td>3.0</td>
-      <td>33.8</td>
-      <td>20.4</td>
-      <td>100.0</td>
-      <td>0.0</td>
-      <td>0.0</td>
-    </tr>
-    <tr>
-      <td>1973</td>
-      <td>289.4</td>
-      <td>282.8</td>
-      <td></td>
-      <td>79.7</td>
-      <td>0.0</td>
-      <td>9.7</td>
-      <td>0.0</td>
-      <td>49.3</td>
-      <td>93.1</td>
-      <td>6.9</td>
-      <td>0.0</td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>1995</td>
-      <td>289.4</td>
-      <td>294.4</td>
-      <td></td>
-      <td>80.0</td>
-      <td>0.0</td>
-      <td>2.0</td>
-      <td>121.2</td>
-      <td>37.6</td>
-      <td>96.8</td>
-      <td>3.2</td>
-      <td>0.0</td>
-    </tr>
-    <tr>
-      <td>1996</td>
-      <td>289.4</td>
-      <td>302.8</td>
-      <td></td>
-      <td>73.0</td>
-      <td>0.0</td>
-      <td>21.9</td>
-      <td>168.5</td>
-      <td>29.2</td>
-      <td>97.0</td>
-      <td>0.0</td>
-      <td>3.0</td>
-    </tr>
-    <tr>
-      <td>1997</td>
-      <td>289.4</td>
-      <td>273.5</td>
-      <td></td>
-      <td>53.2</td>
-      <td>0.0</td>
-      <td>0.5</td>
-      <td>0.0</td>
-      <td>58.5</td>
-      <td>87.4</td>
-      <td>12.6</td>
-      <td>0.0</td>
-    </tr>
-    <tr>
-      <td>Media</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>D.S.</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>C.V.(%)</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>P25%</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>P50%</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-    <tr>
-      <td>P75%</td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-      <td></td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 1–11 de 20</small>
 
-:::
+<table class="tabla-clase">
+<thead><tr>
+<th>Anexo 1. Resumen de balances hídricos</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Saman  Mocho</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Fecha Siembra:</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Año</td>
+<td>Etm         (mm)</td>
+<td>E Ta        (mm)</td>
+<td></td>
+<td>Almacen D.12 (mm)</td>
+<td>Exceso       D.1 (mm)</td>
+<td>P no efectiva D.1 (mm)</td>
+</tr>
+<tr>
+<td>1968</td>
+<td>289.4</td>
+<td>317.0</td>
+<td></td>
+<td>80.0</td>
+<td>0.0</td>
+<td>1.2</td>
+</tr>
+<tr>
+<td>1969</td>
+<td>289.4</td>
+<td>315.1</td>
+<td></td>
+<td>80.0</td>
+<td>10.9</td>
+<td>10.4</td>
+</tr>
+<tr>
+<td>1970</td>
+<td>289.4</td>
+<td>307.6</td>
+<td></td>
+<td>80.0</td>
+<td>0.0</td>
+<td>8.9</td>
+</tr>
+<tr>
+<td>1971</td>
+<td>289.4</td>
+<td>311.6</td>
+<td></td>
+<td>64.9</td>
+<td>0.0</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>1973</td>
+<td>289.4</td>
+<td>282.8</td>
+<td></td>
+<td>79.7</td>
+<td>0.0</td>
+<td>9.7</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
 
-::::
 
----
+## Anexo 1: resultados entre campañas · Tabla 43
+
+<small class="tabla-aux">Columnas 1, 2, 3, 4, 5, 6, 7 · Filas 12–20 de 20</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Anexo 1. Resumen de balances hídricos</th>
+<th>Unnamed: 1</th>
+<th>Unnamed: 2</th>
+<th>Unnamed: 3</th>
+<th>Unnamed: 4</th>
+<th>Unnamed: 5</th>
+<th>Unnamed: 6</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1995</td>
+<td>289.4</td>
+<td>294.4</td>
+<td></td>
+<td>80.0</td>
+<td>0.0</td>
+<td>2.0</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>289.4</td>
+<td>302.8</td>
+<td></td>
+<td>73.0</td>
+<td>0.0</td>
+<td>21.9</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>289.4</td>
+<td>273.5</td>
+<td></td>
+<td>53.2</td>
+<td>0.0</td>
+<td>0.5</td>
+</tr>
+<tr>
+<td>Media</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>D.S.</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C.V.(%)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P25%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P50%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P75%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
+
+## Anexo 1: resultados entre campañas · Tabla 44
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12 · Filas 1–11 de 20</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Anexo 1. Resumen de balances hídricos</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>Saman  Mocho</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td>Cultivo :</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>Año</td>
+<td>Exceso    Total (mm)</td>
+<td>Deficit    Total (mm)</td>
+<td>Indice de Rendim\nD.12</td>
+<td>Dismin por Deficit</td>
+<td>Dismin por exceso</td>
+</tr>
+<tr>
+<td>1968</td>
+<td>118.8</td>
+<td>16.9</td>
+<td>97.0</td>
+<td>0.0</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>1969</td>
+<td>191.1</td>
+<td>15.0</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>1970</td>
+<td>171.1</td>
+<td>24.4</td>
+<td>97.0</td>
+<td>0.0</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>1971</td>
+<td>33.8</td>
+<td>20.4</td>
+<td>100.0</td>
+<td>0.0</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>1973</td>
+<td>0.0</td>
+<td>49.3</td>
+<td>93.1</td>
+<td>6.9</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
+
+## Anexo 1: resultados entre campañas · Tabla 45
+
+<small class="tabla-aux">Columnas 1, 8, 9, 10, 11, 12 · Filas 12–20 de 20</small>
+
+<table class="tabla-clase">
+<thead><tr>
+<th>Anexo 1. Resumen de balances hídricos</th>
+<th>Unnamed: 7</th>
+<th>Unnamed: 8</th>
+<th>Unnamed: 9</th>
+<th>Unnamed: 10</th>
+<th>Unnamed: 11</th>
+</tr></thead>
+<tbody>
+<tr>
+<td>1995</td>
+<td>121.2</td>
+<td>37.6</td>
+<td>96.8</td>
+<td>3.2</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>1996</td>
+<td>168.5</td>
+<td>29.2</td>
+<td>97.0</td>
+<td>0.0</td>
+<td>3.0</td>
+</tr>
+<tr>
+<td>1997</td>
+<td>0.0</td>
+<td>58.5</td>
+<td>87.4</td>
+<td>12.6</td>
+<td>0.0</td>
+</tr>
+<tr>
+<td>Media</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>D.S.</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>C.V.(%)</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P25%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P50%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+<tr>
+<td>P75%</td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+<td></td>
+</tr>
+</tbody></table>
+
 
 ## Consumo de agua y reducción de cosecha <span class="slide-tag">Lámina 47</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La gráfica vincula **reducción del consumo de agua** con **reducción del rendimiento**. La relación no debe asumirse universalmente lineal: pueden intervenir la sensibilidad fenológica, estrés acumulado y excesos. La figura debe interpretarse dentro de las hipótesis del modelo de la clase.
 
-::: {.pregunta}
 El rendimiento de un cultivo suele crecer de forma directa —aunque no siempre lineal ni rígida— con su índice de satisfacción hídrica (ISH) (o WRSI de la FAO), porque ese índice resume qué proporción del agua que el cultivo necesitaba realmente quedó cubierta por lluvia, riego y reserva del suelo:
+
+
+## Consumo de agua y reducción de cosecha <span class="slide-tag">Lámina 47</span> · Explicación 2
 
 ¿Qué mide el ISH y cómo entra en la ecuación?
 
@@ -4507,21 +4863,12 @@ $$
 
 • 100 % (o 1): demanda hídrica cubierta sin déficit relevante.
 • Por debajo de 100 %: déficit hídrico acumulado; en cultivos sensibles (como maíz en floración), caídas marcadas —por ejemplo bajo 50 % en esquemas tipo WRSI— anticipan pérdidas severas o fallo de cosecha.
-:::
-:::
 
-:::
 
-::: {.column width="38%"}
+## Consumo de agua y reducción de cosecha · Figura
 
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_47.jpg){.mini-visual}
-</div>
+![](figuras_originales/lamina_47.jpg){.original-visual}
 
-:::
-
-::::
 
 ## La relación clásica con el rendimiento (enfoque FAO)
 
@@ -4537,78 +4884,42 @@ $$
 
 - Momento fenológico: un mismo ISH acumulado no vale igual si el déficit ocurre en emergencia que en floración o llenado de grano. 
 
+
+## La relación clásica con el rendimiento (enfoque FAO) · Explicación 2
+
 - Rendimientos decrecientes y exceso de agua: por encima de la satisfacción plena, regar más no suele subir el rendimiento y puede bajarlo por anegamiento, lixiviación o enfermedades.
 
 - Factores no hídricos: fertilidad, sanidad, temperatura extrema, radiación y calidad del balance hidrológico hacen que la correlación sea útil para estimar o alertar, pero no rígida.
 
-- Escala espacial: a escala departamental o regional, el ISH funciona bien como estimador temprano de cosecha; a nivel de cuartel o predio, conviene cruzarlo con mediciones de suelo o teledetección. 
+- Escala espacial: a escala departamental o regional, el ISH funciona bien como estimador temprano de cosecha; a nivel de cuartel o predio, conviene cruzarlo con mediciones de suelo o teledetección.
 
----
 
 ## Del índice al rendimiento previsto <span class="slide-tag">Lámina 48</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.contenido-base}
 **Contenido base de la lámina:**
 - Relación entre el rendimiento y el índice de satisfacción hídrica (I)
 - Rendimiento real= Rendimiento potencial* I
-:::
 
-::: {.explicacion}
 El material expresa `Rendimiento real = Rendimiento potencial × I`. Para que la ecuación sea dimensionalmente coherente, **I debe utilizarse como fracción** (por ejemplo, 0,84 cuando el índice de la lámina anterior es 84/100). Si se mantiene la escala de 0 a 100, debe escribirse `Rreal = Rpotencial × I/100`. Así, con Rpotencial de 4.000 kg/ha e I = 84, el valor ilustrativo es **3.360 kg/ha**.
 
-::: {.pregunta}
+
+## Del índice al rendimiento previsto <span class="slide-tag">Lámina 48</span> · Explicación 2
+
 **Para pensar:** Evitar multiplicar directamente 4.000 por 84 cuando I está expresado en %.
-:::
-:::
 
-:::
+![](figuras_originales/lamina_48.jpg){.original-visual}
 
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_48.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
----
 
 ## Anexo 2: ordenar índices y rendimientos <span class="slide-tag">Lámina 49</span>
 
-:::: {.columns}
-
-::: {.column width="62%"}
-
-::: {.explicacion}
 La última tabla reúne **índices de rendimiento**, pérdidas por déficit/exceso, rendimientos y estadísticos: media, desviación estándar, CV y posiciones P25/P50/P75. El material incluye una fórmula de posición `F(%) = n/(N+1) × 100` para el ordenamiento. Los encabezados y los espacios vacíos se conservan, porque muestran la estructura de salida destinada a análisis probabilístico de cosechas.
 
-::: {.pregunta}
 **Para pensar:** ¿Qué diferencia hay entre la probabilidad de bajo rendimiento y la de exceder un nivel de rendimiento?
-:::
-:::
-
-:::
-
-::: {.column width="38%"}
-
-<div class="visual-box">
-<div class="visual-caption">Apoyo visual original de la lámina</div>
-![](figuras_originales/lamina_49.jpg){.mini-visual}
-</div>
-
-:::
-
-::::
-
 
 # Síntesis final · cuatro mensajes
+
+
+## Anexo 2: ordenar índices y rendimientos <span class="slide-tag">Lámina 49</span> · Explicación 2
 
 - El balance hídrico conserva agua entre períodos mediante la reserva del suelo.
 - La comparación P/ETo y el balance con ETr responden preguntas distintas.
@@ -4617,6 +4928,4 @@ La última tabla reúne **índices de rendimiento**, pérdidas por déficit/exce
 
 **Sesión práctica: Régimen Hídrico parte II**
 
-
-
-
+![](figuras_originales/lamina_49.jpg){.original-visual}
